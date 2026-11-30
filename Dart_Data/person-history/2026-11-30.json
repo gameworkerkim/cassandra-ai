@@ -1,8 +1,48 @@
 {
-  "generatedAt": "2026-11-30T08:39:30.780Z",
+  "generatedAt": "2026-11-30T22:39:23.209Z",
   "totalDisclosures": 500,
-  "uniquePersons": 411,
+  "uniquePersons": 414,
   "persons": [
+    {
+      "key": "김기병_unknown",
+      "name": "김기병",
+      "count": 1
+    },
+    {
+      "key": "이경옥_unknown",
+      "name": "이경옥",
+      "count": 1
+    },
+    {
+      "key": "최원석_unknown",
+      "name": "최원석",
+      "count": 1
+    },
+    {
+      "key": "손창욱_unknown",
+      "name": "손창욱",
+      "count": 2
+    },
+    {
+      "key": "시지트로닉스_unknown",
+      "name": "시지트로닉스",
+      "count": 1
+    },
+    {
+      "key": "정승욱_unknown",
+      "name": "정승욱",
+      "count": 1
+    },
+    {
+      "key": "백준현_unknown",
+      "name": "백준현",
+      "count": 1
+    },
+    {
+      "key": "황이석_unknown",
+      "name": "황이석",
+      "count": 1
+    },
     {
       "key": "유창수_unknown",
       "name": "유창수",
@@ -1036,7 +1076,7 @@
     {
       "key": "김정돈_unknown",
       "name": "김정돈",
-      "count": 2
+      "count": 1
     },
     {
       "key": "이훈구_unknown",
@@ -1051,7 +1091,7 @@
     {
       "key": "이동현_unknown",
       "name": "이동현",
-      "count": 2
+      "count": 1
     },
     {
       "key": "이브이첨단소재_unknown",
@@ -1241,7 +1281,7 @@
     {
       "key": "곽정현_unknown",
       "name": "곽정현",
-      "count": 3
+      "count": 2
     },
     {
       "key": "박명수_unknown",
@@ -1336,7 +1376,7 @@
     {
       "key": "최민석_unknown",
       "name": "최민석",
-      "count": 2
+      "count": 1
     },
     {
       "key": "유안타씨큐리티즈아시아파이낸셜서비시스프라이빗리미티드_unknown",
@@ -2031,31 +2071,6 @@
     {
       "key": "오길호_unknown",
       "name": "오길호",
-      "count": 1
-    },
-    {
-      "key": "일진홀딩스_unknown",
-      "name": "일진홀딩스",
-      "count": 1
-    },
-    {
-      "key": "김재욱_unknown",
-      "name": "김재욱",
-      "count": 1
-    },
-    {
-      "key": "이원호_unknown",
-      "name": "이원호",
-      "count": 1
-    },
-    {
-      "key": "강원랜드_unknown",
-      "name": "강원랜드",
-      "count": 1
-    },
-    {
-      "key": "허정욱_unknown",
-      "name": "허정욱",
       "count": 1
     }
   ]
