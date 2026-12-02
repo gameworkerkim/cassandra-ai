@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-01T15:30:23.683Z",
+  "generatedAt": "2026-12-02T06:37:51.815Z",
   "period": {
-    "from": "20261124",
-    "to": "20261201"
+    "from": "20261125",
+    "to": "20261202"
   },
-  "totalCompanies": 82,
-  "totalDisclosures": 149,
+  "totalCompanies": 76,
+  "totalDisclosures": 137,
   "rules": [
     {
       "key": "NAME_CHANGE",
@@ -107,15 +107,44 @@
       ]
     },
     {
+      "stockCode": "377740",
+      "corpCode": "00622787",
+      "name": "바이오노트",
+      "totalDisclosures": 2,
+      "signals": [
+        {
+          "rule": "소송/분쟁",
+          "weight": 50,
+          "count": 2,
+          "latestDate": "2026-12-01"
+        }
+      ],
+      "riskScore": 50,
+      "recentDisclosures": [
+        {
+          "date": "20261201",
+          "rceptNo": "20261201800533",
+          "title": "소송등의제기ㆍ신청(자율공시:일정금액미만의청구)              ",
+          "type": "I"
+        },
+        {
+          "date": "20261127",
+          "rceptNo": "20261127800567",
+          "title": "소송등의판결ㆍ결정(자율공시:일정금액미만의청구)              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
       "stockCode": "021050",
       "corpCode": "00131197",
       "name": "서원",
-      "totalDisclosures": 6,
+      "totalDisclosures": 5,
       "signals": [
         {
           "rule": "대주주변경",
-          "weight": 60,
-          "count": 3,
+          "weight": 40,
+          "count": 2,
           "latestDate": "2026-11-26"
         },
         {
@@ -125,7 +154,7 @@
           "latestDate": "2026-11-25"
         }
       ],
-      "riskScore": 70,
+      "riskScore": 50,
       "recentDisclosures": [
         {
           "date": "20261126",
@@ -155,41 +184,6 @@
           "date": "20261125",
           "rceptNo": "20261125800345",
           "title": "주식병합결정              ",
-          "type": "I"
-        },
-        {
-          "date": "20261124",
-          "rceptNo": "20261124800861",
-          "title": "최대주주등소유주식변동신고서              ",
-          "type": "I"
-        }
-      ]
-    },
-    {
-      "stockCode": "377740",
-      "corpCode": "00622787",
-      "name": "바이오노트",
-      "totalDisclosures": 2,
-      "signals": [
-        {
-          "rule": "소송/분쟁",
-          "weight": 50,
-          "count": 2,
-          "latestDate": "2026-12-01"
-        }
-      ],
-      "riskScore": 50,
-      "recentDisclosures": [
-        {
-          "date": "20261201",
-          "rceptNo": "20261201800533",
-          "title": "소송등의제기ㆍ신청(자율공시:일정금액미만의청구)              ",
-          "type": "I"
-        },
-        {
-          "date": "20261127",
-          "rceptNo": "20261127800567",
-          "title": "소송등의판결ㆍ결정(자율공시:일정금액미만의청구)              ",
           "type": "I"
         }
       ]
@@ -282,35 +276,6 @@
       ]
     },
     {
-      "stockCode": "129890",
-      "corpCode": "01207716",
-      "name": "앱코",
-      "totalDisclosures": 2,
-      "signals": [
-        {
-          "rule": "상장폐지위험",
-          "weight": 35,
-          "count": 1,
-          "latestDate": "2026-11-24"
-        }
-      ],
-      "riskScore": 35,
-      "recentDisclosures": [
-        {
-          "date": "20261124",
-          "rceptNo": "20261124000181",
-          "title": "주요사항보고서(자기주식취득신탁계약체결결정)",
-          "type": "B"
-        },
-        {
-          "date": "20261124",
-          "rceptNo": "20261124900969",
-          "title": "기타시장안내(관리종목지정우려종목)              (주가 1,000원 미달)",
-          "type": "I"
-        }
-      ]
-    },
-    {
       "stockCode": "099520",
       "corpCode": "00627029",
       "name": "DGI",
@@ -349,7 +314,7 @@
       "stockCode": "340440",
       "corpCode": "01416572",
       "name": "세림B&G",
-      "totalDisclosures": 2,
+      "totalDisclosures": 1,
       "signals": [
         {
           "rule": "상장폐지위험",
@@ -365,35 +330,6 @@
           "rceptNo": "20261126900739",
           "title": "기타시장안내              (주가 미달에 따른 상장폐지 우려 관련 안내)",
           "type": "I"
-        },
-        {
-          "date": "20261124",
-          "rceptNo": "20261124900488",
-          "title": "수시공시의무관련사항(공정공시)              (주주가치 제고를 위한 중장기 배당정책 수립)",
-          "type": "I"
-        }
-      ]
-    },
-    {
-      "stockCode": "024940",
-      "corpCode": "00133557",
-      "name": "PN풍년",
-      "totalDisclosures": 1,
-      "signals": [
-        {
-          "rule": "상장폐지위험",
-          "weight": 35,
-          "count": 1,
-          "latestDate": "2026-11-26"
-        }
-      ],
-      "riskScore": 35,
-      "recentDisclosures": [
-        {
-          "date": "20261126",
-          "rceptNo": "20261126900713",
-          "title": "기타시장안내(관리종목지정우려종목)              (시가총액 200억원 미달)",
-          "type": "I"
         }
       ]
     },
@@ -401,12 +337,12 @@
       "stockCode": "217320",
       "corpCode": "00963000",
       "name": "썬테크",
-      "totalDisclosures": 8,
+      "totalDisclosures": 6,
       "signals": [
         {
           "rule": "증자/감자",
           "weight": 30,
-          "count": 6,
+          "count": 5,
           "latestDate": "2026-12-01"
         }
       ],
@@ -443,57 +379,10 @@
           "type": "B"
         },
         {
-          "date": "20261124",
-          "rceptNo": "20261124000463",
-          "title": "주요사항보고서(유상증자결정)",
-          "type": "B"
-        },
-        {
           "date": "20261130",
           "rceptNo": "20261130601141",
           "title": "타법인주식및출자증권취득결정              ",
           "type": "I"
-        },
-        {
-          "date": "20261124",
-          "rceptNo": "20261124600837",
-          "title": "타법인주식및출자증권취득결정              ",
-          "type": "I"
-        }
-      ]
-    },
-    {
-      "stockCode": "373110",
-      "corpCode": "01492217",
-      "name": "엑셀세라퓨틱스",
-      "totalDisclosures": 3,
-      "signals": [
-        {
-          "rule": "증자/감자",
-          "weight": 30,
-          "count": 3,
-          "latestDate": "2026-12-01"
-        }
-      ],
-      "riskScore": 30,
-      "recentDisclosures": [
-        {
-          "date": "20261201",
-          "rceptNo": "20261201000359",
-          "title": "[기재정정]주요사항보고서(유상증자결정)",
-          "type": "B"
-        },
-        {
-          "date": "20261124",
-          "rceptNo": "20261124000227",
-          "title": "[기재정정]주요사항보고서(유상증자결정)",
-          "type": "B"
-        },
-        {
-          "date": "20261124",
-          "rceptNo": "20261124000172",
-          "title": "주요사항보고서(유상증자결정)",
-          "type": "B"
         }
       ]
     },
@@ -594,15 +483,44 @@
       ]
     },
     {
+      "stockCode": "377740",
+      "corpCode": "00622787",
+      "name": "바이오노트",
+      "totalDisclosures": 2,
+      "signals": [
+        {
+          "rule": "소송/분쟁",
+          "weight": 50,
+          "count": 2,
+          "latestDate": "2026-12-01"
+        }
+      ],
+      "riskScore": 50,
+      "recentDisclosures": [
+        {
+          "date": "20261201",
+          "rceptNo": "20261201800533",
+          "title": "소송등의제기ㆍ신청(자율공시:일정금액미만의청구)              ",
+          "type": "I"
+        },
+        {
+          "date": "20261127",
+          "rceptNo": "20261127800567",
+          "title": "소송등의판결ㆍ결정(자율공시:일정금액미만의청구)              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
       "stockCode": "021050",
       "corpCode": "00131197",
       "name": "서원",
-      "totalDisclosures": 6,
+      "totalDisclosures": 5,
       "signals": [
         {
           "rule": "대주주변경",
-          "weight": 60,
-          "count": 3,
+          "weight": 40,
+          "count": 2,
           "latestDate": "2026-11-26"
         },
         {
@@ -612,7 +530,7 @@
           "latestDate": "2026-11-25"
         }
       ],
-      "riskScore": 70,
+      "riskScore": 50,
       "recentDisclosures": [
         {
           "date": "20261126",
@@ -642,41 +560,6 @@
           "date": "20261125",
           "rceptNo": "20261125800345",
           "title": "주식병합결정              ",
-          "type": "I"
-        },
-        {
-          "date": "20261124",
-          "rceptNo": "20261124800861",
-          "title": "최대주주등소유주식변동신고서              ",
-          "type": "I"
-        }
-      ]
-    },
-    {
-      "stockCode": "377740",
-      "corpCode": "00622787",
-      "name": "바이오노트",
-      "totalDisclosures": 2,
-      "signals": [
-        {
-          "rule": "소송/분쟁",
-          "weight": 50,
-          "count": 2,
-          "latestDate": "2026-12-01"
-        }
-      ],
-      "riskScore": 50,
-      "recentDisclosures": [
-        {
-          "date": "20261201",
-          "rceptNo": "20261201800533",
-          "title": "소송등의제기ㆍ신청(자율공시:일정금액미만의청구)              ",
-          "type": "I"
-        },
-        {
-          "date": "20261127",
-          "rceptNo": "20261127800567",
-          "title": "소송등의판결ㆍ결정(자율공시:일정금액미만의청구)              ",
           "type": "I"
         }
       ]
@@ -769,35 +652,6 @@
       ]
     },
     {
-      "stockCode": "129890",
-      "corpCode": "01207716",
-      "name": "앱코",
-      "totalDisclosures": 2,
-      "signals": [
-        {
-          "rule": "상장폐지위험",
-          "weight": 35,
-          "count": 1,
-          "latestDate": "2026-11-24"
-        }
-      ],
-      "riskScore": 35,
-      "recentDisclosures": [
-        {
-          "date": "20261124",
-          "rceptNo": "20261124000181",
-          "title": "주요사항보고서(자기주식취득신탁계약체결결정)",
-          "type": "B"
-        },
-        {
-          "date": "20261124",
-          "rceptNo": "20261124900969",
-          "title": "기타시장안내(관리종목지정우려종목)              (주가 1,000원 미달)",
-          "type": "I"
-        }
-      ]
-    },
-    {
       "stockCode": "099520",
       "corpCode": "00627029",
       "name": "DGI",
@@ -836,7 +690,7 @@
       "stockCode": "340440",
       "corpCode": "01416572",
       "name": "세림B&G",
-      "totalDisclosures": 2,
+      "totalDisclosures": 1,
       "signals": [
         {
           "rule": "상장폐지위험",
@@ -852,35 +706,6 @@
           "rceptNo": "20261126900739",
           "title": "기타시장안내              (주가 미달에 따른 상장폐지 우려 관련 안내)",
           "type": "I"
-        },
-        {
-          "date": "20261124",
-          "rceptNo": "20261124900488",
-          "title": "수시공시의무관련사항(공정공시)              (주주가치 제고를 위한 중장기 배당정책 수립)",
-          "type": "I"
-        }
-      ]
-    },
-    {
-      "stockCode": "024940",
-      "corpCode": "00133557",
-      "name": "PN풍년",
-      "totalDisclosures": 1,
-      "signals": [
-        {
-          "rule": "상장폐지위험",
-          "weight": 35,
-          "count": 1,
-          "latestDate": "2026-11-26"
-        }
-      ],
-      "riskScore": 35,
-      "recentDisclosures": [
-        {
-          "date": "20261126",
-          "rceptNo": "20261126900713",
-          "title": "기타시장안내(관리종목지정우려종목)              (시가총액 200억원 미달)",
-          "type": "I"
         }
       ]
     },
@@ -888,12 +713,12 @@
       "stockCode": "217320",
       "corpCode": "00963000",
       "name": "썬테크",
-      "totalDisclosures": 8,
+      "totalDisclosures": 6,
       "signals": [
         {
           "rule": "증자/감자",
           "weight": 30,
-          "count": 6,
+          "count": 5,
           "latestDate": "2026-12-01"
         }
       ],
@@ -930,57 +755,10 @@
           "type": "B"
         },
         {
-          "date": "20261124",
-          "rceptNo": "20261124000463",
-          "title": "주요사항보고서(유상증자결정)",
-          "type": "B"
-        },
-        {
           "date": "20261130",
           "rceptNo": "20261130601141",
           "title": "타법인주식및출자증권취득결정              ",
           "type": "I"
-        },
-        {
-          "date": "20261124",
-          "rceptNo": "20261124600837",
-          "title": "타법인주식및출자증권취득결정              ",
-          "type": "I"
-        }
-      ]
-    },
-    {
-      "stockCode": "373110",
-      "corpCode": "01492217",
-      "name": "엑셀세라퓨틱스",
-      "totalDisclosures": 3,
-      "signals": [
-        {
-          "rule": "증자/감자",
-          "weight": 30,
-          "count": 3,
-          "latestDate": "2026-12-01"
-        }
-      ],
-      "riskScore": 30,
-      "recentDisclosures": [
-        {
-          "date": "20261201",
-          "rceptNo": "20261201000359",
-          "title": "[기재정정]주요사항보고서(유상증자결정)",
-          "type": "B"
-        },
-        {
-          "date": "20261124",
-          "rceptNo": "20261124000227",
-          "title": "[기재정정]주요사항보고서(유상증자결정)",
-          "type": "B"
-        },
-        {
-          "date": "20261124",
-          "rceptNo": "20261124000172",
-          "title": "주요사항보고서(유상증자결정)",
-          "type": "B"
         }
       ]
     },
@@ -1073,6 +851,47 @@
           "date": "20261126",
           "rceptNo": "20261126800642",
           "title": "[기재정정]소송등의제기ㆍ신청(일정금액이상의청구)              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
+      "stockCode": "030210",
+      "corpCode": "00156859",
+      "name": "다올투자증권",
+      "totalDisclosures": 4,
+      "signals": [
+        {
+          "rule": "대주주변경",
+          "weight": 20,
+          "count": 1,
+          "latestDate": "2026-12-01"
+        }
+      ],
+      "riskScore": 20,
+      "recentDisclosures": [
+        {
+          "date": "20261201",
+          "rceptNo": "20261201800678",
+          "title": "최대주주등소유주식변동신고서              ",
+          "type": "I"
+        },
+        {
+          "date": "20261201",
+          "rceptNo": "20261201800595",
+          "title": "투자판단관련주요경영사항              ",
+          "type": "I"
+        },
+        {
+          "date": "20261125",
+          "rceptNo": "20261125800622",
+          "title": "조회공시요구(풍문또는보도)에대한답변(미확정)              ",
+          "type": "I"
+        },
+        {
+          "date": "20261125",
+          "rceptNo": "20261125800077",
+          "title": "조회공시요구(풍문또는보도)              ",
           "type": "I"
         }
       ]
@@ -1183,29 +1002,6 @@
           "date": "20261126",
           "rceptNo": "20261126800524",
           "title": "최대주주등소유주식변동신고서              ",
-          "type": "I"
-        }
-      ]
-    },
-    {
-      "stockCode": "308430",
-      "corpCode": "01275489",
-      "name": "셀비온",
-      "totalDisclosures": 1,
-      "signals": [
-        {
-          "rule": "CB리픽싱",
-          "weight": 15,
-          "count": 1,
-          "latestDate": "2026-11-24"
-        }
-      ],
-      "riskScore": 15,
-      "recentDisclosures": [
-        {
-          "date": "20261124",
-          "rceptNo": "20261124900366",
-          "title": "전환주식의전환가액조정              (전환우선주)",
           "type": "I"
         }
       ]
@@ -1432,25 +1228,48 @@
       ]
     },
     {
-      "stockCode": "065570",
-      "corpCode": "00288343",
-      "name": "삼영이엔씨",
+      "stockCode": "373110",
+      "corpCode": "01492217",
+      "name": "엑셀세라퓨틱스",
       "totalDisclosures": 1,
       "signals": [
         {
-          "rule": "CB발행",
+          "rule": "증자/감자",
           "weight": 10,
           "count": 1,
-          "latestDate": "2026-11-24"
+          "latestDate": "2026-12-01"
         }
       ],
       "riskScore": 10,
       "recentDisclosures": [
         {
-          "date": "20261124",
-          "rceptNo": "20261124900941",
-          "title": "전환사채(해외전환사채포함)발행후만기전사채취득              ",
-          "type": "I"
+          "date": "20261201",
+          "rceptNo": "20261201000359",
+          "title": "[기재정정]주요사항보고서(유상증자결정)",
+          "type": "B"
+        }
+      ]
+    },
+    {
+      "stockCode": "258050",
+      "corpCode": "01246742",
+      "name": "테크트랜스",
+      "totalDisclosures": 1,
+      "signals": [
+        {
+          "rule": "증자/감자",
+          "weight": 10,
+          "count": 1,
+          "latestDate": "2026-12-02"
+        }
+      ],
+      "riskScore": 10,
+      "recentDisclosures": [
+        {
+          "date": "20261202",
+          "rceptNo": "20261202000180",
+          "title": "주요사항보고서(유상증자결정)",
+          "type": "B"
         }
       ]
     },
@@ -1539,7 +1358,7 @@
       "stockCode": "078860",
       "corpCode": "00543204",
       "name": "아이오케이이엔엠",
-      "totalDisclosures": 1,
+      "totalDisclosures": 2,
       "signals": [
         {
           "rule": "증자/감자",
@@ -1555,6 +1374,12 @@
           "rceptNo": "20261127001424",
           "title": "[기재정정]주요사항보고서(유상증자결정)",
           "type": "B"
+        },
+        {
+          "date": "20261202",
+          "rceptNo": "20261202900302",
+          "title": "[기재정정]주주총회소집결의              (임시주주총회)",
+          "type": "I"
         }
       ]
     },
@@ -1620,7 +1445,7 @@
       "stockCode": "363250",
       "corpCode": "01437858",
       "name": "진시스템",
-      "totalDisclosures": 2,
+      "totalDisclosures": 1,
       "signals": [],
       "riskScore": 0,
       "recentDisclosures": [
@@ -1628,12 +1453,6 @@
           "date": "20261130",
           "rceptNo": "20261130901223",
           "title": "[기재정정]유형자산취득결정(종속회사의주요경영사항)              ",
-          "type": "I"
-        },
-        {
-          "date": "20261124",
-          "rceptNo": "20261124900944",
-          "title": "증권발행결과(자율공시)              (제2회차 CB)",
           "type": "I"
         }
       ]
@@ -1678,22 +1497,6 @@
           "date": "20261125",
           "rceptNo": "20261125000421",
           "title": "주요사항보고서(자기주식취득신탁계약체결결정)",
-          "type": "B"
-        }
-      ]
-    },
-    {
-      "stockCode": "228760",
-      "corpCode": "01108248",
-      "name": "지노믹트리",
-      "totalDisclosures": 1,
-      "signals": [],
-      "riskScore": 0,
-      "recentDisclosures": [
-        {
-          "date": "20261124",
-          "rceptNo": "20261124000500",
-          "title": "주요사항보고서(자기주식처분결정)",
           "type": "B"
         }
       ]
@@ -1895,28 +1698,6 @@
       ]
     },
     {
-      "stockCode": "052220",
-      "corpCode": "00370006",
-      "name": "iMBC",
-      "totalDisclosures": 2,
-      "signals": [],
-      "riskScore": 0,
-      "recentDisclosures": [
-        {
-          "date": "20261124",
-          "rceptNo": "20261124900954",
-          "title": "대표이사변경              ",
-          "type": "I"
-        },
-        {
-          "date": "20261124",
-          "rceptNo": "20261124900949",
-          "title": "임시주주총회결과              (제27기)",
-          "type": "I"
-        }
-      ]
-    },
-    {
       "stockCode": "048550",
       "corpCode": "00185046",
       "name": "SM C&C",
@@ -2009,13 +1790,35 @@
       ]
     },
     {
-      "stockCode": "318020",
-      "corpCode": "00962393",
-      "name": "포인트모바일",
+      "stockCode": "217950",
+      "corpCode": "01066058",
+      "name": "파마리서치바이오",
       "totalDisclosures": 1,
       "signals": [],
       "riskScore": 0,
       "recentDisclosures": [
+        {
+          "date": "20261202",
+          "rceptNo": "20261202600300",
+          "title": "주식소각결정              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
+      "stockCode": "318020",
+      "corpCode": "00962393",
+      "name": "포인트모바일",
+      "totalDisclosures": 2,
+      "signals": [],
+      "riskScore": 0,
+      "recentDisclosures": [
+        {
+          "date": "20261202",
+          "rceptNo": "20261202000031",
+          "title": "주요사항보고서(자기주식취득신탁계약체결결정)",
+          "type": "B"
+        },
         {
           "date": "20261127",
           "rceptNo": "20261127900386",
@@ -2044,19 +1847,13 @@
       "stockCode": "179880",
       "corpCode": "01028933",
       "name": "멜콘",
-      "totalDisclosures": 2,
+      "totalDisclosures": 1,
       "signals": [],
       "riskScore": 0,
       "recentDisclosures": [
         {
           "date": "20261201",
           "rceptNo": "20261201900494",
-          "title": "기업설명회(IR)개최              ",
-          "type": "I"
-        },
-        {
-          "date": "20261124",
-          "rceptNo": "20261124900698",
           "title": "기업설명회(IR)개최              ",
           "type": "I"
         }
@@ -2071,8 +1868,8 @@
       "riskScore": 0,
       "recentDisclosures": [
         {
-          "date": "20261124",
-          "rceptNo": "20261124900974",
+          "date": "20261202",
+          "rceptNo": "20261202900118",
           "title": "기업설명회(IR)개최              ",
           "type": "I"
         }
@@ -2215,22 +2012,6 @@
       ]
     },
     {
-      "stockCode": "317120",
-      "corpCode": "01327092",
-      "name": "라닉스",
-      "totalDisclosures": 1,
-      "signals": [],
-      "riskScore": 0,
-      "recentDisclosures": [
-        {
-          "date": "20261124",
-          "rceptNo": "20261124900540",
-          "title": "기업설명회(IR)개최              ",
-          "type": "I"
-        }
-      ]
-    },
-    {
       "stockCode": "215360",
       "corpCode": "01077577",
       "name": "우리산업",
@@ -2326,19 +2107,13 @@
       "stockCode": "096770",
       "corpCode": "00631518",
       "name": "SK이노베이션",
-      "totalDisclosures": 2,
+      "totalDisclosures": 1,
       "signals": [],
       "riskScore": 0,
       "recentDisclosures": [
         {
           "date": "20261125",
           "rceptNo": "20261125000599",
-          "title": "[기재정정]주요사항보고서(회사합병결정)",
-          "type": "B"
-        },
-        {
-          "date": "20261124",
-          "rceptNo": "20261124000487",
           "title": "[기재정정]주요사항보고서(회사합병결정)",
           "type": "B"
         }
@@ -2389,22 +2164,6 @@
       ]
     },
     {
-      "stockCode": "126720",
-      "corpCode": "00193328",
-      "name": "수산인더스트리",
-      "totalDisclosures": 1,
-      "signals": [],
-      "riskScore": 0,
-      "recentDisclosures": [
-        {
-          "date": "20261124",
-          "rceptNo": "20261124800322",
-          "title": "[기재정정]단일판매ㆍ공급계약체결              ",
-          "type": "I"
-        }
-      ]
-    },
-    {
       "stockCode": "394800",
       "corpCode": "01506617",
       "name": "쓰리빌리언",
@@ -2416,22 +2175,6 @@
           "date": "20261201",
           "rceptNo": "20261201900228",
           "title": "기업설명회(IR)개최              ",
-          "type": "I"
-        }
-      ]
-    },
-    {
-      "stockCode": "018670",
-      "corpCode": "00144164",
-      "name": "SK가스",
-      "totalDisclosures": 1,
-      "signals": [],
-      "riskScore": 0,
-      "recentDisclosures": [
-        {
-          "date": "20261124",
-          "rceptNo": "20261124800656",
-          "title": "단기차입금증가결정              ",
           "type": "I"
         }
       ]
@@ -2453,6 +2196,22 @@
       ]
     },
     {
+      "stockCode": "464500",
+      "corpCode": "01706794",
+      "name": "아이언디바이스",
+      "totalDisclosures": 1,
+      "signals": [],
+      "riskScore": 0,
+      "recentDisclosures": [
+        {
+          "date": "20261202",
+          "rceptNo": "20261202900092",
+          "title": "주주명부폐쇄기간또는기준일설정              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
       "stockCode": "0035S0",
       "corpCode": "01722066",
       "name": "빅웨이브로보틱스",
@@ -2464,22 +2223,6 @@
           "date": "20261130",
           "rceptNo": "20261130901215",
           "title": "임시주주총회결과              ",
-          "type": "I"
-        }
-      ]
-    },
-    {
-      "stockCode": "111110",
-      "corpCode": "00226316",
-      "name": "호전실업",
-      "totalDisclosures": 1,
-      "signals": [],
-      "riskScore": 0,
-      "recentDisclosures": [
-        {
-          "date": "20261124",
-          "rceptNo": "20261124800739",
-          "title": "[기재정정]타법인주식및출자증권취득결정              ",
           "type": "I"
         }
       ]

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T15:30:23.684Z",
+  "generatedAt": "2026-12-02T06:37:51.816Z",
   "totalCompanies": 0,
   "totalDisclosures": 0,
   "categories": {
@@ -11,8 +11,8 @@
   },
   "companies": {},
   "dailyReport": {
-    "highRiskCount": 13,
-    "totalSignals": 37,
+    "highRiskCount": 10,
+    "totalSignals": 35,
     "topRisks": [
       {
         "name": "영진약품",
@@ -22,18 +22,18 @@
         ]
       },
       {
-        "name": "서원",
-        "score": 70,
-        "signals": [
-          "대주주변경",
-          "증자/감자"
-        ]
-      },
-      {
         "name": "바이오노트",
         "score": 50,
         "signals": [
           "소송/분쟁"
+        ]
+      },
+      {
+        "name": "서원",
+        "score": 50,
+        "signals": [
+          "대주주변경",
+          "증자/감자"
         ]
       },
       {
@@ -58,13 +58,6 @@
         ]
       },
       {
-        "name": "앱코",
-        "score": 35,
-        "signals": [
-          "상장폐지위험"
-        ]
-      },
-      {
         "name": "DGI",
         "score": 35,
         "signals": [
@@ -79,10 +72,18 @@
         ]
       },
       {
-        "name": "PN풍년",
-        "score": 35,
+        "name": "썬테크",
+        "score": 30,
         "signals": [
-          "상장폐지위험"
+          "증자/감자"
+        ]
+      },
+      {
+        "name": "화인베스틸",
+        "score": 30,
+        "signals": [
+          "대주주변경",
+          "증자/감자"
         ]
       }
     ]
