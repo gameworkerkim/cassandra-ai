@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T06:37:51.816Z",
+  "generatedAt": "2026-12-02T21:07:11.601Z",
   "totalCompanies": 0,
   "totalDisclosures": 0,
   "categories": {
@@ -11,9 +11,18 @@
   },
   "companies": {},
   "dailyReport": {
-    "highRiskCount": 10,
-    "totalSignals": 35,
+    "highRiskCount": 13,
+    "totalSignals": 39,
     "topRisks": [
+      {
+        "name": "서원",
+        "score": 85,
+        "signals": [
+          "대주주변경",
+          "증자/감자",
+          "상장폐지위험"
+        ]
+      },
       {
         "name": "영진약품",
         "score": 70,
@@ -29,11 +38,18 @@
         ]
       },
       {
-        "name": "서원",
+        "name": "라닉스",
         "score": 50,
         "signals": [
-          "대주주변경",
-          "증자/감자"
+          "CB리픽싱",
+          "상장폐지위험"
+        ]
+      },
+      {
+        "name": "CS홀딩스",
+        "score": 40,
+        "signals": [
+          "대주주변경"
         ]
       },
       {
@@ -69,21 +85,6 @@
         "score": 35,
         "signals": [
           "상장폐지위험"
-        ]
-      },
-      {
-        "name": "썬테크",
-        "score": 30,
-        "signals": [
-          "증자/감자"
-        ]
-      },
-      {
-        "name": "화인베스틸",
-        "score": 30,
-        "signals": [
-          "대주주변경",
-          "증자/감자"
         ]
       }
     ]
