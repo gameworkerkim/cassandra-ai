@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T21:07:11.601Z",
+  "generatedAt": "2026-12-03T11:02:25.917Z",
   "totalCompanies": 0,
   "totalDisclosures": 0,
   "categories": {
@@ -11,23 +11,37 @@
   },
   "companies": {},
   "dailyReport": {
-    "highRiskCount": 13,
+    "highRiskCount": 17,
     "totalSignals": 39,
     "topRisks": [
       {
-        "name": "서원",
-        "score": 85,
+        "name": "테크트랜스",
+        "score": 90,
         "signals": [
-          "대주주변경",
           "증자/감자",
           "상장폐지위험"
         ]
       },
       {
-        "name": "영진약품",
+        "name": "서원",
+        "score": 75,
+        "signals": [
+          "대주주변경",
+          "상장폐지위험"
+        ]
+      },
+      {
+        "name": "에스아이리소스",
         "score": 70,
         "signals": [
           "상장폐지위험"
+        ]
+      },
+      {
+        "name": "한국자산신탁",
+        "score": 50,
+        "signals": [
+          "소송/분쟁"
         ]
       },
       {
@@ -67,21 +81,7 @@
         ]
       },
       {
-        "name": "모나미",
-        "score": 35,
-        "signals": [
-          "상장폐지위험"
-        ]
-      },
-      {
-        "name": "DGI",
-        "score": 35,
-        "signals": [
-          "상장폐지위험"
-        ]
-      },
-      {
-        "name": "세림B&G",
+        "name": "이지트로닉스",
         "score": 35,
         "signals": [
           "상장폐지위험"
