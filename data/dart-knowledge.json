@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T00:46:28.792Z",
+  "generatedAt": "2026-12-04T17:47:03.075Z",
   "totalCompanies": 0,
   "totalDisclosures": 0,
   "categories": {
@@ -11,8 +11,8 @@
   },
   "companies": {},
   "dailyReport": {
-    "highRiskCount": 10,
-    "totalSignals": 35,
+    "highRiskCount": 13,
+    "totalSignals": 42,
     "topRisks": [
       {
         "name": "테크트랜스",
@@ -23,25 +23,26 @@
         ]
       },
       {
-        "name": "서원",
-        "score": 55,
-        "signals": [
-          "대주주변경",
-          "상장폐지위험"
-        ]
-      },
-      {
         "name": "바이오노트",
-        "score": 50,
+        "score": 75,
         "signals": [
           "소송/분쟁"
         ]
       },
       {
         "name": "라닉스",
-        "score": 50,
+        "score": 60,
         "signals": [
+          "CB발행",
           "CB리픽싱",
+          "상장폐지위험"
+        ]
+      },
+      {
+        "name": "서원",
+        "score": 55,
+        "signals": [
+          "대주주변경",
           "상장폐지위험"
         ]
       },
@@ -67,6 +68,13 @@
         ]
       },
       {
+        "name": "SM C&C",
+        "score": 35,
+        "signals": [
+          "상장폐지위험"
+        ]
+      },
+      {
         "name": "DGI",
         "score": 35,
         "signals": [
@@ -74,17 +82,10 @@
         ]
       },
       {
-        "name": "썬테크",
-        "score": 30,
+        "name": "덱스터",
+        "score": 35,
         "signals": [
-          "증자/감자"
-        ]
-      },
-      {
-        "name": "삼영이엔씨",
-        "score": 30,
-        "signals": [
-          "증자/감자"
+          "상장폐지위험"
         ]
       }
     ]
