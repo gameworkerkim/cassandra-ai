@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T17:47:03.075Z",
+  "generatedAt": "2026-12-05T07:08:45.666Z",
   "totalCompanies": 0,
   "totalDisclosures": 0,
   "categories": {
@@ -11,8 +11,8 @@
   },
   "companies": {},
   "dailyReport": {
-    "highRiskCount": 13,
-    "totalSignals": 42,
+    "highRiskCount": 11,
+    "totalSignals": 36,
     "topRisks": [
       {
         "name": "테크트랜스",
@@ -20,13 +20,6 @@
         "signals": [
           "증자/감자",
           "상장폐지위험"
-        ]
-      },
-      {
-        "name": "바이오노트",
-        "score": 75,
-        "signals": [
-          "소송/분쟁"
         ]
       },
       {
@@ -47,10 +40,10 @@
         ]
       },
       {
-        "name": "우성",
-        "score": 40,
+        "name": "바이오노트",
+        "score": 50,
         "signals": [
-          "대주주변경"
+          "소송/분쟁"
         ]
       },
       {
@@ -75,17 +68,24 @@
         ]
       },
       {
-        "name": "DGI",
+        "name": "덱스터",
         "score": 35,
         "signals": [
           "상장폐지위험"
         ]
       },
       {
-        "name": "덱스터",
+        "name": "한국유니온제약",
         "score": 35,
         "signals": [
           "상장폐지위험"
+        ]
+      },
+      {
+        "name": "썬테크",
+        "score": 30,
+        "signals": [
+          "증자/감자"
         ]
       }
     ]
