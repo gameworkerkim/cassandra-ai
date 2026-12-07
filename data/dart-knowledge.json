@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T17:43:30.003Z",
+  "generatedAt": "2026-12-07T07:31:50.790Z",
   "totalCompanies": 0,
   "totalDisclosures": 0,
   "categories": {
@@ -11,8 +11,8 @@
   },
   "companies": {},
   "dailyReport": {
-    "highRiskCount": 11,
-    "totalSignals": 36,
+    "highRiskCount": 12,
+    "totalSignals": 40,
     "topRisks": [
       {
         "name": "테크트랜스",
@@ -44,6 +44,14 @@
         "score": 50,
         "signals": [
           "소송/분쟁"
+        ]
+      },
+      {
+        "name": "엑셀세라퓨틱스",
+        "score": 45,
+        "signals": [
+          "증자/감자",
+          "상장폐지위험"
         ]
       },
       {
@@ -79,13 +87,6 @@
         "score": 35,
         "signals": [
           "상장폐지위험"
-        ]
-      },
-      {
-        "name": "썬테크",
-        "score": 30,
-        "signals": [
-          "증자/감자"
         ]
       }
     ]

@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-06T17:43:30.002Z",
+  "generatedAt": "2026-12-07T07:31:50.789Z",
   "period": {
-    "from": "20261129",
-    "to": "20261206"
+    "from": "20261130",
+    "to": "20261207"
   },
-  "totalCompanies": 79,
-  "totalDisclosures": 125,
+  "totalCompanies": 83,
+  "totalDisclosures": 133,
   "rules": [
     {
       "key": "NAME_CHANGE",
@@ -231,6 +231,41 @@
           "date": "20261201",
           "rceptNo": "20261201800533",
           "title": "소송등의제기ㆍ신청(자율공시:일정금액미만의청구)              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
+      "stockCode": "373110",
+      "corpCode": "01492217",
+      "name": "엑셀세라퓨틱스",
+      "totalDisclosures": 2,
+      "signals": [
+        {
+          "rule": "증자/감자",
+          "weight": 10,
+          "count": 1,
+          "latestDate": "2026-12-01"
+        },
+        {
+          "rule": "상장폐지위험",
+          "weight": 35,
+          "count": 1,
+          "latestDate": "2026-12-07"
+        }
+      ],
+      "riskScore": 45,
+      "recentDisclosures": [
+        {
+          "date": "20261201",
+          "rceptNo": "20261201000359",
+          "title": "[기재정정]주요사항보고서(유상증자결정)",
+          "type": "B"
+        },
+        {
+          "date": "20261207",
+          "rceptNo": "20261207900567",
+          "title": "기타시장안내              (관리종목 지정사유 추가우려(주가 1,000원 미달))",
           "type": "I"
         }
       ]
@@ -647,6 +682,41 @@
       ]
     },
     {
+      "stockCode": "373110",
+      "corpCode": "01492217",
+      "name": "엑셀세라퓨틱스",
+      "totalDisclosures": 2,
+      "signals": [
+        {
+          "rule": "증자/감자",
+          "weight": 10,
+          "count": 1,
+          "latestDate": "2026-12-01"
+        },
+        {
+          "rule": "상장폐지위험",
+          "weight": 35,
+          "count": 1,
+          "latestDate": "2026-12-07"
+        }
+      ],
+      "riskScore": 45,
+      "recentDisclosures": [
+        {
+          "date": "20261201",
+          "rceptNo": "20261201000359",
+          "title": "[기재정정]주요사항보고서(유상증자결정)",
+          "type": "B"
+        },
+        {
+          "date": "20261207",
+          "rceptNo": "20261207900567",
+          "title": "기타시장안내              (관리종목 지정사유 추가우려(주가 1,000원 미달))",
+          "type": "I"
+        }
+      ]
+    },
+    {
       "stockCode": "377330",
       "corpCode": "01140837",
       "name": "이지트로닉스",
@@ -903,6 +973,35 @@
       ]
     },
     {
+      "stockCode": "114630",
+      "corpCode": "00663669",
+      "name": "폴라리스우노",
+      "totalDisclosures": 2,
+      "signals": [
+        {
+          "rule": "사명변경",
+          "weight": 25,
+          "count": 1,
+          "latestDate": "2026-12-07"
+        }
+      ],
+      "riskScore": 25,
+      "recentDisclosures": [
+        {
+          "date": "20261207",
+          "rceptNo": "20261207900662",
+          "title": "상호변경안내              ",
+          "type": "I"
+        },
+        {
+          "date": "20261207",
+          "rceptNo": "20261207900615",
+          "title": "임시주주총회결과              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
       "stockCode": "078020",
       "corpCode": "00330424",
       "name": "LS증권",
@@ -973,6 +1072,29 @@
           "date": "20261201",
           "rceptNo": "20261201800595",
           "title": "투자판단관련주요경영사항              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
+      "stockCode": "007310",
+      "corpCode": "00141529",
+      "name": "오뚜기",
+      "totalDisclosures": 1,
+      "signals": [
+        {
+          "rule": "대주주변경",
+          "weight": 20,
+          "count": 1,
+          "latestDate": "2026-12-07"
+        }
+      ],
+      "riskScore": 20,
+      "recentDisclosures": [
+        {
+          "date": "20261207",
+          "rceptNo": "20261207800478",
+          "title": "최대주주등소유주식변동신고서              ",
           "type": "I"
         }
       ]
@@ -1053,6 +1175,29 @@
         {
           "date": "20261202",
           "rceptNo": "20261202800434",
+          "title": "최대주주등소유주식변동신고서              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
+      "stockCode": "018670",
+      "corpCode": "00144164",
+      "name": "SK가스",
+      "totalDisclosures": 1,
+      "signals": [
+        {
+          "rule": "대주주변경",
+          "weight": 20,
+          "count": 1,
+          "latestDate": "2026-12-07"
+        }
+      ],
+      "riskScore": 20,
+      "recentDisclosures": [
+        {
+          "date": "20261207",
+          "rceptNo": "20261207800587",
           "title": "최대주주등소유주식변동신고서              ",
           "type": "I"
         }
@@ -1297,29 +1442,6 @@
           "date": "20261204",
           "rceptNo": "20261204000219",
           "title": "주요사항보고서(유상증자결정)",
-          "type": "B"
-        }
-      ]
-    },
-    {
-      "stockCode": "373110",
-      "corpCode": "01492217",
-      "name": "엑셀세라퓨틱스",
-      "totalDisclosures": 1,
-      "signals": [
-        {
-          "rule": "증자/감자",
-          "weight": 10,
-          "count": 1,
-          "latestDate": "2026-12-01"
-        }
-      ],
-      "riskScore": 10,
-      "recentDisclosures": [
-        {
-          "date": "20261201",
-          "rceptNo": "20261201000359",
-          "title": "[기재정정]주요사항보고서(유상증자결정)",
           "type": "B"
         }
       ]
@@ -2117,15 +2239,43 @@
       "stockCode": "001570",
       "corpCode": "00106119",
       "name": "금양",
-      "totalDisclosures": 1,
+      "totalDisclosures": 2,
       "signals": [],
       "riskScore": 0,
       "recentDisclosures": [
+        {
+          "date": "20261207",
+          "rceptNo": "20261207000164",
+          "title": "[기재정정]주요사항보고서(회사분할결정)",
+          "type": "B"
+        },
         {
           "date": "20261204",
           "rceptNo": "20261204000600",
           "title": "[기재정정]주요사항보고서(회사분할결정)",
           "type": "B"
+        }
+      ]
+    },
+    {
+      "stockCode": "214450",
+      "corpCode": "00970453",
+      "name": "파마리서치",
+      "totalDisclosures": 2,
+      "signals": [],
+      "riskScore": 0,
+      "recentDisclosures": [
+        {
+          "date": "20261207",
+          "rceptNo": "20261207900508",
+          "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정              ",
+          "type": "I"
+        },
+        {
+          "date": "20261207",
+          "rceptNo": "20261207900506",
+          "title": "주주명부폐쇄기간또는기준일설정              ",
+          "type": "I"
         }
       ]
     },

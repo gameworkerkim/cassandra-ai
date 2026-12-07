@@ -1,13 +1,13 @@
 [
   {
-    "rank": 13,
-    "name": "일월지엠엘",
-    "code": "178780",
-    "price": "2,100",
-    "change": "-105 (-4.76%)",
-    "changePercent": -4.76,
-    "volume": "13,516",
-    "volumeRaw": 13516,
+    "rank": 15,
+    "name": "CJ 바이오사이언스",
+    "code": "311690",
+    "price": "2,990",
+    "change": "+60 (+2.05%)",
+    "changePercent": 2.05,
+    "volume": "5,996",
+    "volumeRaw": 5996,
     "marketCap": "391억",
     "marketCapRaw": 391,
     "flags": {
@@ -15,7 +15,7 @@
       "hasMajorHolderChange": false,
       "hasPurposeAddition": false,
       "hasLawsuit": true,
-      "lawsuitDetail": "소송등의제기ㆍ신청(경영권분쟁소송)              (주주총회결의 무효 등의 소)",
+      "lawsuitDetail": "소송등의판결ㆍ결정(일정금액이상의청구)              ",
       "hasCB": false,
       "cbCount": 0,
       "volatilityScore": 25
