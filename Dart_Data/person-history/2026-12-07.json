@@ -1,21 +1,36 @@
 {
-  "generatedAt": "2026-12-07T08:30:44.250Z",
+  "generatedAt": "2026-12-07T22:55:55.329Z",
   "totalDisclosures": 500,
-  "uniquePersons": 412,
+  "uniquePersons": 409,
   "persons": [
+    {
+      "key": "씨스퀘어자산운용_unknown",
+      "name": "씨스퀘어자산운용",
+      "count": 2
+    },
+    {
+      "key": "엑스페릭스_unknown",
+      "name": "엑스페릭스",
+      "count": 2
+    },
+    {
+      "key": "에스티큐브앤컴퍼니_unknown",
+      "name": "에스티큐브앤컴퍼니",
+      "count": 2
+    },
+    {
+      "key": "한정훈_unknown",
+      "name": "한정훈",
+      "count": 1
+    },
     {
       "key": "이학철_unknown",
       "name": "이학철",
-      "count": 2
+      "count": 3
     },
     {
       "key": "루멘스바이오스_unknown",
       "name": "루멘스바이오스",
-      "count": 1
-    },
-    {
-      "key": "씨스퀘어자산운용_unknown",
-      "name": "씨스퀘어자산운용",
       "count": 1
     },
     {
@@ -71,7 +86,7 @@
     {
       "key": "최동호_unknown",
       "name": "최동호",
-      "count": 2
+      "count": 1
     },
     {
       "key": "강정석_unknown",
@@ -2031,36 +2046,6 @@
     {
       "key": "김은주_unknown",
       "name": "김은주",
-      "count": 1
-    },
-    {
-      "key": "얼라인파트너스자산운용_unknown",
-      "name": "얼라인파트너스자산운용",
-      "count": 1
-    },
-    {
-      "key": "박지훈_unknown",
-      "name": "박지훈",
-      "count": 1
-    },
-    {
-      "key": "에스넷_unknown",
-      "name": "에스넷",
-      "count": 1
-    },
-    {
-      "key": "조승필_unknown",
-      "name": "조승필",
-      "count": 1
-    },
-    {
-      "key": "허우영_unknown",
-      "name": "허우영",
-      "count": 1
-    },
-    {
-      "key": "박대현_unknown",
-      "name": "박대현",
       "count": 1
     }
   ]
