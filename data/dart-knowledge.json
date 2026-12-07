@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T07:31:50.790Z",
+  "generatedAt": "2026-12-07T22:35:10.294Z",
   "totalCompanies": 0,
   "totalDisclosures": 0,
   "categories": {
@@ -11,8 +11,8 @@
   },
   "companies": {},
   "dailyReport": {
-    "highRiskCount": 12,
-    "totalSignals": 40,
+    "highRiskCount": 14,
+    "totalSignals": 44,
     "topRisks": [
       {
         "name": "테크트랜스",
@@ -23,19 +23,19 @@
         ]
       },
       {
+        "name": "서원",
+        "score": 75,
+        "signals": [
+          "대주주변경",
+          "상장폐지위험"
+        ]
+      },
+      {
         "name": "라닉스",
         "score": 60,
         "signals": [
           "CB발행",
           "CB리픽싱",
-          "상장폐지위험"
-        ]
-      },
-      {
-        "name": "서원",
-        "score": 55,
-        "signals": [
-          "대주주변경",
           "상장폐지위험"
         ]
       },
@@ -76,14 +76,14 @@
         ]
       },
       {
-        "name": "덱스터",
+        "name": "깨끗한나라",
         "score": 35,
         "signals": [
           "상장폐지위험"
         ]
       },
       {
-        "name": "한국유니온제약",
+        "name": "덱스터",
         "score": 35,
         "signals": [
           "상장폐지위험"

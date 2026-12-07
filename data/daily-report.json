@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-07T07:31:50.789Z",
+  "generatedAt": "2026-12-07T22:35:10.292Z",
   "period": {
     "from": "20261130",
     "to": "20261207"
   },
-  "totalCompanies": 83,
-  "totalDisclosures": 133,
+  "totalCompanies": 90,
+  "totalDisclosures": 147,
   "rules": [
     {
       "key": "NAME_CHANGE",
@@ -119,10 +119,57 @@
       ]
     },
     {
+      "stockCode": "021050",
+      "corpCode": "00131197",
+      "name": "서원",
+      "totalDisclosures": 4,
+      "signals": [
+        {
+          "rule": "대주주변경",
+          "weight": 40,
+          "count": 2,
+          "latestDate": "2026-12-07"
+        },
+        {
+          "rule": "상장폐지위험",
+          "weight": 35,
+          "count": 1,
+          "latestDate": "2026-12-02"
+        }
+      ],
+      "riskScore": 75,
+      "recentDisclosures": [
+        {
+          "date": "20261203",
+          "rceptNo": "20261203000158",
+          "title": "주요사항보고서(자기주식취득결정)",
+          "type": "B"
+        },
+        {
+          "date": "20261207",
+          "rceptNo": "20261207800727",
+          "title": "최대주주등소유주식변동신고서              ",
+          "type": "I"
+        },
+        {
+          "date": "20261203",
+          "rceptNo": "20261203800482",
+          "title": "최대주주등소유주식변동신고서              ",
+          "type": "I"
+        },
+        {
+          "date": "20261202",
+          "rceptNo": "20261202800619",
+          "title": "투자유의안내              (관리종목지정 우려 예고)",
+          "type": "I"
+        }
+      ]
+    },
+    {
       "stockCode": "317120",
       "corpCode": "01327092",
       "name": "라닉스",
-      "totalDisclosures": 3,
+      "totalDisclosures": 4,
       "signals": [
         {
           "rule": "CB발행",
@@ -152,6 +199,12 @@
           "type": "B"
         },
         {
+          "date": "20261207",
+          "rceptNo": "20261207900781",
+          "title": "전환청구권행사              ",
+          "type": "I"
+        },
+        {
           "date": "20261202",
           "rceptNo": "20261202900631",
           "title": "전환가액의조정              ",
@@ -161,47 +214,6 @@
           "date": "20261202",
           "rceptNo": "20261202900593",
           "title": "기타시장안내(관리종목지정우려종목)              (시가총액 200억원 미달)",
-          "type": "I"
-        }
-      ]
-    },
-    {
-      "stockCode": "021050",
-      "corpCode": "00131197",
-      "name": "서원",
-      "totalDisclosures": 3,
-      "signals": [
-        {
-          "rule": "대주주변경",
-          "weight": 20,
-          "count": 1,
-          "latestDate": "2026-12-03"
-        },
-        {
-          "rule": "상장폐지위험",
-          "weight": 35,
-          "count": 1,
-          "latestDate": "2026-12-02"
-        }
-      ],
-      "riskScore": 55,
-      "recentDisclosures": [
-        {
-          "date": "20261203",
-          "rceptNo": "20261203000158",
-          "title": "주요사항보고서(자기주식취득결정)",
-          "type": "B"
-        },
-        {
-          "date": "20261203",
-          "rceptNo": "20261203800482",
-          "title": "최대주주등소유주식변동신고서              ",
-          "type": "I"
-        },
-        {
-          "date": "20261202",
-          "rceptNo": "20261202800619",
-          "title": "투자유의안내              (관리종목지정 우려 예고)",
           "type": "I"
         }
       ]
@@ -352,6 +364,29 @@
       ]
     },
     {
+      "stockCode": "004540",
+      "corpCode": "00113492",
+      "name": "깨끗한나라",
+      "totalDisclosures": 1,
+      "signals": [
+        {
+          "rule": "상장폐지위험",
+          "weight": 35,
+          "count": 1,
+          "latestDate": "2026-12-07"
+        }
+      ],
+      "riskScore": 35,
+      "recentDisclosures": [
+        {
+          "date": "20261207",
+          "rceptNo": "20261207800726",
+          "title": "투자유의안내              (깨끗한나라 1우선주 시가총액요건 미달로 인한 상장폐지 우려 예고)",
+          "type": "I"
+        }
+      ]
+    },
+    {
       "stockCode": "206560",
       "corpCode": "01021949",
       "name": "덱스터",
@@ -452,6 +487,41 @@
           "date": "20261130",
           "rceptNo": "20261130601141",
           "title": "타법인주식및출자증권취득결정              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
+      "stockCode": "039980",
+      "corpCode": "00369213",
+      "name": "폴라리스AI",
+      "totalDisclosures": 2,
+      "signals": [
+        {
+          "rule": "대주주변경",
+          "weight": 20,
+          "count": 1,
+          "latestDate": "2026-12-07"
+        },
+        {
+          "rule": "증자/감자",
+          "weight": 10,
+          "count": 1,
+          "latestDate": "2026-12-07"
+        }
+      ],
+      "riskScore": 30,
+      "recentDisclosures": [
+        {
+          "date": "20261207",
+          "rceptNo": "20261207000433",
+          "title": "주요사항보고서(유상증자결정)",
+          "type": "B"
+        },
+        {
+          "date": "20261207",
+          "rceptNo": "20261207900845",
+          "title": "최대주주변경              ",
           "type": "I"
         }
       ]
@@ -565,10 +635,57 @@
       ]
     },
     {
+      "stockCode": "021050",
+      "corpCode": "00131197",
+      "name": "서원",
+      "totalDisclosures": 4,
+      "signals": [
+        {
+          "rule": "대주주변경",
+          "weight": 40,
+          "count": 2,
+          "latestDate": "2026-12-07"
+        },
+        {
+          "rule": "상장폐지위험",
+          "weight": 35,
+          "count": 1,
+          "latestDate": "2026-12-02"
+        }
+      ],
+      "riskScore": 75,
+      "recentDisclosures": [
+        {
+          "date": "20261203",
+          "rceptNo": "20261203000158",
+          "title": "주요사항보고서(자기주식취득결정)",
+          "type": "B"
+        },
+        {
+          "date": "20261207",
+          "rceptNo": "20261207800727",
+          "title": "최대주주등소유주식변동신고서              ",
+          "type": "I"
+        },
+        {
+          "date": "20261203",
+          "rceptNo": "20261203800482",
+          "title": "최대주주등소유주식변동신고서              ",
+          "type": "I"
+        },
+        {
+          "date": "20261202",
+          "rceptNo": "20261202800619",
+          "title": "투자유의안내              (관리종목지정 우려 예고)",
+          "type": "I"
+        }
+      ]
+    },
+    {
       "stockCode": "317120",
       "corpCode": "01327092",
       "name": "라닉스",
-      "totalDisclosures": 3,
+      "totalDisclosures": 4,
       "signals": [
         {
           "rule": "CB발행",
@@ -598,6 +715,12 @@
           "type": "B"
         },
         {
+          "date": "20261207",
+          "rceptNo": "20261207900781",
+          "title": "전환청구권행사              ",
+          "type": "I"
+        },
+        {
           "date": "20261202",
           "rceptNo": "20261202900631",
           "title": "전환가액의조정              ",
@@ -607,47 +730,6 @@
           "date": "20261202",
           "rceptNo": "20261202900593",
           "title": "기타시장안내(관리종목지정우려종목)              (시가총액 200억원 미달)",
-          "type": "I"
-        }
-      ]
-    },
-    {
-      "stockCode": "021050",
-      "corpCode": "00131197",
-      "name": "서원",
-      "totalDisclosures": 3,
-      "signals": [
-        {
-          "rule": "대주주변경",
-          "weight": 20,
-          "count": 1,
-          "latestDate": "2026-12-03"
-        },
-        {
-          "rule": "상장폐지위험",
-          "weight": 35,
-          "count": 1,
-          "latestDate": "2026-12-02"
-        }
-      ],
-      "riskScore": 55,
-      "recentDisclosures": [
-        {
-          "date": "20261203",
-          "rceptNo": "20261203000158",
-          "title": "주요사항보고서(자기주식취득결정)",
-          "type": "B"
-        },
-        {
-          "date": "20261203",
-          "rceptNo": "20261203800482",
-          "title": "최대주주등소유주식변동신고서              ",
-          "type": "I"
-        },
-        {
-          "date": "20261202",
-          "rceptNo": "20261202800619",
-          "title": "투자유의안내              (관리종목지정 우려 예고)",
           "type": "I"
         }
       ]
@@ -798,6 +880,29 @@
       ]
     },
     {
+      "stockCode": "004540",
+      "corpCode": "00113492",
+      "name": "깨끗한나라",
+      "totalDisclosures": 1,
+      "signals": [
+        {
+          "rule": "상장폐지위험",
+          "weight": 35,
+          "count": 1,
+          "latestDate": "2026-12-07"
+        }
+      ],
+      "riskScore": 35,
+      "recentDisclosures": [
+        {
+          "date": "20261207",
+          "rceptNo": "20261207800726",
+          "title": "투자유의안내              (깨끗한나라 1우선주 시가총액요건 미달로 인한 상장폐지 우려 예고)",
+          "type": "I"
+        }
+      ]
+    },
+    {
       "stockCode": "206560",
       "corpCode": "01021949",
       "name": "덱스터",
@@ -903,6 +1008,41 @@
       ]
     },
     {
+      "stockCode": "039980",
+      "corpCode": "00369213",
+      "name": "폴라리스AI",
+      "totalDisclosures": 2,
+      "signals": [
+        {
+          "rule": "대주주변경",
+          "weight": 20,
+          "count": 1,
+          "latestDate": "2026-12-07"
+        },
+        {
+          "rule": "증자/감자",
+          "weight": 10,
+          "count": 1,
+          "latestDate": "2026-12-07"
+        }
+      ],
+      "riskScore": 30,
+      "recentDisclosures": [
+        {
+          "date": "20261207",
+          "rceptNo": "20261207000433",
+          "title": "주요사항보고서(유상증자결정)",
+          "type": "B"
+        },
+        {
+          "date": "20261207",
+          "rceptNo": "20261207900845",
+          "title": "최대주주변경              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
       "stockCode": "065570",
       "corpCode": "00288343",
       "name": "삼영이엔씨",
@@ -976,7 +1116,7 @@
       "stockCode": "114630",
       "corpCode": "00663669",
       "name": "폴라리스우노",
-      "totalDisclosures": 2,
+      "totalDisclosures": 3,
       "signals": [
         {
           "rule": "사명변경",
@@ -987,6 +1127,12 @@
       ],
       "riskScore": 25,
       "recentDisclosures": [
+        {
+          "date": "20261207",
+          "rceptNo": "20261207900698",
+          "title": "대표이사변경              ",
+          "type": "I"
+        },
         {
           "date": "20261207",
           "rceptNo": "20261207900662",
@@ -1095,6 +1241,29 @@
           "date": "20261207",
           "rceptNo": "20261207800478",
           "title": "최대주주등소유주식변동신고서              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
+      "stockCode": "186230",
+      "corpCode": "00602279",
+      "name": "그린플러스",
+      "totalDisclosures": 1,
+      "signals": [
+        {
+          "rule": "대주주변경",
+          "weight": 20,
+          "count": 1,
+          "latestDate": "2026-12-07"
+        }
+      ],
+      "riskScore": 20,
+      "recentDisclosures": [
+        {
+          "date": "20261207",
+          "rceptNo": "20261207900723",
+          "title": "[기재정정]최대주주변경을수반하는주식양수도계약체결              ",
           "type": "I"
         }
       ]
@@ -1528,6 +1697,44 @@
       ]
     },
     {
+      "stockCode": "450330",
+      "corpCode": "01663569",
+      "name": "하스",
+      "totalDisclosures": 1,
+      "signals": [],
+      "riskScore": 0,
+      "recentDisclosures": [
+        {
+          "date": "20261204",
+          "rceptNo": "20261204900524",
+          "title": "주식매수선택권행사              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
+      "stockCode": "115610",
+      "corpCode": "00694942",
+      "name": "이미지스",
+      "totalDisclosures": 2,
+      "signals": [],
+      "riskScore": 0,
+      "recentDisclosures": [
+        {
+          "date": "20261207",
+          "rceptNo": "20261207900906",
+          "title": "[첨부정정]주주총회소집결의              (임시주주총회)",
+          "type": "I"
+        },
+        {
+          "date": "20261207",
+          "rceptNo": "20261207900417",
+          "title": "[기재정정]주주총회소집결의              (임시주주총회)",
+          "type": "I"
+        }
+      ]
+    },
+    {
       "stockCode": "352480",
       "corpCode": "01226410",
       "name": "씨앤씨인터내셔널",
@@ -1653,6 +1860,22 @@
           "date": "20261130",
           "rceptNo": "20261130900583",
           "title": "신규시설투자등              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
+      "stockCode": "263860",
+      "corpCode": "00962223",
+      "name": "지니언스",
+      "totalDisclosures": 1,
+      "signals": [],
+      "riskScore": 0,
+      "recentDisclosures": [
+        {
+          "date": "20261207",
+          "rceptNo": "20261207900737",
+          "title": "교환청구권행사              ",
           "type": "I"
         }
       ]
@@ -1847,6 +2070,22 @@
           "date": "20261202",
           "rceptNo": "20261202600300",
           "title": "주식소각결정              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
+      "stockCode": "0015M0",
+      "corpCode": "00534729",
+      "name": "디티에스",
+      "totalDisclosures": 1,
+      "signals": [],
+      "riskScore": 0,
+      "recentDisclosures": [
+        {
+          "date": "20261207",
+          "rceptNo": "20261207900650",
+          "title": "기업가치제고계획(자율공시)              ",
           "type": "I"
         }
       ]
@@ -2083,10 +2322,22 @@
       "stockCode": "078160",
       "corpCode": "00453929",
       "name": "메디포스트",
-      "totalDisclosures": 1,
+      "totalDisclosures": 3,
       "signals": [],
       "riskScore": 0,
       "recentDisclosures": [
+        {
+          "date": "20261207",
+          "rceptNo": "20261207000380",
+          "title": "주요사항보고서(회사합병결정)",
+          "type": "B"
+        },
+        {
+          "date": "20261207",
+          "rceptNo": "20261207900876",
+          "title": "주주명부폐쇄기간또는기준일설정              ",
+          "type": "I"
+        },
         {
           "date": "20261130",
           "rceptNo": "20261130900627",
