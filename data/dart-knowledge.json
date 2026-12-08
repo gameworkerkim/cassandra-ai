@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T10:38:11.752Z",
+  "generatedAt": "2026-12-08T21:14:15.073Z",
   "totalCompanies": 0,
   "totalDisclosures": 0,
   "categories": {
@@ -11,8 +11,8 @@
   },
   "companies": {},
   "dailyReport": {
-    "highRiskCount": 17,
-    "totalSignals": 45,
+    "highRiskCount": 18,
+    "totalSignals": 46,
     "topRisks": [
       {
         "name": "캐스텍코리아",
@@ -88,7 +88,7 @@
         ]
       },
       {
-        "name": "이지트로닉스",
+        "name": "스튜디오미르",
         "score": 35,
         "signals": [
           "상장폐지위험"

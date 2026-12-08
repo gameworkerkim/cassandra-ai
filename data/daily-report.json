@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-08T10:38:11.751Z",
+  "generatedAt": "2026-12-08T21:14:15.073Z",
   "period": {
     "from": "20261201",
     "to": "20261208"
   },
-  "totalCompanies": 77,
-  "totalDisclosures": 139,
+  "totalCompanies": 79,
+  "totalDisclosures": 141,
   "rules": [
     {
       "key": "NAME_CHANGE",
@@ -478,6 +478,29 @@
           "date": "20261207",
           "rceptNo": "20261207800587",
           "title": "최대주주등소유주식변동신고서              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
+      "stockCode": "408900",
+      "corpCode": "01139965",
+      "name": "스튜디오미르",
+      "totalDisclosures": 1,
+      "signals": [
+        {
+          "rule": "상장폐지위험",
+          "weight": 35,
+          "count": 1,
+          "latestDate": "2026-12-01"
+        }
+      ],
+      "riskScore": 35,
+      "recentDisclosures": [
+        {
+          "date": "20261201",
+          "rceptNo": "20261201900824",
+          "title": "기타시장안내(관리종목지정우려종목)              (주가 1,000원 미달)",
           "type": "I"
         }
       ]
@@ -1152,6 +1175,29 @@
       ]
     },
     {
+      "stockCode": "408900",
+      "corpCode": "01139965",
+      "name": "스튜디오미르",
+      "totalDisclosures": 1,
+      "signals": [
+        {
+          "rule": "상장폐지위험",
+          "weight": 35,
+          "count": 1,
+          "latestDate": "2026-12-01"
+        }
+      ],
+      "riskScore": 35,
+      "recentDisclosures": [
+        {
+          "date": "20261201",
+          "rceptNo": "20261201900824",
+          "title": "기타시장안내(관리종목지정우려종목)              (주가 1,000원 미달)",
+          "type": "I"
+        }
+      ]
+    },
+    {
       "stockCode": "377330",
       "corpCode": "01140837",
       "name": "이지트로닉스",
@@ -1812,6 +1858,22 @@
           "date": "20261204",
           "rceptNo": "20261204800825",
           "title": "전환청구권ㆍ신주인수권ㆍ교환청구권행사              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
+      "stockCode": "290520",
+      "corpCode": "00961570",
+      "name": "신도기연",
+      "totalDisclosures": 1,
+      "signals": [],
+      "riskScore": 0,
+      "recentDisclosures": [
+        {
+          "date": "20261203",
+          "rceptNo": "20261203900339",
+          "title": "단일판매ㆍ공급계약체결              ",
           "type": "I"
         }
       ]
