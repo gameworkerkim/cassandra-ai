@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T22:35:10.294Z",
+  "generatedAt": "2026-12-08T10:38:11.752Z",
   "totalCompanies": 0,
   "totalDisclosures": 0,
   "categories": {
@@ -11,9 +11,18 @@
   },
   "companies": {},
   "dailyReport": {
-    "highRiskCount": 14,
-    "totalSignals": 44,
+    "highRiskCount": 17,
+    "totalSignals": 45,
     "topRisks": [
+      {
+        "name": "캐스텍코리아",
+        "score": 100,
+        "signals": [
+          "소송/분쟁",
+          "CB발행",
+          "증자/감자"
+        ]
+      },
       {
         "name": "테크트랜스",
         "score": 90,
@@ -32,7 +41,7 @@
       },
       {
         "name": "라닉스",
-        "score": 60,
+        "score": 70,
         "signals": [
           "CB발행",
           "CB리픽싱",
@@ -47,6 +56,14 @@
         ]
       },
       {
+        "name": "영진약품",
+        "score": 45,
+        "signals": [
+          "CB발행",
+          "상장폐지위험"
+        ]
+      },
+      {
         "name": "엑셀세라퓨틱스",
         "score": 45,
         "signals": [
@@ -55,35 +72,23 @@
         ]
       },
       {
+        "name": "그린플러스",
+        "score": 40,
+        "signals": [
+          "대주주변경",
+          "CB발행",
+          "증자/감자"
+        ]
+      },
+      {
+        "name": "SK가스",
+        "score": 40,
+        "signals": [
+          "대주주변경"
+        ]
+      },
+      {
         "name": "이지트로닉스",
-        "score": 35,
-        "signals": [
-          "상장폐지위험"
-        ]
-      },
-      {
-        "name": "영진약품",
-        "score": 35,
-        "signals": [
-          "상장폐지위험"
-        ]
-      },
-      {
-        "name": "SM C&C",
-        "score": 35,
-        "signals": [
-          "상장폐지위험"
-        ]
-      },
-      {
-        "name": "깨끗한나라",
-        "score": 35,
-        "signals": [
-          "상장폐지위험"
-        ]
-      },
-      {
-        "name": "덱스터",
         "score": 35,
         "signals": [
           "상장폐지위험"
