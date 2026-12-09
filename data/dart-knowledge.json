@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T21:14:15.073Z",
+  "generatedAt": "2026-12-09T10:49:57.705Z",
   "totalCompanies": 0,
   "totalDisclosures": 0,
   "categories": {
@@ -11,8 +11,8 @@
   },
   "companies": {},
   "dailyReport": {
-    "highRiskCount": 18,
-    "totalSignals": 46,
+    "highRiskCount": 16,
+    "totalSignals": 39,
     "topRisks": [
       {
         "name": "캐스텍코리아",
@@ -49,26 +49,25 @@
         ]
       },
       {
-        "name": "바이오노트",
-        "score": 50,
+        "name": "SK가스",
+        "score": 60,
         "signals": [
-          "소송/분쟁"
+          "대주주변경"
         ]
       },
       {
-        "name": "영진약품",
+        "name": "폴라리스우노",
         "score": 45,
         "signals": [
-          "CB발행",
-          "상장폐지위험"
+          "사명변경",
+          "대주주변경"
         ]
       },
       {
-        "name": "엑셀세라퓨틱스",
-        "score": 45,
+        "name": "오뚜기",
+        "score": 40,
         "signals": [
-          "증자/감자",
-          "상장폐지위험"
+          "대주주변경"
         ]
       },
       {
@@ -81,14 +80,14 @@
         ]
       },
       {
-        "name": "SK가스",
-        "score": 40,
+        "name": "이지트로닉스",
+        "score": 35,
         "signals": [
-          "대주주변경"
+          "상장폐지위험"
         ]
       },
       {
-        "name": "스튜디오미르",
+        "name": "SM C&C",
         "score": 35,
         "signals": [
           "상장폐지위험"
