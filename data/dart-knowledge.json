@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T23:57:26.590Z",
+  "generatedAt": "2026-12-10T14:03:44.559Z",
   "totalCompanies": 0,
   "totalDisclosures": 0,
   "categories": {
@@ -12,7 +12,7 @@
   "companies": {},
   "dailyReport": {
     "highRiskCount": 16,
-    "totalSignals": 40,
+    "totalSignals": 38,
     "topRisks": [
       {
         "name": "캐스텍코리아",
@@ -25,26 +25,9 @@
       },
       {
         "name": "테크트랜스",
-        "score": 90,
+        "score": 80,
         "signals": [
           "증자/감자",
-          "상장폐지위험"
-        ]
-      },
-      {
-        "name": "서원",
-        "score": 75,
-        "signals": [
-          "대주주변경",
-          "상장폐지위험"
-        ]
-      },
-      {
-        "name": "라닉스",
-        "score": 70,
-        "signals": [
-          "CB발행",
-          "CB리픽싱",
           "상장폐지위험"
         ]
       },
@@ -64,6 +47,13 @@
         ]
       },
       {
+        "name": "셀루메드",
+        "score": 40,
+        "signals": [
+          "횡령/배임"
+        ]
+      },
+      {
         "name": "오뚜기",
         "score": 40,
         "signals": [
@@ -77,6 +67,13 @@
           "대주주변경",
           "CB발행",
           "증자/감자"
+        ]
+      },
+      {
+        "name": "서원",
+        "score": 40,
+        "signals": [
+          "대주주변경"
         ]
       },
       {
