@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-09T10:49:57.704Z",
+  "generatedAt": "2026-12-09T23:57:26.589Z",
   "period": {
     "from": "20261202",
     "to": "20261209"
   },
-  "totalCompanies": 71,
-  "totalDisclosures": 131,
+  "totalCompanies": 72,
+  "totalDisclosures": 133,
   "rules": [
     {
       "key": "NAME_CHANGE",
@@ -1413,6 +1413,35 @@
           "date": "20261203",
           "rceptNo": "20261203800344",
           "title": "소송등의판결ㆍ결정              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
+      "stockCode": "034590",
+      "corpCode": "00145862",
+      "name": "인천도시가스",
+      "totalDisclosures": 2,
+      "signals": [
+        {
+          "rule": "대주주변경",
+          "weight": 20,
+          "count": 1,
+          "latestDate": "2026-12-09"
+        }
+      ],
+      "riskScore": 20,
+      "recentDisclosures": [
+        {
+          "date": "20261209",
+          "rceptNo": "20261209800647",
+          "title": "최대주주등소유주식변동신고서              ",
+          "type": "I"
+        },
+        {
+          "date": "20261204",
+          "rceptNo": "20261204800545",
+          "title": "주주명부폐쇄기간또는기준일설정              ",
           "type": "I"
         }
       ]

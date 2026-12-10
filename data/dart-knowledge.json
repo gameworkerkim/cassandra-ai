@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T10:49:57.705Z",
+  "generatedAt": "2026-12-09T23:57:26.590Z",
   "totalCompanies": 0,
   "totalDisclosures": 0,
   "categories": {
@@ -12,7 +12,7 @@
   "companies": {},
   "dailyReport": {
     "highRiskCount": 16,
-    "totalSignals": 39,
+    "totalSignals": 40,
     "topRisks": [
       {
         "name": "캐스텍코리아",
