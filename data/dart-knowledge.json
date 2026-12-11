@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T14:03:44.559Z",
+  "generatedAt": "2026-12-11T02:24:17.690Z",
   "totalCompanies": 0,
   "totalDisclosures": 0,
   "categories": {
@@ -11,26 +11,9 @@
   },
   "companies": {},
   "dailyReport": {
-    "highRiskCount": 16,
-    "totalSignals": 38,
+    "highRiskCount": 10,
+    "totalSignals": 27,
     "topRisks": [
-      {
-        "name": "캐스텍코리아",
-        "score": 100,
-        "signals": [
-          "소송/분쟁",
-          "CB발행",
-          "증자/감자"
-        ]
-      },
-      {
-        "name": "테크트랜스",
-        "score": 80,
-        "signals": [
-          "증자/감자",
-          "상장폐지위험"
-        ]
-      },
       {
         "name": "SK가스",
         "score": 60,
@@ -70,24 +53,39 @@
         ]
       },
       {
-        "name": "서원",
-        "score": 40,
-        "signals": [
-          "대주주변경"
-        ]
-      },
-      {
-        "name": "이지트로닉스",
-        "score": 35,
-        "signals": [
-          "상장폐지위험"
-        ]
-      },
-      {
         "name": "SM C&C",
         "score": 35,
         "signals": [
           "상장폐지위험"
+        ]
+      },
+      {
+        "name": "엑셀세라퓨틱스",
+        "score": 35,
+        "signals": [
+          "상장폐지위험"
+        ]
+      },
+      {
+        "name": "깨끗한나라",
+        "score": 35,
+        "signals": [
+          "상장폐지위험"
+        ]
+      },
+      {
+        "name": "덱스터",
+        "score": 35,
+        "signals": [
+          "상장폐지위험"
+        ]
+      },
+      {
+        "name": "폴라리스AI",
+        "score": 30,
+        "signals": [
+          "대주주변경",
+          "증자/감자"
         ]
       }
     ]
