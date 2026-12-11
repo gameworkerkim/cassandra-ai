@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T02:24:17.690Z",
+  "generatedAt": "2026-12-11T14:37:54.686Z",
   "totalCompanies": 0,
   "totalDisclosures": 0,
   "categories": {
@@ -12,8 +12,15 @@
   "companies": {},
   "dailyReport": {
     "highRiskCount": 10,
-    "totalSignals": 27,
+    "totalSignals": 30,
     "topRisks": [
+      {
+        "name": "오뚜기",
+        "score": 60,
+        "signals": [
+          "대주주변경"
+        ]
+      },
       {
         "name": "SK가스",
         "score": 60,
@@ -34,13 +41,6 @@
         "score": 40,
         "signals": [
           "횡령/배임"
-        ]
-      },
-      {
-        "name": "오뚜기",
-        "score": 40,
-        "signals": [
-          "대주주변경"
         ]
       },
       {
