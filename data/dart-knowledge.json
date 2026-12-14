@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T00:38:10.400Z",
+  "generatedAt": "2026-12-14T13:33:51.877Z",
   "totalCompanies": 0,
   "totalDisclosures": 0,
   "categories": {
@@ -11,8 +11,8 @@
   },
   "companies": {},
   "dailyReport": {
-    "highRiskCount": 8,
-    "totalSignals": 24,
+    "highRiskCount": 11,
+    "totalSignals": 32,
     "topRisks": [
       {
         "name": "오뚜기",
@@ -26,6 +26,14 @@
         "score": 60,
         "signals": [
           "대주주변경"
+        ]
+      },
+      {
+        "name": "제일엠앤에스",
+        "score": 55,
+        "signals": [
+          "증자/감자",
+          "상장폐지위험"
         ]
       },
       {
@@ -64,6 +72,13 @@
         "score": 35,
         "signals": [
           "상장폐지위험"
+        ]
+      },
+      {
+        "name": "시선AI",
+        "score": 30,
+        "signals": [
+          "CB발행"
         ]
       },
       {
