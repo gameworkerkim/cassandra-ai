@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-13T12:55:23.475Z",
+  "generatedAt": "2026-12-14T00:38:10.399Z",
   "period": {
-    "from": "20261206",
-    "to": "20261213"
+    "from": "20261207",
+    "to": "20261214"
   },
   "totalCompanies": 92,
-  "totalDisclosures": 155,
+  "totalDisclosures": 156,
   "rules": [
     {
       "key": "NAME_CHANGE",
@@ -1935,7 +1935,7 @@
       "stockCode": "078160",
       "corpCode": "00453929",
       "name": "메디포스트",
-      "totalDisclosures": 3,
+      "totalDisclosures": 4,
       "signals": [],
       "riskScore": 0,
       "recentDisclosures": [
@@ -1950,6 +1950,12 @@
           "rceptNo": "20261207000380",
           "title": "주요사항보고서(회사합병결정)",
           "type": "B"
+        },
+        {
+          "date": "20261214",
+          "rceptNo": "20261214900007",
+          "title": "투자판단관련주요경영사항(임상시험계획승인신청)              (무릎 골관절염 환자를 대상으로 SMUP-IA-01의 국내 임상2b상 임상시험계획승인신청(IND))",
+          "type": "I"
         },
         {
           "date": "20261207",
