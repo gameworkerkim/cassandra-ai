@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-15T06:15:43.120Z",
+  "generatedAt": "2026-12-15T19:14:41.434Z",
   "period": {
     "from": "20261208",
     "to": "20261215"
   },
-  "totalCompanies": 178,
-  "totalDisclosures": 270,
+  "totalCompanies": 211,
+  "totalDisclosures": 330,
   "rules": [
     {
       "key": "NAME_CHANGE",
@@ -216,7 +216,7 @@
       "stockCode": "049180",
       "corpCode": "00310156",
       "name": "셀루메드",
-      "totalDisclosures": 3,
+      "totalDisclosures": 4,
       "signals": [
         {
           "rule": "횡령/배임",
@@ -227,6 +227,12 @@
       ],
       "riskScore": 40,
       "recentDisclosures": [
+        {
+          "date": "20261215",
+          "rceptNo": "20261215901132",
+          "title": "주주명부폐쇄기간또는기준일설정              ",
+          "type": "I"
+        },
         {
           "date": "20261214",
           "rceptNo": "20261214901119",
@@ -251,7 +257,7 @@
       "stockCode": "340810",
       "corpCode": "01315042",
       "name": "시선AI",
-      "totalDisclosures": 3,
+      "totalDisclosures": 6,
       "signals": [
         {
           "rule": "CB발행",
@@ -267,6 +273,24 @@
           "rceptNo": "20261214000483",
           "title": "[기재정정]주요사항보고서(전환사채권발행결정)",
           "type": "B"
+        },
+        {
+          "date": "20261215",
+          "rceptNo": "20261215901517",
+          "title": "[기재정정]전환청구권행사              ",
+          "type": "I"
+        },
+        {
+          "date": "20261215",
+          "rceptNo": "20261215901450",
+          "title": "전환청구권행사              ",
+          "type": "I"
+        },
+        {
+          "date": "20261215",
+          "rceptNo": "20261215901330",
+          "title": "주주명부폐쇄기간또는기준일설정              ",
+          "type": "I"
         },
         {
           "date": "20261214",
@@ -470,7 +494,7 @@
       "stockCode": "049180",
       "corpCode": "00310156",
       "name": "셀루메드",
-      "totalDisclosures": 3,
+      "totalDisclosures": 4,
       "signals": [
         {
           "rule": "횡령/배임",
@@ -481,6 +505,12 @@
       ],
       "riskScore": 40,
       "recentDisclosures": [
+        {
+          "date": "20261215",
+          "rceptNo": "20261215901132",
+          "title": "주주명부폐쇄기간또는기준일설정              ",
+          "type": "I"
+        },
         {
           "date": "20261214",
           "rceptNo": "20261214901119",
@@ -505,7 +535,7 @@
       "stockCode": "340810",
       "corpCode": "01315042",
       "name": "시선AI",
-      "totalDisclosures": 3,
+      "totalDisclosures": 6,
       "signals": [
         {
           "rule": "CB발행",
@@ -521,6 +551,24 @@
           "rceptNo": "20261214000483",
           "title": "[기재정정]주요사항보고서(전환사채권발행결정)",
           "type": "B"
+        },
+        {
+          "date": "20261215",
+          "rceptNo": "20261215901517",
+          "title": "[기재정정]전환청구권행사              ",
+          "type": "I"
+        },
+        {
+          "date": "20261215",
+          "rceptNo": "20261215901450",
+          "title": "전환청구권행사              ",
+          "type": "I"
+        },
+        {
+          "date": "20261215",
+          "rceptNo": "20261215901330",
+          "title": "주주명부폐쇄기간또는기준일설정              ",
+          "type": "I"
         },
         {
           "date": "20261214",
@@ -690,7 +738,7 @@
       "stockCode": "186230",
       "corpCode": "00602279",
       "name": "그린플러스",
-      "totalDisclosures": 4,
+      "totalDisclosures": 5,
       "signals": [
         {
           "rule": "CB발행",
@@ -718,6 +766,12 @@
           "rceptNo": "20261208000292",
           "title": "[기재정정]주요사항보고서(전환사채권발행결정)",
           "type": "B"
+        },
+        {
+          "date": "20261215",
+          "rceptNo": "20261215901700",
+          "title": "[기재정정]단일판매ㆍ공급계약체결(자율공시)              ",
+          "type": "I"
         },
         {
           "date": "20261211",
@@ -844,6 +898,47 @@
       ]
     },
     {
+      "stockCode": "052420",
+      "corpCode": "00350048",
+      "name": "오성첨단소재",
+      "totalDisclosures": 4,
+      "signals": [
+        {
+          "rule": "CB리픽싱",
+          "weight": 15,
+          "count": 1,
+          "latestDate": "2026-12-15"
+        }
+      ],
+      "riskScore": 15,
+      "recentDisclosures": [
+        {
+          "date": "20261215",
+          "rceptNo": "20261215901264",
+          "title": "현금ㆍ현물배당결정              ",
+          "type": "I"
+        },
+        {
+          "date": "20261215",
+          "rceptNo": "20261215901249",
+          "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정              ",
+          "type": "I"
+        },
+        {
+          "date": "20261215",
+          "rceptNo": "20261215901101",
+          "title": "주주명부폐쇄기간또는기준일설정              ",
+          "type": "I"
+        },
+        {
+          "date": "20261215",
+          "rceptNo": "20261215901094",
+          "title": "전환가액의조정              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
       "stockCode": "290740",
       "corpCode": "01141942",
       "name": "액트로",
@@ -948,10 +1043,39 @@
       ]
     },
     {
+      "stockCode": "373110",
+      "corpCode": "01492217",
+      "name": "엑셀세라퓨틱스",
+      "totalDisclosures": 2,
+      "signals": [
+        {
+          "rule": "증자/감자",
+          "weight": 10,
+          "count": 1,
+          "latestDate": "2026-12-15"
+        }
+      ],
+      "riskScore": 10,
+      "recentDisclosures": [
+        {
+          "date": "20261215",
+          "rceptNo": "20261215000237",
+          "title": "주요사항보고서(유상증자결정)",
+          "type": "B"
+        },
+        {
+          "date": "20261211",
+          "rceptNo": "20261211900534",
+          "title": "주주명부폐쇄기간또는기준일설정              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
       "stockCode": "317120",
       "corpCode": "01327092",
       "name": "라닉스",
-      "totalDisclosures": 2,
+      "totalDisclosures": 3,
       "signals": [
         {
           "rule": "CB발행",
@@ -969,6 +1093,12 @@
           "type": "B"
         },
         {
+          "date": "20261215",
+          "rceptNo": "20261215901002",
+          "title": "증권발행결과(자율공시)              ",
+          "type": "I"
+        },
+        {
           "date": "20261210",
           "rceptNo": "20261210900538",
           "title": "주주명부폐쇄기간또는기준일설정              ",
@@ -977,42 +1107,39 @@
       ]
     },
     {
-      "stockCode": "078860",
-      "corpCode": "00543204",
-      "name": "아이오케이이엔엠",
-      "totalDisclosures": 4,
-      "signals": [
-        {
-          "rule": "CB발행",
-          "weight": 10,
-          "count": 1,
-          "latestDate": "2026-12-14"
-        }
-      ],
-      "riskScore": 10,
+      "stockCode": "264850",
+      "corpCode": "01199189",
+      "name": "이랜시스",
+      "totalDisclosures": 1,
+      "signals": [],
+      "riskScore": 0,
       "recentDisclosures": [
         {
-          "date": "20261214",
-          "rceptNo": "20261214000425",
-          "title": "주요사항보고서(자기전환사채매도결정)",
-          "type": "B"
-        },
+          "date": "20261208",
+          "rceptNo": "20261208900237",
+          "title": "주주명부폐쇄기간또는기준일설정              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
+      "stockCode": "0091L0",
+      "corpCode": "01795859",
+      "name": "엔키화이트햇",
+      "totalDisclosures": 2,
+      "signals": [],
+      "riskScore": 0,
+      "recentDisclosures": [
         {
-          "date": "20261214",
-          "rceptNo": "20261214901076",
-          "title": "[기재정정]주주총회소집결의              ",
+          "date": "20261215",
+          "rceptNo": "20261215900655",
+          "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정              ",
           "type": "I"
         },
         {
-          "date": "20261211",
-          "rceptNo": "20261211901009",
-          "title": "[기재정정]주주총회소집결의              ",
-          "type": "I"
-        },
-        {
-          "date": "20261210",
-          "rceptNo": "20261210900436",
-          "title": "[기재정정]주주총회소집결의              ",
+          "date": "20261215",
+          "rceptNo": "20261215900632",
+          "title": "주주명부폐쇄기간또는기준일설정              ",
           "type": "I"
         }
       ]
@@ -1136,6 +1263,22 @@
       ]
     },
     {
+      "stockCode": "053300",
+      "corpCode": "00306454",
+      "name": "한국정보인증",
+      "totalDisclosures": 1,
+      "signals": [],
+      "riskScore": 0,
+      "recentDisclosures": [
+        {
+          "date": "20261215",
+          "rceptNo": "20261215901617",
+          "title": "타법인주식및출자증권취득결정              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
       "stockCode": "052860",
       "corpCode": "00365758",
       "name": "아이앤씨",
@@ -1177,10 +1320,16 @@
       "stockCode": "065530",
       "corpCode": "00250137",
       "name": "와이어블",
-      "totalDisclosures": 1,
+      "totalDisclosures": 2,
       "signals": [],
       "riskScore": 0,
       "recentDisclosures": [
+        {
+          "date": "20261215",
+          "rceptNo": "20261215901531",
+          "title": "[기재정정]단일판매ㆍ공급계약체결              ",
+          "type": "I"
+        },
         {
           "date": "20261211",
           "rceptNo": "20261211900535",
@@ -1260,6 +1409,22 @@
       ]
     },
     {
+      "stockCode": "007390",
+      "corpCode": "00117276",
+      "name": "네이처셀",
+      "totalDisclosures": 1,
+      "signals": [],
+      "riskScore": 0,
+      "recentDisclosures": [
+        {
+          "date": "20261215",
+          "rceptNo": "20261215901762",
+          "title": "주주명부폐쇄기간또는기준일설정              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
       "stockCode": "352480",
       "corpCode": "01226410",
       "name": "씨앤씨인터내셔널",
@@ -1295,10 +1460,16 @@
       "stockCode": "000860",
       "corpCode": "00100939",
       "name": "강남제비스코",
-      "totalDisclosures": 1,
+      "totalDisclosures": 2,
       "signals": [],
       "riskScore": 0,
       "recentDisclosures": [
+        {
+          "date": "20261215",
+          "rceptNo": "20261215801194",
+          "title": "기타경영사항(자율공시)              (배당기준일 변경 안내)",
+          "type": "I"
+        },
         {
           "date": "20261215",
           "rceptNo": "20261215800816",
@@ -1318,6 +1489,22 @@
         {
           "date": "20261215",
           "rceptNo": "20261215900336",
+          "title": "주주명부폐쇄기간또는기준일설정              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
+      "stockCode": "090710",
+      "corpCode": "00540429",
+      "name": "휴림로봇",
+      "totalDisclosures": 1,
+      "signals": [],
+      "riskScore": 0,
+      "recentDisclosures": [
+        {
+          "date": "20261215",
+          "rceptNo": "20261215901322",
           "title": "주주명부폐쇄기간또는기준일설정              ",
           "type": "I"
         }
@@ -1349,7 +1536,7 @@
       "stockCode": "029480",
       "corpCode": "00186452",
       "name": "광무",
-      "totalDisclosures": 2,
+      "totalDisclosures": 3,
       "signals": [],
       "riskScore": 0,
       "recentDisclosures": [
@@ -1358,6 +1545,12 @@
           "rceptNo": "20261215000104",
           "title": "주요사항보고서(자기주식취득신탁계약해지결정)",
           "type": "B"
+        },
+        {
+          "date": "20261215",
+          "rceptNo": "20261215901673",
+          "title": "주식소각결정              ",
+          "type": "I"
         },
         {
           "date": "20261215",
@@ -1384,6 +1577,22 @@
       ]
     },
     {
+      "stockCode": "078130",
+      "corpCode": "00104573",
+      "name": "에스엠국일",
+      "totalDisclosures": 1,
+      "signals": [],
+      "riskScore": 0,
+      "recentDisclosures": [
+        {
+          "date": "20261215",
+          "rceptNo": "20261215901377",
+          "title": "주주명부폐쇄기간또는기준일설정              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
       "stockCode": "117670",
       "corpCode": "00605124",
       "name": "알파칩스",
@@ -1395,6 +1604,22 @@
           "date": "20261211",
           "rceptNo": "20261211900585",
           "title": "증권발행결과(자율공시)              (제13회차CB)",
+          "type": "I"
+        }
+      ]
+    },
+    {
+      "stockCode": "030210",
+      "corpCode": "00156859",
+      "name": "다올투자증권",
+      "totalDisclosures": 1,
+      "signals": [],
+      "riskScore": 0,
+      "recentDisclosures": [
+        {
+          "date": "20261215",
+          "rceptNo": "20261215801384",
+          "title": "주주명부폐쇄기간또는기준일설정              ",
           "type": "I"
         }
       ]
@@ -1425,10 +1650,16 @@
       "stockCode": "033790",
       "corpCode": "00276083",
       "name": "피노",
-      "totalDisclosures": 3,
+      "totalDisclosures": 4,
       "signals": [],
       "riskScore": 0,
       "recentDisclosures": [
+        {
+          "date": "20261215",
+          "rceptNo": "20261215901419",
+          "title": "금전대여결정              ",
+          "type": "I"
+        },
         {
           "date": "20261209",
           "rceptNo": "20261209900741",
@@ -1450,10 +1681,32 @@
       ]
     },
     {
+      "stockCode": "031330",
+      "corpCode": "00128661",
+      "name": "에스에이엠티",
+      "totalDisclosures": 2,
+      "signals": [],
+      "riskScore": 0,
+      "recentDisclosures": [
+        {
+          "date": "20261215",
+          "rceptNo": "20261215901113",
+          "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정              ",
+          "type": "I"
+        },
+        {
+          "date": "20261215",
+          "rceptNo": "20261215901106",
+          "title": "주주명부폐쇄기간또는기준일설정              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
       "stockCode": "363250",
       "corpCode": "01437858",
       "name": "진시스템",
-      "totalDisclosures": 2,
+      "totalDisclosures": 3,
       "signals": [],
       "riskScore": 0,
       "recentDisclosures": [
@@ -1462,6 +1715,12 @@
           "rceptNo": "20261208000356",
           "title": "[기재정정]주요사항보고서(유형자산양도결정)",
           "type": "B"
+        },
+        {
+          "date": "20261215",
+          "rceptNo": "20261215900910",
+          "title": "주주명부폐쇄기간또는기준일설정              ",
+          "type": "I"
         },
         {
           "date": "20261214",
@@ -1570,6 +1829,22 @@
       ]
     },
     {
+      "stockCode": "286940",
+      "corpCode": "01262032",
+      "name": "롯데이노베이트",
+      "totalDisclosures": 1,
+      "signals": [],
+      "riskScore": 0,
+      "recentDisclosures": [
+        {
+          "date": "20261215",
+          "rceptNo": "20261215801397",
+          "title": "주주명부폐쇄기간또는기준일설정              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
       "stockCode": "023800",
       "corpCode": "00103510",
       "name": "인지컨트롤스",
@@ -1665,10 +1940,22 @@
       "stockCode": "241840",
       "corpCode": "00975290",
       "name": "에이스토리",
-      "totalDisclosures": 1,
+      "totalDisclosures": 3,
       "signals": [],
       "riskScore": 0,
       "recentDisclosures": [
+        {
+          "date": "20261215",
+          "rceptNo": "20261215901241",
+          "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정              ",
+          "type": "I"
+        },
+        {
+          "date": "20261215",
+          "rceptNo": "20261215901218",
+          "title": "주주명부폐쇄기간또는기준일설정              ",
+          "type": "I"
+        },
         {
           "date": "20261214",
           "rceptNo": "20261214900922",
@@ -1742,6 +2029,22 @@
         {
           "date": "20261215",
           "rceptNo": "20261215900124",
+          "title": "주주명부폐쇄기간또는기준일설정              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
+      "stockCode": "271160",
+      "corpCode": "01025617",
+      "name": "하나에어로",
+      "totalDisclosures": 1,
+      "signals": [],
+      "riskScore": 0,
+      "recentDisclosures": [
+        {
+          "date": "20261215",
+          "rceptNo": "20261215901483",
           "title": "주주명부폐쇄기간또는기준일설정              ",
           "type": "I"
         }
@@ -1824,6 +2127,22 @@
       ]
     },
     {
+      "stockCode": "345290",
+      "corpCode": "00960234",
+      "name": "영광와이케이엠씨",
+      "totalDisclosures": 1,
+      "signals": [],
+      "riskScore": 0,
+      "recentDisclosures": [
+        {
+          "date": "20261215",
+          "rceptNo": "20261215900946",
+          "title": "주주명부폐쇄기간또는기준일설정              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
       "stockCode": "377740",
       "corpCode": "00622787",
       "name": "바이오노트",
@@ -1884,13 +2203,35 @@
       ]
     },
     {
-      "stockCode": "050890",
-      "corpCode": "00364403",
-      "name": "쏠리드",
-      "totalDisclosures": 2,
+      "stockCode": "065150",
+      "corpCode": "00390860",
+      "name": "대산F&B",
+      "totalDisclosures": 1,
       "signals": [],
       "riskScore": 0,
       "recentDisclosures": [
+        {
+          "date": "20261215",
+          "rceptNo": "20261215900961",
+          "title": "주주명부폐쇄기간또는기준일설정              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
+      "stockCode": "050890",
+      "corpCode": "00364403",
+      "name": "쏠리드",
+      "totalDisclosures": 3,
+      "signals": [],
+      "riskScore": 0,
+      "recentDisclosures": [
+        {
+          "date": "20261215",
+          "rceptNo": "20261215901250",
+          "title": "주주명부폐쇄기간또는기준일설정              ",
+          "type": "I"
+        },
         {
           "date": "20261208",
           "rceptNo": "20261208900712",
@@ -1901,6 +2242,46 @@
           "date": "20261208",
           "rceptNo": "20261208900705",
           "title": "타법인주식및출자증권처분결정              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
+      "stockCode": "151860",
+      "corpCode": "00366137",
+      "name": "KG에코솔루션",
+      "totalDisclosures": 5,
+      "signals": [],
+      "riskScore": 0,
+      "recentDisclosures": [
+        {
+          "date": "20261215",
+          "rceptNo": "20261215901505",
+          "title": "현금ㆍ현물배당결정(자회사의 주요경영사항)              ",
+          "type": "I"
+        },
+        {
+          "date": "20261215",
+          "rceptNo": "20261215901402",
+          "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정(자회사의 주요경영사항)              ",
+          "type": "I"
+        },
+        {
+          "date": "20261215",
+          "rceptNo": "20261215901361",
+          "title": "현금ㆍ현물배당결정              ",
+          "type": "I"
+        },
+        {
+          "date": "20261215",
+          "rceptNo": "20261215901317",
+          "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정              ",
+          "type": "I"
+        },
+        {
+          "date": "20261215",
+          "rceptNo": "20261215901135",
+          "title": "주주명부폐쇄기간또는기준일설정              ",
           "type": "I"
         }
       ]
@@ -2137,6 +2518,28 @@
           "date": "20261215",
           "rceptNo": "20261215800192",
           "title": "주주명부폐쇄기간또는기준일설정              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
+      "stockCode": "481850",
+      "corpCode": "01714997",
+      "name": "신한글로벌액티브리츠",
+      "totalDisclosures": 2,
+      "signals": [],
+      "riskScore": 0,
+      "recentDisclosures": [
+        {
+          "date": "20261215",
+          "rceptNo": "20261215801714",
+          "title": "기업설명회(IR)개최(안내공시)              ",
+          "type": "I"
+        },
+        {
+          "date": "20261215",
+          "rceptNo": "20261215801672",
+          "title": "수시공시의무관련사항(공정공시)              ",
           "type": "I"
         }
       ]
@@ -2550,6 +2953,22 @@
       ]
     },
     {
+      "stockCode": "311960",
+      "corpCode": "01290132",
+      "name": "인터로이드",
+      "totalDisclosures": 1,
+      "signals": [],
+      "riskScore": 0,
+      "recentDisclosures": [
+        {
+          "date": "20261215",
+          "rceptNo": "20261215601459",
+          "title": "주주명부폐쇄기간또는기준일설정              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
       "stockCode": "104700",
       "corpCode": "00687711",
       "name": "한국철강",
@@ -2567,6 +2986,22 @@
           "date": "20261211",
           "rceptNo": "20261211800936",
           "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
+      "stockCode": "0077H0",
+      "corpCode": "01877728",
+      "name": "모비콘텐츠테크",
+      "totalDisclosures": 1,
+      "signals": [],
+      "riskScore": 0,
+      "recentDisclosures": [
+        {
+          "date": "20261215",
+          "rceptNo": "20261215600947",
+          "title": "주주명부폐쇄기간또는기준일설정              ",
           "type": "I"
         }
       ]
@@ -2604,6 +3039,44 @@
         {
           "date": "20261214",
           "rceptNo": "20261214900997",
+          "title": "주주명부폐쇄기간또는기준일설정              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
+      "stockCode": "015710",
+      "corpCode": "00187725",
+      "name": "코콤",
+      "totalDisclosures": 2,
+      "signals": [],
+      "riskScore": 0,
+      "recentDisclosures": [
+        {
+          "date": "20261215",
+          "rceptNo": "20261215901408",
+          "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정              ",
+          "type": "I"
+        },
+        {
+          "date": "20261215",
+          "rceptNo": "20261215901401",
+          "title": "주주명부폐쇄기간또는기준일설정              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
+      "stockCode": "133750",
+      "corpCode": "00807555",
+      "name": "메가엠디",
+      "totalDisclosures": 1,
+      "signals": [],
+      "riskScore": 0,
+      "recentDisclosures": [
+        {
+          "date": "20261215",
+          "rceptNo": "20261215901262",
           "title": "주주명부폐쇄기간또는기준일설정              ",
           "type": "I"
         }
@@ -2650,6 +3123,22 @@
       ]
     },
     {
+      "stockCode": "0053F0",
+      "corpCode": "01543043",
+      "name": "티앤이코리아",
+      "totalDisclosures": 1,
+      "signals": [],
+      "riskScore": 0,
+      "recentDisclosures": [
+        {
+          "date": "20261215",
+          "rceptNo": "20261215901357",
+          "title": "주주명부폐쇄기간또는기준일설정              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
       "stockCode": "129890",
       "corpCode": "01207716",
       "name": "앱코",
@@ -2672,6 +3161,28 @@
         {
           "date": "20261214",
           "rceptNo": "20261214900381",
+          "title": "주주명부폐쇄기간또는기준일설정              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
+      "stockCode": "232680",
+      "corpCode": "00911229",
+      "name": "라온로보틱스",
+      "totalDisclosures": 2,
+      "signals": [],
+      "riskScore": 0,
+      "recentDisclosures": [
+        {
+          "date": "20261215",
+          "rceptNo": "20261215901026",
+          "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정              ",
+          "type": "I"
+        },
+        {
+          "date": "20261215",
+          "rceptNo": "20261215900989",
           "title": "주주명부폐쇄기간또는기준일설정              ",
           "type": "I"
         }
@@ -2704,6 +3215,22 @@
         {
           "date": "20261215",
           "rceptNo": "20261215900340",
+          "title": "주주명부폐쇄기간또는기준일설정              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
+      "stockCode": "0015M0",
+      "corpCode": "00534729",
+      "name": "디티에스",
+      "totalDisclosures": 1,
+      "signals": [],
+      "riskScore": 0,
+      "recentDisclosures": [
+        {
+          "date": "20261215",
+          "rceptNo": "20261215901299",
           "title": "주주명부폐쇄기간또는기준일설정              ",
           "type": "I"
         }
@@ -2790,17 +3317,17 @@
       ]
     },
     {
-      "stockCode": "373110",
-      "corpCode": "01492217",
-      "name": "엑셀세라퓨틱스",
+      "stockCode": "039980",
+      "corpCode": "00369213",
+      "name": "폴라리스AI",
       "totalDisclosures": 1,
       "signals": [],
       "riskScore": 0,
       "recentDisclosures": [
         {
-          "date": "20261211",
-          "rceptNo": "20261211900534",
-          "title": "주주명부폐쇄기간또는기준일설정              ",
+          "date": "20261215",
+          "rceptNo": "20261215901736",
+          "title": "증권발행결과(자율공시)              ",
           "type": "I"
         }
       ]
@@ -2828,6 +3355,22 @@
       ]
     },
     {
+      "stockCode": "069410",
+      "corpCode": "00415707",
+      "name": "엔텔스",
+      "totalDisclosures": 1,
+      "signals": [],
+      "riskScore": 0,
+      "recentDisclosures": [
+        {
+          "date": "20261215",
+          "rceptNo": "20261215901770",
+          "title": "주주명부폐쇄기간또는기준일설정              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
       "stockCode": "100030",
       "corpCode": "00641171",
       "name": "인지소프트",
@@ -2844,6 +3387,22 @@
         {
           "date": "20261214",
           "rceptNo": "20261214900224",
+          "title": "주주명부폐쇄기간또는기준일설정              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
+      "stockCode": "065570",
+      "corpCode": "00288343",
+      "name": "삼영이엔씨",
+      "totalDisclosures": 1,
+      "signals": [],
+      "riskScore": 0,
+      "recentDisclosures": [
+        {
+          "date": "20261215",
+          "rceptNo": "20261215901630",
           "title": "주주명부폐쇄기간또는기준일설정              ",
           "type": "I"
         }
@@ -2893,6 +3452,44 @@
           "date": "20261208",
           "rceptNo": "20261208900434",
           "title": "단일판매ㆍ공급계약체결              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
+      "stockCode": "0158S0",
+      "corpCode": "01754737",
+      "name": "엘리스",
+      "totalDisclosures": 1,
+      "signals": [],
+      "riskScore": 0,
+      "recentDisclosures": [
+        {
+          "date": "20261215",
+          "rceptNo": "20261215900970",
+          "title": "주주명부폐쇄기간또는기준일설정              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
+      "stockCode": "007210",
+      "corpCode": "00122898",
+      "name": "벽산",
+      "totalDisclosures": 2,
+      "signals": [],
+      "riskScore": 0,
+      "recentDisclosures": [
+        {
+          "date": "20261215",
+          "rceptNo": "20261215801145",
+          "title": "주주명부폐쇄기간또는기준일설정              ",
+          "type": "I"
+        },
+        {
+          "date": "20261215",
+          "rceptNo": "20261215801151",
+          "title": "기타경영사항(자율공시)              ",
           "type": "I"
         }
       ]
@@ -2974,6 +3571,22 @@
       ]
     },
     {
+      "stockCode": "019550",
+      "corpCode": "00156910",
+      "name": "SBI인베스트먼트",
+      "totalDisclosures": 1,
+      "signals": [],
+      "riskScore": 0,
+      "recentDisclosures": [
+        {
+          "date": "20261215",
+          "rceptNo": "20261215901225",
+          "title": "주주명부폐쇄기간또는기준일설정              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
       "stockCode": "481070",
       "corpCode": "01803927",
       "name": "에이유브랜즈",
@@ -3000,6 +3613,22 @@
         {
           "date": "20261215",
           "rceptNo": "20261215900337",
+          "title": "주주명부폐쇄기간또는기준일설정              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
+      "stockCode": "419120",
+      "corpCode": "01516368",
+      "name": "산돌",
+      "totalDisclosures": 1,
+      "signals": [],
+      "riskScore": 0,
+      "recentDisclosures": [
+        {
+          "date": "20261215",
+          "rceptNo": "20261215900931",
           "title": "주주명부폐쇄기간또는기준일설정              ",
           "type": "I"
         }
@@ -3039,6 +3668,22 @@
           "date": "20261211",
           "rceptNo": "20261211900295",
           "title": "단일판매ㆍ공급계약체결              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
+      "stockCode": "039290",
+      "corpCode": "00243757",
+      "name": "인포뱅크",
+      "totalDisclosures": 1,
+      "signals": [],
+      "riskScore": 0,
+      "recentDisclosures": [
+        {
+          "date": "20261215",
+          "rceptNo": "20261215901727",
+          "title": "주주명부폐쇄기간또는기준일설정              ",
           "type": "I"
         }
       ]
@@ -3254,6 +3899,22 @@
       ]
     },
     {
+      "stockCode": "260970",
+      "corpCode": "00560849",
+      "name": "에스앤디",
+      "totalDisclosures": 1,
+      "signals": [],
+      "riskScore": 0,
+      "recentDisclosures": [
+        {
+          "date": "20261215",
+          "rceptNo": "20261215901376",
+          "title": "주주명부폐쇄기간또는기준일설정              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
       "stockCode": "468670",
       "corpCode": "01801026",
       "name": "브릴스",
@@ -3303,6 +3964,22 @@
           "date": "20261215",
           "rceptNo": "20261215900513",
           "title": "주식소각결정              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
+      "stockCode": "340440",
+      "corpCode": "01416572",
+      "name": "세림B&G",
+      "totalDisclosures": 1,
+      "signals": [],
+      "riskScore": 0,
+      "recentDisclosures": [
+        {
+          "date": "20261215",
+          "rceptNo": "20261215901092",
+          "title": "주주명부폐쇄기간또는기준일설정              ",
           "type": "I"
         }
       ]
@@ -3378,6 +4055,22 @@
       ]
     },
     {
+      "stockCode": "311390",
+      "corpCode": "01219155",
+      "name": "네오크레마",
+      "totalDisclosures": 1,
+      "signals": [],
+      "riskScore": 0,
+      "recentDisclosures": [
+        {
+          "date": "20261215",
+          "rceptNo": "20261215900939",
+          "title": "주주명부폐쇄기간또는기준일설정              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
       "stockCode": "241590",
       "corpCode": "01128613",
       "name": "화승엔터프라이즈",
@@ -3403,10 +4096,22 @@
       "stockCode": "002320",
       "corpCode": "00163512",
       "name": "한진",
-      "totalDisclosures": 1,
+      "totalDisclosures": 3,
       "signals": [],
       "riskScore": 0,
       "recentDisclosures": [
+        {
+          "date": "20261215",
+          "rceptNo": "20261215801699",
+          "title": "타인에대한담보제공결정              ",
+          "type": "I"
+        },
+        {
+          "date": "20261215",
+          "rceptNo": "20261215801697",
+          "title": "타인에대한채무보증결정              ",
+          "type": "I"
+        },
         {
           "date": "20261210",
           "rceptNo": "20261210800144",
@@ -3842,6 +4547,22 @@
         {
           "date": "20261211",
           "rceptNo": "20261211900282",
+          "title": "주주명부폐쇄기간또는기준일설정              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
+      "stockCode": "382900",
+      "corpCode": "01435489",
+      "name": "범한퓨얼셀",
+      "totalDisclosures": 1,
+      "signals": [],
+      "riskScore": 0,
+      "recentDisclosures": [
+        {
+          "date": "20261215",
+          "rceptNo": "20261215900967",
           "title": "주주명부폐쇄기간또는기준일설정              ",
           "type": "I"
         }

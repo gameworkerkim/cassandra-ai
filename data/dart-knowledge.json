@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T06:15:43.121Z",
+  "generatedAt": "2026-12-15T19:14:41.436Z",
   "totalCompanies": 0,
   "totalDisclosures": 0,
   "categories": {
@@ -12,7 +12,7 @@
   "companies": {},
   "dailyReport": {
     "highRiskCount": 6,
-    "totalSignals": 24,
+    "totalSignals": 25,
     "topRisks": [
       {
         "name": "오뚜기",
