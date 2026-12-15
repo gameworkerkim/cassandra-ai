@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T13:33:51.877Z",
+  "generatedAt": "2026-12-15T06:15:43.121Z",
   "totalCompanies": 0,
   "totalDisclosures": 0,
   "categories": {
@@ -11,8 +11,8 @@
   },
   "companies": {},
   "dailyReport": {
-    "highRiskCount": 11,
-    "totalSignals": 32,
+    "highRiskCount": 6,
+    "totalSignals": 24,
     "topRisks": [
       {
         "name": "오뚜기",
@@ -37,41 +37,10 @@
         ]
       },
       {
-        "name": "폴라리스우노",
-        "score": 45,
-        "signals": [
-          "사명변경",
-          "대주주변경"
-        ]
-      },
-      {
         "name": "셀루메드",
         "score": 40,
         "signals": [
           "횡령/배임"
-        ]
-      },
-      {
-        "name": "그린플러스",
-        "score": 40,
-        "signals": [
-          "대주주변경",
-          "CB발행",
-          "증자/감자"
-        ]
-      },
-      {
-        "name": "엑셀세라퓨틱스",
-        "score": 35,
-        "signals": [
-          "상장폐지위험"
-        ]
-      },
-      {
-        "name": "깨끗한나라",
-        "score": 35,
-        "signals": [
-          "상장폐지위험"
         ]
       },
       {
@@ -82,11 +51,10 @@
         ]
       },
       {
-        "name": "폴라리스AI",
+        "name": "쓰리빌리언",
         "score": 30,
         "signals": [
-          "대주주변경",
-          "증자/감자"
+          "CB리픽싱"
         ]
       }
     ]
