@@ -1,13 +1,13 @@
 [
   {
-    "rank": 4,
+    "rank": 10,
     "name": "CJ 바이오사이언스",
     "code": "311690",
     "price": "2,970",
-    "change": "+30 (+1.02%)",
-    "changePercent": 1.02,
-    "volume": "8,876",
-    "volumeRaw": 8876,
+    "change": "+10 (+0.34%)",
+    "changePercent": 0.34,
+    "volume": "4,643",
+    "volumeRaw": 4643,
     "marketCap": "388억",
     "marketCapRaw": 388,
     "flags": {
@@ -16,6 +16,28 @@
       "hasPurposeAddition": false,
       "hasLawsuit": true,
       "lawsuitDetail": "소송등의판결ㆍ결정(일정금액이상의청구)              ",
+      "hasCB": false,
+      "cbCount": 0,
+      "volatilityScore": 25
+    }
+  },
+  {
+    "rank": 13,
+    "name": "일월지엠엘",
+    "code": "178780",
+    "price": "2,085",
+    "change": "-25 (-1.18%)",
+    "changePercent": -1.18,
+    "volume": "12,330",
+    "volumeRaw": 12330,
+    "marketCap": "389억",
+    "marketCapRaw": 389,
+    "flags": {
+      "hasNameChange": false,
+      "hasMajorHolderChange": false,
+      "hasPurposeAddition": false,
+      "hasLawsuit": true,
+      "lawsuitDetail": "소송등의제기ㆍ신청(경영권분쟁소송)              (주주총회결의 무효 등의 소)",
       "hasCB": false,
       "cbCount": 0,
       "volatilityScore": 25

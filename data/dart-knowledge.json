@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T19:14:41.436Z",
+  "generatedAt": "2026-12-16T04:11:33.712Z",
   "totalCompanies": 0,
   "totalDisclosures": 0,
   "categories": {
@@ -11,8 +11,8 @@
   },
   "companies": {},
   "dailyReport": {
-    "highRiskCount": 6,
-    "totalSignals": 25,
+    "highRiskCount": 5,
+    "totalSignals": 19,
     "topRisks": [
       {
         "name": "오뚜기",
@@ -41,13 +41,6 @@
         "score": 40,
         "signals": [
           "횡령/배임"
-        ]
-      },
-      {
-        "name": "시선AI",
-        "score": 30,
-        "signals": [
-          "CB발행"
         ]
       },
       {
