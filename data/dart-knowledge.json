@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T04:11:33.712Z",
+  "generatedAt": "2026-12-16T19:21:17.124Z",
   "totalCompanies": 0,
   "totalDisclosures": 0,
   "categories": {
@@ -11,9 +11,18 @@
   },
   "companies": {},
   "dailyReport": {
-    "highRiskCount": 5,
-    "totalSignals": 19,
+    "highRiskCount": 7,
+    "totalSignals": 23,
     "topRisks": [
+      {
+        "name": "KD",
+        "score": 100,
+        "signals": [
+          "대주주변경",
+          "소송/분쟁",
+          "증자/감자"
+        ]
+      },
       {
         "name": "오뚜기",
         "score": 60,
@@ -34,6 +43,13 @@
         "signals": [
           "증자/감자",
           "상장폐지위험"
+        ]
+      },
+      {
+        "name": "한국자산신탁",
+        "score": 50,
+        "signals": [
+          "소송/분쟁"
         ]
       },
       {
