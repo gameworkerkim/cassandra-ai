@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T05:28:41.532Z",
+  "generatedAt": "2026-12-17T15:46:39.513Z",
   "totalCompanies": 0,
   "totalDisclosures": 0,
   "categories": {
@@ -12,7 +12,7 @@
   "companies": {},
   "dailyReport": {
     "highRiskCount": 7,
-    "totalSignals": 20,
+    "totalSignals": 24,
     "topRisks": [
       {
         "name": "KD",
