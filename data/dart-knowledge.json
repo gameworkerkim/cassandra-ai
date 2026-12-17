@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T19:21:17.124Z",
+  "generatedAt": "2026-12-17T05:28:41.532Z",
   "totalCompanies": 0,
   "totalDisclosures": 0,
   "categories": {
@@ -12,7 +12,7 @@
   "companies": {},
   "dailyReport": {
     "highRiskCount": 7,
-    "totalSignals": 23,
+    "totalSignals": 20,
     "topRisks": [
       {
         "name": "KD",
@@ -21,6 +21,14 @@
           "대주주변경",
           "소송/분쟁",
           "증자/감자"
+        ]
+      },
+      {
+        "name": "제일엠앤에스",
+        "score": 65,
+        "signals": [
+          "증자/감자",
+          "상장폐지위험"
         ]
       },
       {
@@ -35,14 +43,6 @@
         "score": 60,
         "signals": [
           "대주주변경"
-        ]
-      },
-      {
-        "name": "제일엠앤에스",
-        "score": 55,
-        "signals": [
-          "증자/감자",
-          "상장폐지위험"
         ]
       },
       {
