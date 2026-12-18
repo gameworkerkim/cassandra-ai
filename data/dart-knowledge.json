@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T15:46:39.513Z",
+  "generatedAt": "2026-12-18T04:54:40.529Z",
   "totalCompanies": 0,
   "totalDisclosures": 0,
   "categories": {
@@ -11,8 +11,8 @@
   },
   "companies": {},
   "dailyReport": {
-    "highRiskCount": 7,
-    "totalSignals": 24,
+    "highRiskCount": 6,
+    "totalSignals": 25,
     "topRisks": [
       {
         "name": "KD",
@@ -50,13 +50,6 @@
         "score": 50,
         "signals": [
           "소송/분쟁"
-        ]
-      },
-      {
-        "name": "셀루메드",
-        "score": 40,
-        "signals": [
-          "횡령/배임"
         ]
       },
       {
