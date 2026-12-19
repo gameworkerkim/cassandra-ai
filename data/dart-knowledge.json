@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T04:54:40.529Z",
+  "generatedAt": "2026-12-19T04:45:43.829Z",
   "totalCompanies": 0,
   "totalDisclosures": 0,
   "categories": {
@@ -12,7 +12,7 @@
   "companies": {},
   "dailyReport": {
     "highRiskCount": 6,
-    "totalSignals": 25,
+    "totalSignals": 26,
     "topRisks": [
       {
         "name": "KD",
@@ -24,32 +24,32 @@
         ]
       },
       {
+        "name": "한국자산신탁",
+        "score": 75,
+        "signals": [
+          "소송/분쟁"
+        ]
+      },
+      {
         "name": "제일엠앤에스",
-        "score": 65,
+        "score": 55,
         "signals": [
           "증자/감자",
           "상장폐지위험"
         ]
       },
       {
+        "name": "현대퓨처넷",
+        "score": 40,
+        "signals": [
+          "대주주변경"
+        ]
+      },
+      {
         "name": "오뚜기",
-        "score": 60,
+        "score": 40,
         "signals": [
           "대주주변경"
-        ]
-      },
-      {
-        "name": "SK가스",
-        "score": 60,
-        "signals": [
-          "대주주변경"
-        ]
-      },
-      {
-        "name": "한국자산신탁",
-        "score": 50,
-        "signals": [
-          "소송/분쟁"
         ]
       },
       {
