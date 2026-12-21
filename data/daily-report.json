@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-20T15:07:12.477Z",
+  "generatedAt": "2026-12-21T05:00:40.275Z",
   "period": {
-    "from": "20261213",
-    "to": "20261220"
+    "from": "20261214",
+    "to": "20261221"
   },
-  "totalCompanies": 231,
-  "totalDisclosures": 378,
+  "totalCompanies": 232,
+  "totalDisclosures": 381,
   "rules": [
     {
       "key": "NAME_CHANGE",
@@ -2943,6 +2943,22 @@
       ]
     },
     {
+      "stockCode": "086280",
+      "corpCode": "00360595",
+      "name": "현대글로비스",
+      "totalDisclosures": 1,
+      "signals": [],
+      "riskScore": 0,
+      "recentDisclosures": [
+        {
+          "date": "20261221",
+          "rceptNo": "20261221800276",
+          "title": "기타경영사항(자율공시)              (배당기준일 변경 안내)",
+          "type": "I"
+        }
+      ]
+    },
+    {
       "stockCode": "064480",
       "corpCode": "00359076",
       "name": "브리지텍",
@@ -3316,10 +3332,16 @@
       "stockCode": "420610",
       "corpCode": "01649408",
       "name": "인텔리빅스",
-      "totalDisclosures": 1,
+      "totalDisclosures": 2,
       "signals": [],
       "riskScore": 0,
       "recentDisclosures": [
+        {
+          "date": "20261221",
+          "rceptNo": "20261221900207",
+          "title": "기업설명회(IR)개최              ",
+          "type": "I"
+        },
         {
           "date": "20261216",
           "rceptNo": "20261216900135",
@@ -3770,10 +3792,16 @@
       "stockCode": "318020",
       "corpCode": "00962393",
       "name": "포인트모바일",
-      "totalDisclosures": 1,
+      "totalDisclosures": 2,
       "signals": [],
       "riskScore": 0,
       "recentDisclosures": [
+        {
+          "date": "20261221",
+          "rceptNo": "20261221900182",
+          "title": "단일판매ㆍ공급계약체결              ",
+          "type": "I"
+        },
         {
           "date": "20261216",
           "rceptNo": "20261216900642",
