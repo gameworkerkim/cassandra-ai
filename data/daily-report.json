@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-21T05:00:40.275Z",
+  "generatedAt": "2026-12-21T18:42:47.795Z",
   "period": {
     "from": "20261214",
     "to": "20261221"
   },
   "totalCompanies": 232,
-  "totalDisclosures": 381,
+  "totalDisclosures": 397,
   "rules": [
     {
       "key": "NAME_CHANGE",
@@ -184,6 +184,47 @@
       ]
     },
     {
+      "stockCode": "007310",
+      "corpCode": "00141529",
+      "name": "오뚜기",
+      "totalDisclosures": 4,
+      "signals": [
+        {
+          "rule": "대주주변경",
+          "weight": 60,
+          "count": 3,
+          "latestDate": "2026-12-21"
+        }
+      ],
+      "riskScore": 60,
+      "recentDisclosures": [
+        {
+          "date": "20261221",
+          "rceptNo": "20261221800348",
+          "title": "최대주주등소유주식변동신고서              ",
+          "type": "I"
+        },
+        {
+          "date": "20261217",
+          "rceptNo": "20261217800242",
+          "title": "최대주주등소유주식변동신고서              ",
+          "type": "I"
+        },
+        {
+          "date": "20261216",
+          "rceptNo": "20261216800262",
+          "title": "기타경영사항(자율공시)              (배당기준일 변경 안내)",
+          "type": "I"
+        },
+        {
+          "date": "20261215",
+          "rceptNo": "20261215800882",
+          "title": "최대주주등소유주식변동신고서              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
       "stockCode": "412540",
       "corpCode": "00528791",
       "name": "제일엠앤에스",
@@ -296,36 +337,42 @@
       ]
     },
     {
-      "stockCode": "007310",
-      "corpCode": "00141529",
-      "name": "오뚜기",
-      "totalDisclosures": 3,
+      "stockCode": "065570",
+      "corpCode": "00288343",
+      "name": "삼영이엔씨",
+      "totalDisclosures": 4,
       "signals": [
         {
-          "rule": "대주주변경",
-          "weight": 40,
-          "count": 2,
-          "latestDate": "2026-12-17"
+          "rule": "증자/감자",
+          "weight": 30,
+          "count": 3,
+          "latestDate": "2026-12-21"
         }
       ],
-      "riskScore": 40,
+      "riskScore": 30,
       "recentDisclosures": [
         {
           "date": "20261217",
-          "rceptNo": "20261217800242",
-          "title": "최대주주등소유주식변동신고서              ",
-          "type": "I"
+          "rceptNo": "20261217000345",
+          "title": "[기재정정]주요사항보고서(유상증자결정)",
+          "type": "B"
         },
         {
-          "date": "20261216",
-          "rceptNo": "20261216800262",
-          "title": "기타경영사항(자율공시)              (배당기준일 변경 안내)",
+          "date": "20261217",
+          "rceptNo": "20261217000323",
+          "title": "[기재정정]주요사항보고서(감자결정)",
+          "type": "B"
+        },
+        {
+          "date": "20261221",
+          "rceptNo": "20261221900512",
+          "title": "감자완료              (2차)",
           "type": "I"
         },
         {
           "date": "20261215",
-          "rceptNo": "20261215800882",
-          "title": "최대주주등소유주식변동신고서              ",
+          "rceptNo": "20261215901630",
+          "title": "주주명부폐쇄기간또는기준일설정              ",
           "type": "I"
         }
       ]
@@ -492,6 +539,47 @@
       ]
     },
     {
+      "stockCode": "007310",
+      "corpCode": "00141529",
+      "name": "오뚜기",
+      "totalDisclosures": 4,
+      "signals": [
+        {
+          "rule": "대주주변경",
+          "weight": 60,
+          "count": 3,
+          "latestDate": "2026-12-21"
+        }
+      ],
+      "riskScore": 60,
+      "recentDisclosures": [
+        {
+          "date": "20261221",
+          "rceptNo": "20261221800348",
+          "title": "최대주주등소유주식변동신고서              ",
+          "type": "I"
+        },
+        {
+          "date": "20261217",
+          "rceptNo": "20261217800242",
+          "title": "최대주주등소유주식변동신고서              ",
+          "type": "I"
+        },
+        {
+          "date": "20261216",
+          "rceptNo": "20261216800262",
+          "title": "기타경영사항(자율공시)              (배당기준일 변경 안내)",
+          "type": "I"
+        },
+        {
+          "date": "20261215",
+          "rceptNo": "20261215800882",
+          "title": "최대주주등소유주식변동신고서              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
       "stockCode": "412540",
       "corpCode": "00528791",
       "name": "제일엠앤에스",
@@ -604,36 +692,42 @@
       ]
     },
     {
-      "stockCode": "007310",
-      "corpCode": "00141529",
-      "name": "오뚜기",
-      "totalDisclosures": 3,
+      "stockCode": "065570",
+      "corpCode": "00288343",
+      "name": "삼영이엔씨",
+      "totalDisclosures": 4,
       "signals": [
         {
-          "rule": "대주주변경",
-          "weight": 40,
-          "count": 2,
-          "latestDate": "2026-12-17"
+          "rule": "증자/감자",
+          "weight": 30,
+          "count": 3,
+          "latestDate": "2026-12-21"
         }
       ],
-      "riskScore": 40,
+      "riskScore": 30,
       "recentDisclosures": [
         {
           "date": "20261217",
-          "rceptNo": "20261217800242",
-          "title": "최대주주등소유주식변동신고서              ",
-          "type": "I"
+          "rceptNo": "20261217000345",
+          "title": "[기재정정]주요사항보고서(유상증자결정)",
+          "type": "B"
         },
         {
-          "date": "20261216",
-          "rceptNo": "20261216800262",
-          "title": "기타경영사항(자율공시)              (배당기준일 변경 안내)",
+          "date": "20261217",
+          "rceptNo": "20261217000323",
+          "title": "[기재정정]주요사항보고서(감자결정)",
+          "type": "B"
+        },
+        {
+          "date": "20261221",
+          "rceptNo": "20261221900512",
+          "title": "감자완료              (2차)",
           "type": "I"
         },
         {
           "date": "20261215",
-          "rceptNo": "20261215800882",
-          "title": "최대주주등소유주식변동신고서              ",
+          "rceptNo": "20261215901630",
+          "title": "주주명부폐쇄기간또는기준일설정              ",
           "type": "I"
         }
       ]
@@ -677,7 +771,7 @@
       "stockCode": "383930",
       "corpCode": "01437432",
       "name": "디티앤씨알오",
-      "totalDisclosures": 3,
+      "totalDisclosures": 4,
       "signals": [
         {
           "rule": "CB발행",
@@ -694,6 +788,12 @@
       ],
       "riskScore": 25,
       "recentDisclosures": [
+        {
+          "date": "20261221",
+          "rceptNo": "20261221900687",
+          "title": "자산재평가실시결정(자율공시)              ",
+          "type": "I"
+        },
         {
           "date": "20261216",
           "rceptNo": "20261216901079",
@@ -739,6 +839,47 @@
           "date": "20261216",
           "rceptNo": "20261216900940",
           "title": "주주명부폐쇄기간또는기준일설정              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
+      "stockCode": "002990",
+      "corpCode": "00106313",
+      "name": "금호건설",
+      "totalDisclosures": 4,
+      "signals": [
+        {
+          "rule": "소송/분쟁",
+          "weight": 25,
+          "count": 1,
+          "latestDate": "2026-12-21"
+        }
+      ],
+      "riskScore": 25,
+      "recentDisclosures": [
+        {
+          "date": "20261221",
+          "rceptNo": "20261221800680",
+          "title": "소송등의판결ㆍ결정(일정금액이상의청구)              ",
+          "type": "I"
+        },
+        {
+          "date": "20261221",
+          "rceptNo": "20261221800482",
+          "title": "[기재정정]단일판매ㆍ공급계약체결              ",
+          "type": "I"
+        },
+        {
+          "date": "20261217",
+          "rceptNo": "20261217800685",
+          "title": "단일판매ㆍ공급계약체결              ",
+          "type": "I"
+        },
+        {
+          "date": "20261214",
+          "rceptNo": "20261214800351",
+          "title": "[기재정정]단일판매ㆍ공급계약체결              ",
           "type": "I"
         }
       ]
@@ -972,41 +1113,6 @@
       ]
     },
     {
-      "stockCode": "065570",
-      "corpCode": "00288343",
-      "name": "삼영이엔씨",
-      "totalDisclosures": 3,
-      "signals": [
-        {
-          "rule": "증자/감자",
-          "weight": 20,
-          "count": 2,
-          "latestDate": "2026-12-17"
-        }
-      ],
-      "riskScore": 20,
-      "recentDisclosures": [
-        {
-          "date": "20261217",
-          "rceptNo": "20261217000345",
-          "title": "[기재정정]주요사항보고서(유상증자결정)",
-          "type": "B"
-        },
-        {
-          "date": "20261217",
-          "rceptNo": "20261217000323",
-          "title": "[기재정정]주요사항보고서(감자결정)",
-          "type": "B"
-        },
-        {
-          "date": "20261215",
-          "rceptNo": "20261215901630",
-          "title": "주주명부폐쇄기간또는기준일설정              ",
-          "type": "I"
-        }
-      ]
-    },
-    {
       "stockCode": "100700",
       "corpCode": "00362201",
       "name": "세운메디칼",
@@ -1176,6 +1282,22 @@
           "date": "20261214",
           "rceptNo": "20261214900621",
           "title": "증권발행결과(자율공시)              (제3자배정 유상증자)",
+          "type": "I"
+        }
+      ]
+    },
+    {
+      "stockCode": "010240",
+      "corpCode": "00167031",
+      "name": "흥국",
+      "totalDisclosures": 1,
+      "signals": [],
+      "riskScore": 0,
+      "recentDisclosures": [
+        {
+          "date": "20261214",
+          "rceptNo": "20261214900383",
+          "title": "주주명부폐쇄기간또는기준일설정              ",
           "type": "I"
         }
       ]
@@ -1422,10 +1544,16 @@
       "stockCode": "068050",
       "corpCode": "00397191",
       "name": "팬엔터테인먼트",
-      "totalDisclosures": 1,
+      "totalDisclosures": 2,
       "signals": [],
       "riskScore": 0,
       "recentDisclosures": [
+        {
+          "date": "20261221",
+          "rceptNo": "20261221900797",
+          "title": "임시주주총회결과              ",
+          "type": "I"
+        },
         {
           "date": "20261217",
           "rceptNo": "20261217900325",
@@ -1612,10 +1740,16 @@
       "stockCode": "408900",
       "corpCode": "01139965",
       "name": "스튜디오미르",
-      "totalDisclosures": 1,
+      "totalDisclosures": 2,
       "signals": [],
       "riskScore": 0,
       "recentDisclosures": [
+        {
+          "date": "20261221",
+          "rceptNo": "20261221900303",
+          "title": "단일판매ㆍ공급계약체결              ",
+          "type": "I"
+        },
         {
           "date": "20261216",
           "rceptNo": "20261216900430",
@@ -1660,10 +1794,16 @@
       "stockCode": "388870",
       "corpCode": "01495180",
       "name": "파로스아이바이오",
-      "totalDisclosures": 1,
+      "totalDisclosures": 2,
       "signals": [],
       "riskScore": 0,
       "recentDisclosures": [
+        {
+          "date": "20261221",
+          "rceptNo": "20261221900333",
+          "title": "투자판단관련주요경영사항(임상시험계획변경승인)              (BRAF, KRAS 또는 NRAS 돌연변이를 가진 진행성 고형암 환자를 대상으로 PHI501의 안전성, 내약성, 약동/약력학 및 예비 임상 활성을 평가하기 위한 제1상 임상시험계획(IND) 변경승인)",
+          "type": "I"
+        },
         {
           "date": "20261214",
           "rceptNo": "20261214900252",
@@ -1724,10 +1864,22 @@
       "stockCode": "352480",
       "corpCode": "01226410",
       "name": "씨앤씨인터내셔널",
-      "totalDisclosures": 1,
+      "totalDisclosures": 3,
       "signals": [],
       "riskScore": 0,
       "recentDisclosures": [
+        {
+          "date": "20261221",
+          "rceptNo": "20261221900487",
+          "title": "대표이사변경              ",
+          "type": "I"
+        },
+        {
+          "date": "20261221",
+          "rceptNo": "20261221900470",
+          "title": "임시주주총회결과              ",
+          "type": "I"
+        },
         {
           "date": "20261215",
           "rceptNo": "20261215900261",
@@ -2028,10 +2180,22 @@
       "stockCode": "033790",
       "corpCode": "00276083",
       "name": "피노",
-      "totalDisclosures": 2,
+      "totalDisclosures": 4,
       "signals": [],
       "riskScore": 0,
       "recentDisclosures": [
+        {
+          "date": "20261221",
+          "rceptNo": "20261221900866",
+          "title": "임시주주총회결과              ",
+          "type": "I"
+        },
+        {
+          "date": "20261221",
+          "rceptNo": "20261221900865",
+          "title": "[기재정정]주주총회소집결의              (임시주주총회)",
+          "type": "I"
+        },
         {
           "date": "20261217",
           "rceptNo": "20261217900717",
@@ -2254,10 +2418,16 @@
       "stockCode": "068760",
       "corpCode": "00541349",
       "name": "셀트리온제약",
-      "totalDisclosures": 1,
+      "totalDisclosures": 2,
       "signals": [],
       "riskScore": 0,
       "recentDisclosures": [
+        {
+          "date": "20261221",
+          "rceptNo": "20261221900459",
+          "title": "현금ㆍ현물배당결정              ",
+          "type": "I"
+        },
         {
           "date": "20261216",
           "rceptNo": "20261216901124",
@@ -3389,28 +3559,6 @@
       ]
     },
     {
-      "stockCode": "002990",
-      "corpCode": "00106313",
-      "name": "금호건설",
-      "totalDisclosures": 2,
-      "signals": [],
-      "riskScore": 0,
-      "recentDisclosures": [
-        {
-          "date": "20261217",
-          "rceptNo": "20261217800685",
-          "title": "단일판매ㆍ공급계약체결              ",
-          "type": "I"
-        },
-        {
-          "date": "20261214",
-          "rceptNo": "20261214800351",
-          "title": "[기재정정]단일판매ㆍ공급계약체결              ",
-          "type": "I"
-        }
-      ]
-    },
-    {
       "stockCode": "049430",
       "corpCode": "00152783",
       "name": "코메론",
@@ -3954,10 +4102,16 @@
       "stockCode": "069410",
       "corpCode": "00415707",
       "name": "엔텔스",
-      "totalDisclosures": 1,
+      "totalDisclosures": 2,
       "signals": [],
       "riskScore": 0,
       "recentDisclosures": [
+        {
+          "date": "20261221",
+          "rceptNo": "20261221900313",
+          "title": "수시공시의무관련사항(공정공시)              (2026년 사업연도(제27기) 결산배당 계획)",
+          "type": "I"
+        },
         {
           "date": "20261215",
           "rceptNo": "20261215901770",
@@ -4842,10 +4996,22 @@
       "stockCode": "280360",
       "corpCode": "01258507",
       "name": "롯데웰푸드",
-      "totalDisclosures": 2,
+      "totalDisclosures": 4,
       "signals": [],
       "riskScore": 0,
       "recentDisclosures": [
+        {
+          "date": "20261221",
+          "rceptNo": "20261221800456",
+          "title": "[기재정정]신규시설투자등              ",
+          "type": "I"
+        },
+        {
+          "date": "20261221",
+          "rceptNo": "20261221800433",
+          "title": "[기재정정]신규시설투자등              ",
+          "type": "I"
+        },
         {
           "date": "20261216",
           "rceptNo": "20261216800324",
@@ -5129,22 +5295,6 @@
         {
           "date": "20261216",
           "rceptNo": "20261216900831",
-          "title": "주주명부폐쇄기간또는기준일설정              ",
-          "type": "I"
-        }
-      ]
-    },
-    {
-      "stockCode": "499790",
-      "corpCode": "01882845",
-      "name": "GS피앤엘",
-      "totalDisclosures": 1,
-      "signals": [],
-      "riskScore": 0,
-      "recentDisclosures": [
-        {
-          "date": "20261214",
-          "rceptNo": "20261214800238",
           "title": "주주명부폐쇄기간또는기준일설정              ",
           "type": "I"
         }
