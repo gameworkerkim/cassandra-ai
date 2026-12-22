@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T18:42:47.797Z",
+  "generatedAt": "2026-12-22T06:19:17.659Z",
   "totalCompanies": 0,
   "totalDisclosures": 0,
   "categories": {
@@ -11,25 +11,9 @@
   },
   "companies": {},
   "dailyReport": {
-    "highRiskCount": 7,
-    "totalSignals": 27,
+    "highRiskCount": 4,
+    "totalSignals": 21,
     "topRisks": [
-      {
-        "name": "KD",
-        "score": 100,
-        "signals": [
-          "대주주변경",
-          "소송/분쟁",
-          "증자/감자"
-        ]
-      },
-      {
-        "name": "한국자산신탁",
-        "score": 75,
-        "signals": [
-          "소송/분쟁"
-        ]
-      },
       {
         "name": "오뚜기",
         "score": 60,
@@ -38,15 +22,14 @@
         ]
       },
       {
-        "name": "제일엠앤에스",
-        "score": 55,
+        "name": "한국자산신탁",
+        "score": 50,
         "signals": [
-          "증자/감자",
-          "상장폐지위험"
+          "소송/분쟁"
         ]
       },
       {
-        "name": "현대퓨처넷",
+        "name": "KD",
         "score": 40,
         "signals": [
           "대주주변경"
@@ -57,13 +40,6 @@
         "score": 30,
         "signals": [
           "증자/감자"
-        ]
-      },
-      {
-        "name": "쓰리빌리언",
-        "score": 30,
-        "signals": [
-          "CB리픽싱"
         ]
       }
     ]
