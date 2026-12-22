@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T06:19:17.659Z",
+  "generatedAt": "2026-12-22T16:32:59.454Z",
   "totalCompanies": 0,
   "totalDisclosures": 0,
   "categories": {
@@ -11,8 +11,8 @@
   },
   "companies": {},
   "dailyReport": {
-    "highRiskCount": 4,
-    "totalSignals": 21,
+    "highRiskCount": 6,
+    "totalSignals": 28,
     "topRisks": [
       {
         "name": "오뚜기",
@@ -29,10 +29,25 @@
         ]
       },
       {
+        "name": "메디콕스",
+        "score": 50,
+        "signals": [
+          "대주주변경",
+          "증자/감자"
+        ]
+      },
+      {
         "name": "KD",
         "score": 40,
         "signals": [
           "대주주변경"
+        ]
+      },
+      {
+        "name": "SBI인베스트먼트",
+        "score": 35,
+        "signals": [
+          "상장폐지위험"
         ]
       },
       {
