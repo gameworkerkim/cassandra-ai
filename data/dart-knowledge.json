@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T05:40:22.688Z",
+  "generatedAt": "2026-12-23T16:22:42.792Z",
   "totalCompanies": 0,
   "totalDisclosures": 0,
   "categories": {
@@ -11,9 +11,16 @@
   },
   "companies": {},
   "dailyReport": {
-    "highRiskCount": 7,
-    "totalSignals": 28,
+    "highRiskCount": 9,
+    "totalSignals": 33,
     "topRisks": [
+      {
+        "name": "오뚜기",
+        "score": 60,
+        "signals": [
+          "대주주변경"
+        ]
+      },
       {
         "name": "한국자산신탁",
         "score": 50,
@@ -37,14 +44,14 @@
         ]
       },
       {
-        "name": "오뚜기",
+        "name": "한성기업",
         "score": 40,
         "signals": [
           "대주주변경"
         ]
       },
       {
-        "name": "한성기업",
+        "name": "화천기공",
         "score": 40,
         "signals": [
           "대주주변경"
@@ -61,6 +68,14 @@
         "name": "삼영이엔씨",
         "score": 30,
         "signals": [
+          "증자/감자"
+        ]
+      },
+      {
+        "name": "버킷스튜디오",
+        "score": 30,
+        "signals": [
+          "대주주변경",
           "증자/감자"
         ]
       }
