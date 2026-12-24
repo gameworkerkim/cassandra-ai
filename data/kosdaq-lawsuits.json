@@ -1,1 +1,24 @@
-[]
+[
+  {
+    "rank": 5,
+    "name": "CJ 바이오사이언스",
+    "code": "311690",
+    "price": "3,005",
+    "change": "-5 (-0.17%)",
+    "changePercent": -0.17,
+    "volume": "11,115",
+    "volumeRaw": 11115,
+    "marketCap": "393억",
+    "marketCapRaw": 393,
+    "flags": {
+      "hasNameChange": false,
+      "hasMajorHolderChange": false,
+      "hasPurposeAddition": false,
+      "hasLawsuit": true,
+      "lawsuitDetail": "소송등의판결ㆍ결정(일정금액이상의청구)              ",
+      "hasCB": false,
+      "cbCount": 0,
+      "volatilityScore": 25
+    }
+  }
+]
