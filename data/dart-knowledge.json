@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T16:22:42.792Z",
+  "generatedAt": "2026-12-24T05:43:12.958Z",
   "totalCompanies": 0,
   "totalDisclosures": 0,
   "categories": {
@@ -11,21 +11,14 @@
   },
   "companies": {},
   "dailyReport": {
-    "highRiskCount": 9,
-    "totalSignals": 33,
+    "highRiskCount": 8,
+    "totalSignals": 32,
     "topRisks": [
       {
         "name": "오뚜기",
         "score": 60,
         "signals": [
           "대주주변경"
-        ]
-      },
-      {
-        "name": "한국자산신탁",
-        "score": 50,
-        "signals": [
-          "소송/분쟁"
         ]
       },
       {
@@ -37,10 +30,11 @@
         ]
       },
       {
-        "name": "KD",
-        "score": 40,
+        "name": "한국자산신탁",
+        "score": 45,
         "signals": [
-          "대주주변경"
+          "대주주변경",
+          "소송/분쟁"
         ]
       },
       {
