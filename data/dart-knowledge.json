@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T16:19:46.522Z",
+  "generatedAt": "2026-12-26T05:28:59.564Z",
   "totalCompanies": 0,
   "totalDisclosures": 0,
   "categories": {
@@ -11,17 +11,9 @@
   },
   "companies": {},
   "dailyReport": {
-    "highRiskCount": 8,
-    "totalSignals": 31,
+    "highRiskCount": 7,
+    "totalSignals": 27,
     "topRisks": [
-      {
-        "name": "한국자산신탁",
-        "score": 70,
-        "signals": [
-          "대주주변경",
-          "소송/분쟁"
-        ]
-      },
       {
         "name": "SBI인베스트먼트",
         "score": 70,
@@ -47,14 +39,15 @@
         ]
       },
       {
-        "name": "오뚜기",
-        "score": 40,
+        "name": "한국자산신탁",
+        "score": 45,
         "signals": [
-          "대주주변경"
+          "대주주변경",
+          "소송/분쟁"
         ]
       },
       {
-        "name": "한성기업",
+        "name": "오뚜기",
         "score": 40,
         "signals": [
           "대주주변경"
