@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T15:57:03.353Z",
+  "generatedAt": "2026-12-28T05:47:19.169Z",
   "totalCompanies": 0,
   "totalDisclosures": 0,
   "categories": {
@@ -12,7 +12,7 @@
   "companies": {},
   "dailyReport": {
     "highRiskCount": 7,
-    "totalSignals": 27,
+    "totalSignals": 30,
     "topRisks": [
       {
         "name": "SBI인베스트먼트",
@@ -28,6 +28,14 @@
           "대주주변경",
           "증자/감자",
           "상장폐지위험"
+        ]
+      },
+      {
+        "name": "제일엠앤에스",
+        "score": 55,
+        "signals": [
+          "소송/분쟁",
+          "증자/감자"
         ]
       },
       {
@@ -58,13 +66,6 @@
         "score": 40,
         "signals": [
           "대주주변경"
-        ]
-      },
-      {
-        "name": "제일엠앤에스",
-        "score": 30,
-        "signals": [
-          "증자/감자"
         ]
       }
     ]

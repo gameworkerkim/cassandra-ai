@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-27T15:57:03.353Z",
+  "generatedAt": "2026-12-28T05:47:19.168Z",
   "period": {
-    "from": "20261220",
-    "to": "20261227"
+    "from": "20261221",
+    "to": "20261228"
   },
-  "totalCompanies": 63,
-  "totalDisclosures": 99,
+  "totalCompanies": 68,
+  "totalDisclosures": 106,
   "rules": [
     {
       "key": "NAME_CHANGE",
@@ -136,6 +136,53 @@
       ]
     },
     {
+      "stockCode": "412540",
+      "corpCode": "00528791",
+      "name": "제일엠앤에스",
+      "totalDisclosures": 4,
+      "signals": [
+        {
+          "rule": "소송/분쟁",
+          "weight": 25,
+          "count": 1,
+          "latestDate": "2026-12-28"
+        },
+        {
+          "rule": "증자/감자",
+          "weight": 30,
+          "count": 3,
+          "latestDate": "2026-12-24"
+        }
+      ],
+      "riskScore": 55,
+      "recentDisclosures": [
+        {
+          "date": "20261224",
+          "rceptNo": "20261224000561",
+          "title": "[기재정정]주요사항보고서(유상증자결정)",
+          "type": "B"
+        },
+        {
+          "date": "20261224",
+          "rceptNo": "20261224000554",
+          "title": "[기재정정]주요사항보고서(감자결정)",
+          "type": "B"
+        },
+        {
+          "date": "20261224",
+          "rceptNo": "20261224000549",
+          "title": "[기재정정]주요사항보고서(유상증자결정)",
+          "type": "B"
+        },
+        {
+          "date": "20261228",
+          "rceptNo": "20261228900341",
+          "title": "회생절차종결신청              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
       "stockCode": "054180",
       "corpCode": "00356839",
       "name": "메디콕스",
@@ -272,41 +319,6 @@
           "rceptNo": "20261223800711",
           "title": "최대주주등소유주식변동신고서(최대주주변경시)              ",
           "type": "I"
-        }
-      ]
-    },
-    {
-      "stockCode": "412540",
-      "corpCode": "00528791",
-      "name": "제일엠앤에스",
-      "totalDisclosures": 3,
-      "signals": [
-        {
-          "rule": "증자/감자",
-          "weight": 30,
-          "count": 3,
-          "latestDate": "2026-12-24"
-        }
-      ],
-      "riskScore": 30,
-      "recentDisclosures": [
-        {
-          "date": "20261224",
-          "rceptNo": "20261224000561",
-          "title": "[기재정정]주요사항보고서(유상증자결정)",
-          "type": "B"
-        },
-        {
-          "date": "20261224",
-          "rceptNo": "20261224000554",
-          "title": "[기재정정]주요사항보고서(감자결정)",
-          "type": "B"
-        },
-        {
-          "date": "20261224",
-          "rceptNo": "20261224000549",
-          "title": "[기재정정]주요사항보고서(유상증자결정)",
-          "type": "B"
         }
       ]
     }
@@ -389,6 +401,53 @@
       ]
     },
     {
+      "stockCode": "412540",
+      "corpCode": "00528791",
+      "name": "제일엠앤에스",
+      "totalDisclosures": 4,
+      "signals": [
+        {
+          "rule": "소송/분쟁",
+          "weight": 25,
+          "count": 1,
+          "latestDate": "2026-12-28"
+        },
+        {
+          "rule": "증자/감자",
+          "weight": 30,
+          "count": 3,
+          "latestDate": "2026-12-24"
+        }
+      ],
+      "riskScore": 55,
+      "recentDisclosures": [
+        {
+          "date": "20261224",
+          "rceptNo": "20261224000561",
+          "title": "[기재정정]주요사항보고서(유상증자결정)",
+          "type": "B"
+        },
+        {
+          "date": "20261224",
+          "rceptNo": "20261224000554",
+          "title": "[기재정정]주요사항보고서(감자결정)",
+          "type": "B"
+        },
+        {
+          "date": "20261224",
+          "rceptNo": "20261224000549",
+          "title": "[기재정정]주요사항보고서(유상증자결정)",
+          "type": "B"
+        },
+        {
+          "date": "20261228",
+          "rceptNo": "20261228900341",
+          "title": "회생절차종결신청              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
       "stockCode": "054180",
       "corpCode": "00356839",
       "name": "메디콕스",
@@ -525,41 +584,6 @@
           "rceptNo": "20261223800711",
           "title": "최대주주등소유주식변동신고서(최대주주변경시)              ",
           "type": "I"
-        }
-      ]
-    },
-    {
-      "stockCode": "412540",
-      "corpCode": "00528791",
-      "name": "제일엠앤에스",
-      "totalDisclosures": 3,
-      "signals": [
-        {
-          "rule": "증자/감자",
-          "weight": 30,
-          "count": 3,
-          "latestDate": "2026-12-24"
-        }
-      ],
-      "riskScore": 30,
-      "recentDisclosures": [
-        {
-          "date": "20261224",
-          "rceptNo": "20261224000561",
-          "title": "[기재정정]주요사항보고서(유상증자결정)",
-          "type": "B"
-        },
-        {
-          "date": "20261224",
-          "rceptNo": "20261224000554",
-          "title": "[기재정정]주요사항보고서(감자결정)",
-          "type": "B"
-        },
-        {
-          "date": "20261224",
-          "rceptNo": "20261224000549",
-          "title": "[기재정정]주요사항보고서(유상증자결정)",
-          "type": "B"
         }
       ]
     },
@@ -704,6 +728,35 @@
           "date": "20261222",
           "rceptNo": "20261222800608",
           "title": "최대주주등소유주식변동신고서              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
+      "stockCode": "003520",
+      "corpCode": "00141149",
+      "name": "영진약품",
+      "totalDisclosures": 1,
+      "signals": [
+        {
+          "rule": "CB발행",
+          "weight": 10,
+          "count": 1,
+          "latestDate": "2026-12-28"
+        },
+        {
+          "rule": "증자/감자",
+          "weight": 10,
+          "count": 1,
+          "latestDate": "2026-12-28"
+        }
+      ],
+      "riskScore": 20,
+      "recentDisclosures": [
+        {
+          "date": "20261228",
+          "rceptNo": "20261228800285",
+          "title": "유상증자또는주식관련사채등의발행결과(자율공시)              ",
           "type": "I"
         }
       ]
@@ -1118,6 +1171,38 @@
       ]
     },
     {
+      "stockCode": "053300",
+      "corpCode": "00306454",
+      "name": "한국정보인증",
+      "totalDisclosures": 1,
+      "signals": [],
+      "riskScore": 0,
+      "recentDisclosures": [
+        {
+          "date": "20261228",
+          "rceptNo": "20261228000279",
+          "title": "주요사항보고서(회사합병결정)",
+          "type": "B"
+        }
+      ]
+    },
+    {
+      "stockCode": "037270",
+      "corpCode": "00249247",
+      "name": "YG PLUS",
+      "totalDisclosures": 1,
+      "signals": [],
+      "riskScore": 0,
+      "recentDisclosures": [
+        {
+          "date": "20261228",
+          "rceptNo": "20261228800290",
+          "title": "임시주주총회결과              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
       "stockCode": "065530",
       "corpCode": "00250137",
       "name": "와이어블",
@@ -1356,13 +1441,35 @@
       ]
     },
     {
-      "stockCode": "011560",
-      "corpCode": "00133876",
-      "name": "세보엠이씨",
-      "totalDisclosures": 2,
+      "stockCode": "121890",
+      "corpCode": "00604815",
+      "name": "에스디시스템",
+      "totalDisclosures": 1,
       "signals": [],
       "riskScore": 0,
       "recentDisclosures": [
+        {
+          "date": "20261228",
+          "rceptNo": "20261228900327",
+          "title": "단일판매ㆍ공급계약체결              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
+      "stockCode": "011560",
+      "corpCode": "00133876",
+      "name": "세보엠이씨",
+      "totalDisclosures": 3,
+      "signals": [],
+      "riskScore": 0,
+      "recentDisclosures": [
+        {
+          "date": "20261228",
+          "rceptNo": "20261228900180",
+          "title": "[기재정정]단일판매ㆍ공급계약체결(자율공시)              ",
+          "type": "I"
+        },
         {
           "date": "20261224",
           "rceptNo": "20261224900263",
@@ -1625,6 +1732,22 @@
           "date": "20261223",
           "rceptNo": "20261223900311",
           "title": "단일판매ㆍ공급계약체결              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
+      "stockCode": "215090",
+      "corpCode": "01063884",
+      "name": "솔디펜스",
+      "totalDisclosures": 1,
+      "signals": [],
+      "riskScore": 0,
+      "recentDisclosures": [
+        {
+          "date": "20261228",
+          "rceptNo": "20261228900312",
+          "title": "[기재정정]단일판매ㆍ공급계약체결              ",
           "type": "I"
         }
       ]
