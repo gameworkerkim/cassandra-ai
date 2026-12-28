@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T05:47:19.169Z",
+  "generatedAt": "2026-12-28T19:51:34.807Z",
   "totalCompanies": 0,
   "totalDisclosures": 0,
   "categories": {
@@ -11,8 +11,8 @@
   },
   "companies": {},
   "dailyReport": {
-    "highRiskCount": 7,
-    "totalSignals": 30,
+    "highRiskCount": 8,
+    "totalSignals": 32,
     "topRisks": [
       {
         "name": "SBI인베스트먼트",
@@ -28,6 +28,13 @@
           "대주주변경",
           "증자/감자",
           "상장폐지위험"
+        ]
+      },
+      {
+        "name": "오뚜기",
+        "score": 60,
+        "signals": [
+          "대주주변경"
         ]
       },
       {
@@ -55,17 +62,17 @@
         ]
       },
       {
-        "name": "오뚜기",
+        "name": "화천기공",
         "score": 40,
         "signals": [
           "대주주변경"
         ]
       },
       {
-        "name": "화천기공",
-        "score": 40,
+        "name": "머니무브",
+        "score": 30,
         "signals": [
-          "대주주변경"
+          "증자/감자"
         ]
       }
     ]
