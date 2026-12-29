@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-29T06:46:58.991Z",
+  "generatedAt": "2026-12-29T17:01:24.594Z",
   "period": {
     "from": "20261222",
     "to": "20261229"
   },
-  "totalCompanies": 68,
-  "totalDisclosures": 111,
+  "totalCompanies": 73,
+  "totalDisclosures": 125,
   "rules": [
     {
       "key": "NAME_CHANGE",
@@ -323,6 +323,29 @@
       ]
     },
     {
+      "stockCode": "048550",
+      "corpCode": "00185046",
+      "name": "SM C&C",
+      "totalDisclosures": 1,
+      "signals": [
+        {
+          "rule": "상장폐지위험",
+          "weight": 35,
+          "count": 1,
+          "latestDate": "2026-12-29"
+        }
+      ],
+      "riskScore": 35,
+      "recentDisclosures": [
+        {
+          "date": "20261229",
+          "rceptNo": "20261229900633",
+          "title": "주권매매거래정지해제              (액면병합 주권 변경상장)",
+          "type": "I"
+        }
+      ]
+    },
+    {
       "stockCode": "179720",
       "corpCode": "00978075",
       "name": "머니무브",
@@ -623,6 +646,29 @@
       ]
     },
     {
+      "stockCode": "048550",
+      "corpCode": "00185046",
+      "name": "SM C&C",
+      "totalDisclosures": 1,
+      "signals": [
+        {
+          "rule": "상장폐지위험",
+          "weight": 35,
+          "count": 1,
+          "latestDate": "2026-12-29"
+        }
+      ],
+      "riskScore": 35,
+      "recentDisclosures": [
+        {
+          "date": "20261229",
+          "rceptNo": "20261229900633",
+          "title": "주권매매거래정지해제              (액면병합 주권 변경상장)",
+          "type": "I"
+        }
+      ]
+    },
+    {
       "stockCode": "179720",
       "corpCode": "00978075",
       "name": "머니무브",
@@ -843,6 +889,29 @@
       ]
     },
     {
+      "stockCode": "039570",
+      "corpCode": "00350312",
+      "name": "HDC랩스",
+      "totalDisclosures": 1,
+      "signals": [
+        {
+          "rule": "대주주변경",
+          "weight": 20,
+          "count": 1,
+          "latestDate": "2026-12-29"
+        }
+      ],
+      "riskScore": 20,
+      "recentDisclosures": [
+        {
+          "date": "20261229",
+          "rceptNo": "20261229800671",
+          "title": "최대주주등소유주식변동신고서              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
       "stockCode": "003680",
       "corpCode": "00161860",
       "name": "한성기업",
@@ -1022,6 +1091,35 @@
       ]
     },
     {
+      "stockCode": "044180",
+      "corpCode": "00111218",
+      "name": "KD",
+      "totalDisclosures": 2,
+      "signals": [
+        {
+          "rule": "증자/감자",
+          "weight": 10,
+          "count": 1,
+          "latestDate": "2026-12-29"
+        }
+      ],
+      "riskScore": 10,
+      "recentDisclosures": [
+        {
+          "date": "20261229",
+          "rceptNo": "20261229901072",
+          "title": "감자완료              ",
+          "type": "I"
+        },
+        {
+          "date": "20261223",
+          "rceptNo": "20261223900684",
+          "title": "[기재정정]타인에대한채무보증결정              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
       "stockCode": "361610",
       "corpCode": "01386916",
       "name": "SK아이이테크놀로지",
@@ -1121,13 +1219,88 @@
       ]
     },
     {
-      "stockCode": "021320",
-      "corpCode": "00105466",
-      "name": "KCC건설",
-      "totalDisclosures": 3,
+      "stockCode": "418250",
+      "corpCode": "01579570",
+      "name": "시큐레터",
+      "totalDisclosures": 4,
+      "signals": [
+        {
+          "rule": "증자/감자",
+          "weight": 10,
+          "count": 1,
+          "latestDate": "2026-12-29"
+        }
+      ],
+      "riskScore": 10,
+      "recentDisclosures": [
+        {
+          "date": "20261229",
+          "rceptNo": "20261229000519",
+          "title": "주요사항보고서(감자결정)",
+          "type": "B"
+        },
+        {
+          "date": "20261229",
+          "rceptNo": "20261229900728",
+          "title": "주주명부폐쇄기간또는기준일설정              ",
+          "type": "I"
+        },
+        {
+          "date": "20261229",
+          "rceptNo": "20261229900630",
+          "title": "주주총회소집결의              (임시주주총회)",
+          "type": "I"
+        },
+        {
+          "date": "20261222",
+          "rceptNo": "20261222900340",
+          "title": "주주명부폐쇄기간또는기준일설정              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
+      "stockCode": "0159M0",
+      "corpCode": "00566418",
+      "name": "엠디에스코리아",
+      "totalDisclosures": 1,
       "signals": [],
       "riskScore": 0,
       "recentDisclosures": [
+        {
+          "date": "20261228",
+          "rceptNo": "20261228900783",
+          "title": "주주명부폐쇄기간또는기준일설정              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
+      "stockCode": "021320",
+      "corpCode": "00105466",
+      "name": "KCC건설",
+      "totalDisclosures": 6,
+      "signals": [],
+      "riskScore": 0,
+      "recentDisclosures": [
+        {
+          "date": "20261229",
+          "rceptNo": "20261229900919",
+          "title": "[기재정정]타인에대한채무보증결정              ",
+          "type": "I"
+        },
+        {
+          "date": "20261229",
+          "rceptNo": "20261229900873",
+          "title": "[기재정정]단일판매ㆍ공급계약체결(자율공시)              ",
+          "type": "I"
+        },
+        {
+          "date": "20261229",
+          "rceptNo": "20261229900894",
+          "title": "[기재정정]타인에대한채무보증결정              ",
+          "type": "I"
+        },
         {
           "date": "20261228",
           "rceptNo": "20261228900284",
@@ -1181,22 +1354,6 @@
       ]
     },
     {
-      "stockCode": "044180",
-      "corpCode": "00111218",
-      "name": "KD",
-      "totalDisclosures": 1,
-      "signals": [],
-      "riskScore": 0,
-      "recentDisclosures": [
-        {
-          "date": "20261223",
-          "rceptNo": "20261223900684",
-          "title": "[기재정정]타인에대한채무보증결정              ",
-          "type": "I"
-        }
-      ]
-    },
-    {
       "stockCode": "302440",
       "corpCode": "01319899",
       "name": "SK바이오사이언스",
@@ -1208,6 +1365,28 @@
           "date": "20261223",
           "rceptNo": "20261223800669",
           "title": "투자판단관련주요경영사항              (COVID19 백신 스카이코비원(GBP510)의 국내 품목허가 취하 결정)",
+          "type": "I"
+        }
+      ]
+    },
+    {
+      "stockCode": "460850",
+      "corpCode": "01765256",
+      "name": "동국씨엠",
+      "totalDisclosures": 2,
+      "signals": [],
+      "riskScore": 0,
+      "recentDisclosures": [
+        {
+          "date": "20261229",
+          "rceptNo": "20261229801071",
+          "title": "대표이사(대표집행임원)변경(안내공시)              ",
+          "type": "I"
+        },
+        {
+          "date": "20261229",
+          "rceptNo": "20261229801103",
+          "title": "임시주주총회결과              ",
           "type": "I"
         }
       ]
@@ -1392,6 +1571,22 @@
           "date": "20261223",
           "rceptNo": "20261223900234",
           "title": "주주명부폐쇄기간또는기준일설정              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
+      "stockCode": "117670",
+      "corpCode": "00605124",
+      "name": "알파칩스",
+      "totalDisclosures": 1,
+      "signals": [],
+      "riskScore": 0,
+      "recentDisclosures": [
+        {
+          "date": "20261229",
+          "rceptNo": "20261229900980",
+          "title": "[기재정정]단일판매ㆍ공급계약체결              ",
           "type": "I"
         }
       ]
@@ -1647,22 +1842,6 @@
       ]
     },
     {
-      "stockCode": "418250",
-      "corpCode": "01579570",
-      "name": "시큐레터",
-      "totalDisclosures": 1,
-      "signals": [],
-      "riskScore": 0,
-      "recentDisclosures": [
-        {
-          "date": "20261222",
-          "rceptNo": "20261222900340",
-          "title": "주주명부폐쇄기간또는기준일설정              ",
-          "type": "I"
-        }
-      ]
-    },
-    {
       "stockCode": "068330",
       "corpCode": "00385415",
       "name": "일신바이오",
@@ -1764,10 +1943,16 @@
       "stockCode": "0015M0",
       "corpCode": "00534729",
       "name": "디티에스",
-      "totalDisclosures": 2,
+      "totalDisclosures": 3,
       "signals": [],
       "riskScore": 0,
       "recentDisclosures": [
+        {
+          "date": "20261229",
+          "rceptNo": "20261229900652",
+          "title": "임시주주총회결과              ",
+          "type": "I"
+        },
         {
           "date": "20261222",
           "rceptNo": "20261222900959",
