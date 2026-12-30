@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T05:50:50.886Z",
+  "generatedAt": "2026-12-30T16:53:17.368Z",
   "totalCompanies": 0,
   "totalDisclosures": 0,
   "categories": {
@@ -11,9 +11,17 @@
   },
   "companies": {},
   "dailyReport": {
-    "highRiskCount": 7,
-    "totalSignals": 29,
+    "highRiskCount": 9,
+    "totalSignals": 33,
     "topRisks": [
+      {
+        "name": "한국자산신탁",
+        "score": 70,
+        "signals": [
+          "대주주변경",
+          "소송/분쟁"
+        ]
+      },
       {
         "name": "버킷스튜디오",
         "score": 65,
@@ -39,18 +47,18 @@
         ]
       },
       {
-        "name": "한국자산신탁",
-        "score": 45,
-        "signals": [
-          "대주주변경",
-          "소송/분쟁"
-        ]
-      },
-      {
         "name": "화천기공",
         "score": 40,
         "signals": [
           "대주주변경"
+        ]
+      },
+      {
+        "name": "엑셀세라퓨틱스",
+        "score": 40,
+        "signals": [
+          "CB발행",
+          "증자/감자"
         ]
       },
       {
@@ -65,6 +73,14 @@
         "score": 35,
         "signals": [
           "상장폐지위험"
+        ]
+      },
+      {
+        "name": "한창",
+        "score": 30,
+        "signals": [
+          "CB발행",
+          "증자/감자"
         ]
       }
     ]
