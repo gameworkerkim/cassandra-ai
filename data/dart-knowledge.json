@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T17:01:24.595Z",
+  "generatedAt": "2026-12-30T05:50:50.886Z",
   "totalCompanies": 0,
   "totalDisclosures": 0,
   "categories": {
@@ -11,16 +11,9 @@
   },
   "companies": {},
   "dailyReport": {
-    "highRiskCount": 9,
-    "totalSignals": 35,
+    "highRiskCount": 7,
+    "totalSignals": 29,
     "topRisks": [
-      {
-        "name": "SBI인베스트먼트",
-        "score": 70,
-        "signals": [
-          "상장폐지위험"
-        ]
-      },
       {
         "name": "버킷스튜디오",
         "score": 65,
@@ -28,6 +21,13 @@
           "대주주변경",
           "증자/감자",
           "상장폐지위험"
+        ]
+      },
+      {
+        "name": "오뚜기",
+        "score": 60,
+        "signals": [
+          "대주주변경"
         ]
       },
       {
@@ -39,26 +39,11 @@
         ]
       },
       {
-        "name": "메디콕스",
-        "score": 50,
-        "signals": [
-          "대주주변경",
-          "증자/감자"
-        ]
-      },
-      {
         "name": "한국자산신탁",
         "score": 45,
         "signals": [
           "대주주변경",
           "소송/분쟁"
-        ]
-      },
-      {
-        "name": "오뚜기",
-        "score": 40,
-        "signals": [
-          "대주주변경"
         ]
       },
       {
@@ -76,10 +61,10 @@
         ]
       },
       {
-        "name": "머니무브",
-        "score": 30,
+        "name": "SBI인베스트먼트",
+        "score": 35,
         "signals": [
-          "증자/감자"
+          "상장폐지위험"
         ]
       }
     ]
