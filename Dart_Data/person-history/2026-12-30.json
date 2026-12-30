@@ -1,0 +1,2067 @@
+{
+  "generatedAt": "2026-12-30T06:47:05.540Z",
+  "totalDisclosures": 500,
+  "uniquePersons": 412,
+  "persons": [
+    {
+      "key": "오픈워터인베스트먼트_unknown",
+      "name": "오픈워터인베스트먼트",
+      "count": 4
+    },
+    {
+      "key": "박정환_unknown",
+      "name": "박정환",
+      "count": 1
+    },
+    {
+      "key": "김형곤_unknown",
+      "name": "김형곤",
+      "count": 2
+    },
+    {
+      "key": "한용호_unknown",
+      "name": "한용호",
+      "count": 1
+    },
+    {
+      "key": "유종목_unknown",
+      "name": "유종목",
+      "count": 1
+    },
+    {
+      "key": "바이오비쥬_unknown",
+      "name": "바이오비쥬",
+      "count": 2
+    },
+    {
+      "key": "진인혜_unknown",
+      "name": "진인혜",
+      "count": 1
+    },
+    {
+      "key": "구원경_unknown",
+      "name": "구원경",
+      "count": 1
+    },
+    {
+      "key": "권혁홍_unknown",
+      "name": "권혁홍",
+      "count": 1
+    },
+    {
+      "key": "박석원_unknown",
+      "name": "박석원",
+      "count": 1
+    },
+    {
+      "key": "유니슨_unknown",
+      "name": "유니슨",
+      "count": 1
+    },
+    {
+      "key": "지브이에이자산운용_unknown",
+      "name": "지브이에이자산운용",
+      "count": 1
+    },
+    {
+      "key": "김대일_unknown",
+      "name": "김대일",
+      "count": 1
+    },
+    {
+      "key": "김광혁_unknown",
+      "name": "김광혁",
+      "count": 1
+    },
+    {
+      "key": "BRYANBYONGJINKIM_unknown",
+      "name": "BRYANBYONGJINKIM",
+      "count": 1
+    },
+    {
+      "key": "윤소정_unknown",
+      "name": "윤소정",
+      "count": 1
+    },
+    {
+      "key": "김기옥_unknown",
+      "name": "김기옥",
+      "count": 1
+    },
+    {
+      "key": "최경_unknown",
+      "name": "최경",
+      "count": 1
+    },
+    {
+      "key": "신희종_unknown",
+      "name": "신희종",
+      "count": 1
+    },
+    {
+      "key": "구정모_unknown",
+      "name": "구정모",
+      "count": 1
+    },
+    {
+      "key": "김범수_unknown",
+      "name": "김범수",
+      "count": 1
+    },
+    {
+      "key": "김성균_unknown",
+      "name": "김성균",
+      "count": 1
+    },
+    {
+      "key": "홍성천_unknown",
+      "name": "홍성천",
+      "count": 1
+    },
+    {
+      "key": "가비아_unknown",
+      "name": "가비아",
+      "count": 1
+    },
+    {
+      "key": "최광철_unknown",
+      "name": "최광철",
+      "count": 1
+    },
+    {
+      "key": "배의호_unknown",
+      "name": "배의호",
+      "count": 1
+    },
+    {
+      "key": "최대경_unknown",
+      "name": "최대경",
+      "count": 1
+    },
+    {
+      "key": "영인코퍼레이션_unknown",
+      "name": "영인코퍼레이션",
+      "count": 1
+    },
+    {
+      "key": "그린이에스지성장제1호사모투자_unknown",
+      "name": "그린이에스지성장제1호사모투자",
+      "count": 1
+    },
+    {
+      "key": "김상혁_unknown",
+      "name": "김상혁",
+      "count": 1
+    },
+    {
+      "key": "정재림_unknown",
+      "name": "정재림",
+      "count": 1
+    },
+    {
+      "key": "브이에이치1_unknown",
+      "name": "브이에이치1",
+      "count": 2
+    },
+    {
+      "key": "김영천_unknown",
+      "name": "김영천",
+      "count": 1
+    },
+    {
+      "key": "김영일_unknown",
+      "name": "김영일",
+      "count": 1
+    },
+    {
+      "key": "정재훈_unknown",
+      "name": "정재훈",
+      "count": 1
+    },
+    {
+      "key": "김현복_unknown",
+      "name": "김현복",
+      "count": 1
+    },
+    {
+      "key": "홍석빈_unknown",
+      "name": "홍석빈",
+      "count": 2
+    },
+    {
+      "key": "뉴레이크인바이츠투자_unknown",
+      "name": "뉴레이크인바이츠투자",
+      "count": 1
+    },
+    {
+      "key": "이선영_unknown",
+      "name": "이선영",
+      "count": 1
+    },
+    {
+      "key": "코리아나바이오_unknown",
+      "name": "코리아나바이오",
+      "count": 1
+    },
+    {
+      "key": "이중헌_unknown",
+      "name": "이중헌",
+      "count": 1
+    },
+    {
+      "key": "한지섭_unknown",
+      "name": "한지섭",
+      "count": 1
+    },
+    {
+      "key": "윤태림_unknown",
+      "name": "윤태림",
+      "count": 1
+    },
+    {
+      "key": "신재명_unknown",
+      "name": "신재명",
+      "count": 1
+    },
+    {
+      "key": "정몽진_unknown",
+      "name": "정몽진",
+      "count": 1
+    },
+    {
+      "key": "윤병권_unknown",
+      "name": "윤병권",
+      "count": 1
+    },
+    {
+      "key": "양지환_unknown",
+      "name": "양지환",
+      "count": 1
+    },
+    {
+      "key": "김경순_unknown",
+      "name": "김경순",
+      "count": 1
+    },
+    {
+      "key": "코데스_unknown",
+      "name": "코데스",
+      "count": 1
+    },
+    {
+      "key": "정회민_unknown",
+      "name": "정회민",
+      "count": 1
+    },
+    {
+      "key": "김수창_unknown",
+      "name": "김수창",
+      "count": 1
+    },
+    {
+      "key": "김익중_unknown",
+      "name": "김익중",
+      "count": 1
+    },
+    {
+      "key": "박영순_unknown",
+      "name": "박영순",
+      "count": 1
+    },
+    {
+      "key": "일월_unknown",
+      "name": "일월",
+      "count": 1
+    },
+    {
+      "key": "이재정_unknown",
+      "name": "이재정",
+      "count": 1
+    },
+    {
+      "key": "오지영_unknown",
+      "name": "오지영",
+      "count": 1
+    },
+    {
+      "key": "김지일_unknown",
+      "name": "김지일",
+      "count": 1
+    },
+    {
+      "key": "조현범_unknown",
+      "name": "조현범",
+      "count": 1
+    },
+    {
+      "key": "양기현_unknown",
+      "name": "양기현",
+      "count": 1
+    },
+    {
+      "key": "김봉진_unknown",
+      "name": "김봉진",
+      "count": 1
+    },
+    {
+      "key": "김병규_unknown",
+      "name": "김병규",
+      "count": 1
+    },
+    {
+      "key": "엔키홀딩스_unknown",
+      "name": "엔키홀딩스",
+      "count": 2
+    },
+    {
+      "key": "이대영_unknown",
+      "name": "이대영",
+      "count": 1
+    },
+    {
+      "key": "김우택_unknown",
+      "name": "김우택",
+      "count": 1
+    },
+    {
+      "key": "미원상사우리사주_unknown",
+      "name": "미원상사우리사주",
+      "count": 1
+    },
+    {
+      "key": "동국홀딩스_unknown",
+      "name": "동국홀딩스",
+      "count": 2
+    },
+    {
+      "key": "김정돈_unknown",
+      "name": "김정돈",
+      "count": 4
+    },
+    {
+      "key": "장세주_unknown",
+      "name": "장세주",
+      "count": 1
+    },
+    {
+      "key": "재영아이텍_unknown",
+      "name": "재영아이텍",
+      "count": 1
+    },
+    {
+      "key": "씨엔씨기술_unknown",
+      "name": "씨엔씨기술",
+      "count": 2
+    },
+    {
+      "key": "이용규_unknown",
+      "name": "이용규",
+      "count": 1
+    },
+    {
+      "key": "국민연금공단_unknown",
+      "name": "국민연금공단",
+      "count": 4
+    },
+    {
+      "key": "오리온홀딩스_unknown",
+      "name": "오리온홀딩스",
+      "count": 1
+    },
+    {
+      "key": "ProjectGuardianHoldingsLimited_unknown",
+      "name": "ProjectGuardianHoldingsLimited",
+      "count": 2
+    },
+    {
+      "key": "문두성_unknown",
+      "name": "문두성",
+      "count": 1
+    },
+    {
+      "key": "이화경_unknown",
+      "name": "이화경",
+      "count": 1
+    },
+    {
+      "key": "김진용_unknown",
+      "name": "김진용",
+      "count": 2
+    },
+    {
+      "key": "럭스후버엘엘씨_unknown",
+      "name": "럭스후버엘엘씨",
+      "count": 2
+    },
+    {
+      "key": "김태현_unknown",
+      "name": "김태현",
+      "count": 1
+    },
+    {
+      "key": "에스엠인더스트리_unknown",
+      "name": "에스엠인더스트리",
+      "count": 1
+    },
+    {
+      "key": "옐로씨프론티어2호사모투자_unknown",
+      "name": "옐로씨프론티어2호사모투자",
+      "count": 4
+    },
+    {
+      "key": "조혜진_unknown",
+      "name": "조혜진",
+      "count": 1
+    },
+    {
+      "key": "서룡전자_unknown",
+      "name": "서룡전자",
+      "count": 2
+    },
+    {
+      "key": "이경호_unknown",
+      "name": "이경호",
+      "count": 1
+    },
+    {
+      "key": "원익홀딩스_unknown",
+      "name": "원익홀딩스",
+      "count": 2
+    },
+    {
+      "key": "아진카인텍_unknown",
+      "name": "아진카인텍",
+      "count": 2
+    },
+    {
+      "key": "홍종호_unknown",
+      "name": "홍종호",
+      "count": 1
+    },
+    {
+      "key": "디티앤씨_unknown",
+      "name": "디티앤씨",
+      "count": 1
+    },
+    {
+      "key": "홍재성_unknown",
+      "name": "홍재성",
+      "count": 1
+    },
+    {
+      "key": "홍종훈_unknown",
+      "name": "홍종훈",
+      "count": 1
+    },
+    {
+      "key": "김형모_unknown",
+      "name": "김형모",
+      "count": 1
+    },
+    {
+      "key": "삼성FN리츠_unknown",
+      "name": "삼성FN리츠",
+      "count": 1
+    },
+    {
+      "key": "MiriCapitalManagementLLC_unknown",
+      "name": "MiriCapitalManagementLLC",
+      "count": 2
+    },
+    {
+      "key": "문선영_unknown",
+      "name": "문선영",
+      "count": 1
+    },
+    {
+      "key": "김동구_unknown",
+      "name": "김동구",
+      "count": 1
+    },
+    {
+      "key": "정재헌_unknown",
+      "name": "정재헌",
+      "count": 1
+    },
+    {
+      "key": "이현희_unknown",
+      "name": "이현희",
+      "count": 1
+    },
+    {
+      "key": "고경철_unknown",
+      "name": "고경철",
+      "count": 1
+    },
+    {
+      "key": "홍덕화_unknown",
+      "name": "홍덕화",
+      "count": 1
+    },
+    {
+      "key": "김철_unknown",
+      "name": "김철",
+      "count": 2
+    },
+    {
+      "key": "정중기_unknown",
+      "name": "정중기",
+      "count": 1
+    },
+    {
+      "key": "시너지 에이아이 테크놀로지 3호 신기술사업투자조합_unknown",
+      "name": "시너지 에이아이 테크놀로지 3호 신기술사업투자조합",
+      "count": 1
+    },
+    {
+      "key": "안용근_unknown",
+      "name": "안용근",
+      "count": 1
+    },
+    {
+      "key": "김상용_unknown",
+      "name": "김상용",
+      "count": 1
+    },
+    {
+      "key": "노영준_unknown",
+      "name": "노영준",
+      "count": 1
+    },
+    {
+      "key": "신기섭_unknown",
+      "name": "신기섭",
+      "count": 1
+    },
+    {
+      "key": "성정규_unknown",
+      "name": "성정규",
+      "count": 1
+    },
+    {
+      "key": "최해호_unknown",
+      "name": "최해호",
+      "count": 1
+    },
+    {
+      "key": "박남규_unknown",
+      "name": "박남규",
+      "count": 1
+    },
+    {
+      "key": "HLB제넥스_unknown",
+      "name": "HLB제넥스",
+      "count": 2
+    },
+    {
+      "key": "한승범_unknown",
+      "name": "한승범",
+      "count": 1
+    },
+    {
+      "key": "전문영_unknown",
+      "name": "전문영",
+      "count": 1
+    },
+    {
+      "key": "성은형_unknown",
+      "name": "성은형",
+      "count": 1
+    },
+    {
+      "key": "신재득_unknown",
+      "name": "신재득",
+      "count": 1
+    },
+    {
+      "key": "윤상철_unknown",
+      "name": "윤상철",
+      "count": 1
+    },
+    {
+      "key": "이용익_unknown",
+      "name": "이용익",
+      "count": 1
+    },
+    {
+      "key": "황인준_unknown",
+      "name": "황인준",
+      "count": 1
+    },
+    {
+      "key": "박찬_unknown",
+      "name": "박찬",
+      "count": 2
+    },
+    {
+      "key": "박현수_unknown",
+      "name": "박현수",
+      "count": 1
+    },
+    {
+      "key": "전선규_unknown",
+      "name": "전선규",
+      "count": 1
+    },
+    {
+      "key": "박윤원_unknown",
+      "name": "박윤원",
+      "count": 1
+    },
+    {
+      "key": "김종현_unknown",
+      "name": "김종현",
+      "count": 1
+    },
+    {
+      "key": "고유리_unknown",
+      "name": "고유리",
+      "count": 1
+    },
+    {
+      "key": "박병두_unknown",
+      "name": "박병두",
+      "count": 1
+    },
+    {
+      "key": "이승준_unknown",
+      "name": "이승준",
+      "count": 1
+    },
+    {
+      "key": "카이로스_unknown",
+      "name": "카이로스",
+      "count": 1
+    },
+    {
+      "key": "고정수_unknown",
+      "name": "고정수",
+      "count": 1
+    },
+    {
+      "key": "서정구_unknown",
+      "name": "서정구",
+      "count": 1
+    },
+    {
+      "key": "하나마이크론_unknown",
+      "name": "하나마이크론",
+      "count": 1
+    },
+    {
+      "key": "권태훈_unknown",
+      "name": "권태훈",
+      "count": 1
+    },
+    {
+      "key": "고영홀딩스_unknown",
+      "name": "고영홀딩스",
+      "count": 1
+    },
+    {
+      "key": "최창호_unknown",
+      "name": "최창호",
+      "count": 1
+    },
+    {
+      "key": "최성원_unknown",
+      "name": "최성원",
+      "count": 2
+    },
+    {
+      "key": "류원기_unknown",
+      "name": "류원기",
+      "count": 1
+    },
+    {
+      "key": "J.P.MORGANSECURITIESPLC_unknown",
+      "name": "J.P.MORGANSECURITIESPLC",
+      "count": 4
+    },
+    {
+      "key": "HLB파나진_unknown",
+      "name": "HLB파나진",
+      "count": 1
+    },
+    {
+      "key": "김한덕_unknown",
+      "name": "김한덕",
+      "count": 1
+    },
+    {
+      "key": "아침해_unknown",
+      "name": "아침해",
+      "count": 1
+    },
+    {
+      "key": "스페코_unknown",
+      "name": "스페코",
+      "count": 2
+    },
+    {
+      "key": "김준기_unknown",
+      "name": "김준기",
+      "count": 1
+    },
+    {
+      "key": "구본걸_unknown",
+      "name": "구본걸",
+      "count": 1
+    },
+    {
+      "key": "고범규_unknown",
+      "name": "고범규",
+      "count": 2
+    },
+    {
+      "key": "조병호_unknown",
+      "name": "조병호",
+      "count": 1
+    },
+    {
+      "key": "스카이디렉터스_unknown",
+      "name": "스카이디렉터스",
+      "count": 2
+    },
+    {
+      "key": "NICE_unknown",
+      "name": "NICE",
+      "count": 1
+    },
+    {
+      "key": "오메가7_unknown",
+      "name": "오메가7",
+      "count": 2
+    },
+    {
+      "key": "반도홀딩스_unknown",
+      "name": "반도홀딩스",
+      "count": 2
+    },
+    {
+      "key": "김현태_unknown",
+      "name": "김현태",
+      "count": 1
+    },
+    {
+      "key": "디케이마린_unknown",
+      "name": "디케이마린",
+      "count": 1
+    },
+    {
+      "key": "현재훈_unknown",
+      "name": "현재훈",
+      "count": 1
+    },
+    {
+      "key": "홍유경_unknown",
+      "name": "홍유경",
+      "count": 1
+    },
+    {
+      "key": "에스폼_unknown",
+      "name": "에스폼",
+      "count": 1
+    },
+    {
+      "key": "지엔코_unknown",
+      "name": "지엔코",
+      "count": 1
+    },
+    {
+      "key": "홍승현_unknown",
+      "name": "홍승현",
+      "count": 1
+    },
+    {
+      "key": "HS효성_unknown",
+      "name": "HS효성",
+      "count": 1
+    },
+    {
+      "key": "우노머티리얼즈_unknown",
+      "name": "우노머티리얼즈",
+      "count": 2
+    },
+    {
+      "key": "홍하종_unknown",
+      "name": "홍하종",
+      "count": 1
+    },
+    {
+      "key": "박민철_unknown",
+      "name": "박민철",
+      "count": 1
+    },
+    {
+      "key": "최동호_unknown",
+      "name": "최동호",
+      "count": 1
+    },
+    {
+      "key": "메디치인베스트먼트_unknown",
+      "name": "메디치인베스트먼트",
+      "count": 1
+    },
+    {
+      "key": "케이피티유_unknown",
+      "name": "케이피티유",
+      "count": 1
+    },
+    {
+      "key": "젬앤컴퍼니_unknown",
+      "name": "젬앤컴퍼니",
+      "count": 1
+    },
+    {
+      "key": "황희연_unknown",
+      "name": "황희연",
+      "count": 1
+    },
+    {
+      "key": "이수_unknown",
+      "name": "이수",
+      "count": 2
+    },
+    {
+      "key": "김준년_unknown",
+      "name": "김준년",
+      "count": 1
+    },
+    {
+      "key": "홍현정_unknown",
+      "name": "홍현정",
+      "count": 1
+    },
+    {
+      "key": "정몽규_unknown",
+      "name": "정몽규",
+      "count": 2
+    },
+    {
+      "key": "이철민_unknown",
+      "name": "이철민",
+      "count": 1
+    },
+    {
+      "key": "박기연_unknown",
+      "name": "박기연",
+      "count": 1
+    },
+    {
+      "key": "우양산업개발_unknown",
+      "name": "우양산업개발",
+      "count": 1
+    },
+    {
+      "key": "권경훈_unknown",
+      "name": "권경훈",
+      "count": 1
+    },
+    {
+      "key": "아이비케이투자증권_unknown",
+      "name": "아이비케이투자증권",
+      "count": 1
+    },
+    {
+      "key": "오봉환_unknown",
+      "name": "오봉환",
+      "count": 1
+    },
+    {
+      "key": "김민이_unknown",
+      "name": "김민이",
+      "count": 1
+    },
+    {
+      "key": "정진호_unknown",
+      "name": "정진호",
+      "count": 1
+    },
+    {
+      "key": "김우진_unknown",
+      "name": "김우진",
+      "count": 1
+    },
+    {
+      "key": "안태호_unknown",
+      "name": "안태호",
+      "count": 1
+    },
+    {
+      "key": "하재영_unknown",
+      "name": "하재영",
+      "count": 1
+    },
+    {
+      "key": "JPMorganAssetManagement(AsiaPacific)Limited_unknown",
+      "name": "JPMorganAssetManagement(AsiaPacific)Limited",
+      "count": 1
+    },
+    {
+      "key": "MDS스피어_unknown",
+      "name": "MDS스피어",
+      "count": 1
+    },
+    {
+      "key": "이정안_unknown",
+      "name": "이정안",
+      "count": 1
+    },
+    {
+      "key": "윤정식_unknown",
+      "name": "윤정식",
+      "count": 1
+    },
+    {
+      "key": "일진홀딩스_unknown",
+      "name": "일진홀딩스",
+      "count": 1
+    },
+    {
+      "key": "김재영_unknown",
+      "name": "김재영",
+      "count": 1
+    },
+    {
+      "key": "고기영_unknown",
+      "name": "고기영",
+      "count": 2
+    },
+    {
+      "key": "문동준_unknown",
+      "name": "문동준",
+      "count": 2
+    },
+    {
+      "key": "재단법인 삼익문화재단_unknown",
+      "name": "재단법인 삼익문화재단",
+      "count": 1
+    },
+    {
+      "key": "황문연_unknown",
+      "name": "황문연",
+      "count": 1
+    },
+    {
+      "key": "조민기_unknown",
+      "name": "조민기",
+      "count": 1
+    },
+    {
+      "key": "조광식_unknown",
+      "name": "조광식",
+      "count": 2
+    },
+    {
+      "key": "래인파트너스_unknown",
+      "name": "래인파트너스",
+      "count": 2
+    },
+    {
+      "key": "정현규_unknown",
+      "name": "정현규",
+      "count": 1
+    },
+    {
+      "key": "한세예스24홀딩스_unknown",
+      "name": "한세예스24홀딩스",
+      "count": 1
+    },
+    {
+      "key": "소지성_unknown",
+      "name": "소지성",
+      "count": 1
+    },
+    {
+      "key": "박성호_unknown",
+      "name": "박성호",
+      "count": 1
+    },
+    {
+      "key": "조상준_unknown",
+      "name": "조상준",
+      "count": 1
+    },
+    {
+      "key": "심태진_unknown",
+      "name": "심태진",
+      "count": 1
+    },
+    {
+      "key": "데이터테크놀로지_unknown",
+      "name": "데이터테크놀로지",
+      "count": 2
+    },
+    {
+      "key": "이용진_unknown",
+      "name": "이용진",
+      "count": 2
+    },
+    {
+      "key": "정영진_unknown",
+      "name": "정영진",
+      "count": 1
+    },
+    {
+      "key": "RF머트리얼즈_unknown",
+      "name": "RF머트리얼즈",
+      "count": 1
+    },
+    {
+      "key": "RFHIC_unknown",
+      "name": "RFHIC",
+      "count": 1
+    },
+    {
+      "key": "정인수_unknown",
+      "name": "정인수",
+      "count": 1
+    },
+    {
+      "key": "임창완_unknown",
+      "name": "임창완",
+      "count": 1
+    },
+    {
+      "key": "두성유통_unknown",
+      "name": "두성유통",
+      "count": 1
+    },
+    {
+      "key": "부삼열_unknown",
+      "name": "부삼열",
+      "count": 1
+    },
+    {
+      "key": "정효이_unknown",
+      "name": "정효이",
+      "count": 1
+    },
+    {
+      "key": "엔피아이_unknown",
+      "name": "엔피아이",
+      "count": 1
+    },
+    {
+      "key": "정기련_unknown",
+      "name": "정기련",
+      "count": 1
+    },
+    {
+      "key": "정상혁_unknown",
+      "name": "정상혁",
+      "count": 1
+    },
+    {
+      "key": "정재진_unknown",
+      "name": "정재진",
+      "count": 1
+    },
+    {
+      "key": "코람코주택도시기금위탁관리부동산투자회사_unknown",
+      "name": "코람코주택도시기금위탁관리부동산투자회사",
+      "count": 1
+    },
+    {
+      "key": "TheMiriStrategicEmergingMarketsFundLP_unknown",
+      "name": "TheMiriStrategicEmergingMarketsFundLP",
+      "count": 3
+    },
+    {
+      "key": "박현일_unknown",
+      "name": "박현일",
+      "count": 1
+    },
+    {
+      "key": "아트나인투자조합_unknown",
+      "name": "아트나인투자조합",
+      "count": 1
+    },
+    {
+      "key": "박위동_unknown",
+      "name": "박위동",
+      "count": 1
+    },
+    {
+      "key": "방상훈_unknown",
+      "name": "방상훈",
+      "count": 1
+    },
+    {
+      "key": "더블유앤파트너스_unknown",
+      "name": "더블유앤파트너스",
+      "count": 3
+    },
+    {
+      "key": "비케이홀딩스_unknown",
+      "name": "비케이홀딩스",
+      "count": 2
+    },
+    {
+      "key": "장민수_unknown",
+      "name": "장민수",
+      "count": 1
+    },
+    {
+      "key": "송현홀딩스_unknown",
+      "name": "송현홀딩스",
+      "count": 1
+    },
+    {
+      "key": "박성열_unknown",
+      "name": "박성열",
+      "count": 1
+    },
+    {
+      "key": "이흥만_unknown",
+      "name": "이흥만",
+      "count": 1
+    },
+    {
+      "key": "유재호_unknown",
+      "name": "유재호",
+      "count": 1
+    },
+    {
+      "key": "엠에이치그룹홀딩스_unknown",
+      "name": "엠에이치그룹홀딩스",
+      "count": 1
+    },
+    {
+      "key": "양승용_unknown",
+      "name": "양승용",
+      "count": 1
+    },
+    {
+      "key": "CNGRHongKongHongchuangNewEnergyCo.,Limited_unknown",
+      "name": "CNGRHongKongHongchuangNewEnergyCo.,Limited",
+      "count": 1
+    },
+    {
+      "key": "백승훈_unknown",
+      "name": "백승훈",
+      "count": 1
+    },
+    {
+      "key": "오성진_unknown",
+      "name": "오성진",
+      "count": 2
+    },
+    {
+      "key": "아이디스홀딩스_unknown",
+      "name": "아이디스홀딩스",
+      "count": 1
+    },
+    {
+      "key": "대명화학_unknown",
+      "name": "대명화학",
+      "count": 1
+    },
+    {
+      "key": "박찬혁_unknown",
+      "name": "박찬혁",
+      "count": 2
+    },
+    {
+      "key": "라이저1호조합_unknown",
+      "name": "라이저1호조합",
+      "count": 1
+    },
+    {
+      "key": "알바트로스퓨처모빌리티펀드_unknown",
+      "name": "알바트로스퓨처모빌리티펀드",
+      "count": 1
+    },
+    {
+      "key": "진양곤_unknown",
+      "name": "진양곤",
+      "count": 2
+    },
+    {
+      "key": "밸류업임팩트투자조합_unknown",
+      "name": "밸류업임팩트투자조합",
+      "count": 1
+    },
+    {
+      "key": "노은식_unknown",
+      "name": "노은식",
+      "count": 1
+    },
+    {
+      "key": "김종서_unknown",
+      "name": "김종서",
+      "count": 1
+    },
+    {
+      "key": "선지영_unknown",
+      "name": "선지영",
+      "count": 1
+    },
+    {
+      "key": "펄프로젝트제1호사모투자_unknown",
+      "name": "펄프로젝트제1호사모투자",
+      "count": 1
+    },
+    {
+      "key": "김현수_unknown",
+      "name": "김현수",
+      "count": 1
+    },
+    {
+      "key": "키움-씨스퀘어 글로벌반도체 신기술사업투자조합_unknown",
+      "name": "키움-씨스퀘어 글로벌반도체 신기술사업투자조합",
+      "count": 1
+    },
+    {
+      "key": "애드바이오텍_unknown",
+      "name": "애드바이오텍",
+      "count": 1
+    },
+    {
+      "key": "커피스미스에프씨_unknown",
+      "name": "커피스미스에프씨",
+      "count": 2
+    },
+    {
+      "key": "STX그린로지스_unknown",
+      "name": "STX그린로지스",
+      "count": 1
+    },
+    {
+      "key": "조영수_unknown",
+      "name": "조영수",
+      "count": 1
+    },
+    {
+      "key": "종근당홀딩스_unknown",
+      "name": "종근당홀딩스",
+      "count": 1
+    },
+    {
+      "key": "이장한_unknown",
+      "name": "이장한",
+      "count": 1
+    },
+    {
+      "key": "김현겸_unknown",
+      "name": "김현겸",
+      "count": 1
+    },
+    {
+      "key": "손성원_unknown",
+      "name": "손성원",
+      "count": 1
+    },
+    {
+      "key": "정몽열_unknown",
+      "name": "정몽열",
+      "count": 1
+    },
+    {
+      "key": "황성환_unknown",
+      "name": "황성환",
+      "count": 1
+    },
+    {
+      "key": "화천기공_unknown",
+      "name": "화천기공",
+      "count": 1
+    },
+    {
+      "key": "손진형_unknown",
+      "name": "손진형",
+      "count": 1
+    },
+    {
+      "key": "Zoomwehongkongnewenergytechnologyco.,limited_unknown",
+      "name": "Zoomwehongkongnewenergytechnologyco.,limited",
+      "count": 1
+    },
+    {
+      "key": "유태인_unknown",
+      "name": "유태인",
+      "count": 1
+    },
+    {
+      "key": "농협금융지주_unknown",
+      "name": "농협금융지주",
+      "count": 2
+    },
+    {
+      "key": "정규동_unknown",
+      "name": "정규동",
+      "count": 1
+    },
+    {
+      "key": "엔드림_unknown",
+      "name": "엔드림",
+      "count": 1
+    },
+    {
+      "key": "박순원_unknown",
+      "name": "박순원",
+      "count": 1
+    },
+    {
+      "key": "정광호_unknown",
+      "name": "정광호",
+      "count": 1
+    },
+    {
+      "key": "박영철_unknown",
+      "name": "박영철",
+      "count": 1
+    },
+    {
+      "key": "신동원_unknown",
+      "name": "신동원",
+      "count": 1
+    },
+    {
+      "key": "김세훈_unknown",
+      "name": "김세훈",
+      "count": 1
+    },
+    {
+      "key": "한기우_unknown",
+      "name": "한기우",
+      "count": 1
+    },
+    {
+      "key": "테라사이언스_unknown",
+      "name": "테라사이언스",
+      "count": 1
+    },
+    {
+      "key": "한규석_unknown",
+      "name": "한규석",
+      "count": 1
+    },
+    {
+      "key": "홍사문_unknown",
+      "name": "홍사문",
+      "count": 1
+    },
+    {
+      "key": "김경숙_unknown",
+      "name": "김경숙",
+      "count": 1
+    },
+    {
+      "key": "유준원_unknown",
+      "name": "유준원",
+      "count": 2
+    },
+    {
+      "key": "HLB_unknown",
+      "name": "HLB",
+      "count": 1
+    },
+    {
+      "key": "김영희_unknown",
+      "name": "김영희",
+      "count": 1
+    },
+    {
+      "key": "박근형_unknown",
+      "name": "박근형",
+      "count": 1
+    },
+    {
+      "key": "정필문_unknown",
+      "name": "정필문",
+      "count": 1
+    },
+    {
+      "key": "금양통신_unknown",
+      "name": "금양통신",
+      "count": 1
+    },
+    {
+      "key": "엔에프 뉴메인 신기술투자조합 제1호_unknown",
+      "name": "엔에프 뉴메인 신기술투자조합 제1호",
+      "count": 1
+    },
+    {
+      "key": "안영순_unknown",
+      "name": "안영순",
+      "count": 1
+    },
+    {
+      "key": "홍성한_unknown",
+      "name": "홍성한",
+      "count": 1
+    },
+    {
+      "key": "상상콘텐츠투자조합_unknown",
+      "name": "상상콘텐츠투자조합",
+      "count": 1
+    },
+    {
+      "key": "부태웅_unknown",
+      "name": "부태웅",
+      "count": 2
+    },
+    {
+      "key": "임승재_unknown",
+      "name": "임승재",
+      "count": 1
+    },
+    {
+      "key": "김영기_unknown",
+      "name": "김영기",
+      "count": 1
+    },
+    {
+      "key": "이웅열_unknown",
+      "name": "이웅열",
+      "count": 1
+    },
+    {
+      "key": "코오롱_unknown",
+      "name": "코오롱",
+      "count": 2
+    },
+    {
+      "key": "강주언_unknown",
+      "name": "강주언",
+      "count": 1
+    },
+    {
+      "key": "이한국_unknown",
+      "name": "이한국",
+      "count": 1
+    },
+    {
+      "key": "김경륜_unknown",
+      "name": "김경륜",
+      "count": 1
+    },
+    {
+      "key": "메가스터디_unknown",
+      "name": "메가스터디",
+      "count": 3
+    },
+    {
+      "key": "이재원_unknown",
+      "name": "이재원",
+      "count": 1
+    },
+    {
+      "key": "마이센보유한공사_unknown",
+      "name": "마이센보유한공사",
+      "count": 1
+    },
+    {
+      "key": "이후각_unknown",
+      "name": "이후각",
+      "count": 1
+    },
+    {
+      "key": "에이아이블레이저_unknown",
+      "name": "에이아이블레이저",
+      "count": 1
+    },
+    {
+      "key": "한국산업은행_unknown",
+      "name": "한국산업은행",
+      "count": 1
+    },
+    {
+      "key": "앤로보틱스_unknown",
+      "name": "앤로보틱스",
+      "count": 2
+    },
+    {
+      "key": "진원홀딩스컴퍼니_unknown",
+      "name": "진원홀딩스컴퍼니",
+      "count": 1
+    },
+    {
+      "key": "강두홍_unknown",
+      "name": "강두홍",
+      "count": 1
+    },
+    {
+      "key": "김아려_unknown",
+      "name": "김아려",
+      "count": 1
+    },
+    {
+      "key": "최광수_unknown",
+      "name": "최광수",
+      "count": 2
+    },
+    {
+      "key": "김한준_unknown",
+      "name": "김한준",
+      "count": 1
+    },
+    {
+      "key": "김기병_unknown",
+      "name": "김기병",
+      "count": 1
+    },
+    {
+      "key": "김재웅_unknown",
+      "name": "김재웅",
+      "count": 1
+    },
+    {
+      "key": "박태오_unknown",
+      "name": "박태오",
+      "count": 1
+    },
+    {
+      "key": "박정인_unknown",
+      "name": "박정인",
+      "count": 1
+    },
+    {
+      "key": "김치환_unknown",
+      "name": "김치환",
+      "count": 1
+    },
+    {
+      "key": "이인범_unknown",
+      "name": "이인범",
+      "count": 1
+    },
+    {
+      "key": "이훈범_unknown",
+      "name": "이훈범",
+      "count": 1
+    },
+    {
+      "key": "강원호_unknown",
+      "name": "강원호",
+      "count": 1
+    },
+    {
+      "key": "이병무_unknown",
+      "name": "이병무",
+      "count": 1
+    },
+    {
+      "key": "지앤텍벤처투자_unknown",
+      "name": "지앤텍벤처투자",
+      "count": 1
+    },
+    {
+      "key": "김승한_unknown",
+      "name": "김승한",
+      "count": 1
+    },
+    {
+      "key": "파인엠텍_unknown",
+      "name": "파인엠텍",
+      "count": 2
+    },
+    {
+      "key": "이상수_unknown",
+      "name": "이상수",
+      "count": 1
+    },
+    {
+      "key": "이민재_unknown",
+      "name": "이민재",
+      "count": 1
+    },
+    {
+      "key": "현대지에프홀딩스_unknown",
+      "name": "현대지에프홀딩스",
+      "count": 2
+    },
+    {
+      "key": "윤인중_unknown",
+      "name": "윤인중",
+      "count": 2
+    },
+    {
+      "key": "에이프로젠_unknown",
+      "name": "에이프로젠",
+      "count": 1
+    },
+    {
+      "key": "박소영_unknown",
+      "name": "박소영",
+      "count": 1
+    },
+    {
+      "key": "이근용_unknown",
+      "name": "이근용",
+      "count": 1
+    },
+    {
+      "key": "노형주_unknown",
+      "name": "노형주",
+      "count": 1
+    },
+    {
+      "key": "윤원석_unknown",
+      "name": "윤원석",
+      "count": 1
+    },
+    {
+      "key": "신동준_unknown",
+      "name": "신동준",
+      "count": 1
+    },
+    {
+      "key": "김중수_unknown",
+      "name": "김중수",
+      "count": 1
+    },
+    {
+      "key": "KIMYUNGHWAN_unknown",
+      "name": "KIMYUNGHWAN",
+      "count": 1
+    },
+    {
+      "key": "베이스_unknown",
+      "name": "베이스",
+      "count": 1
+    },
+    {
+      "key": "박지훈_unknown",
+      "name": "박지훈",
+      "count": 1
+    },
+    {
+      "key": "가네마쯔코퍼레이션_unknown",
+      "name": "가네마쯔코퍼레이션",
+      "count": 2
+    },
+    {
+      "key": "대한항공_unknown",
+      "name": "대한항공",
+      "count": 4
+    },
+    {
+      "key": "허진성_unknown",
+      "name": "허진성",
+      "count": 1
+    },
+    {
+      "key": "이녹스_unknown",
+      "name": "이녹스",
+      "count": 2
+    },
+    {
+      "key": "한국투자파트너스_unknown",
+      "name": "한국투자파트너스",
+      "count": 1
+    },
+    {
+      "key": "이현철_unknown",
+      "name": "이현철",
+      "count": 1
+    },
+    {
+      "key": "미래에셋자산운용_unknown",
+      "name": "미래에셋자산운용",
+      "count": 11
+    },
+    {
+      "key": "홍석윤_unknown",
+      "name": "홍석윤",
+      "count": 1
+    },
+    {
+      "key": "허용준_unknown",
+      "name": "허용준",
+      "count": 1
+    },
+    {
+      "key": "최종원_unknown",
+      "name": "최종원",
+      "count": 1
+    },
+    {
+      "key": "김재정_unknown",
+      "name": "김재정",
+      "count": 1
+    },
+    {
+      "key": "하베스트로즈_unknown",
+      "name": "하베스트로즈",
+      "count": 1
+    },
+    {
+      "key": "허일섭_unknown",
+      "name": "허일섭",
+      "count": 1
+    },
+    {
+      "key": "장재웅_unknown",
+      "name": "장재웅",
+      "count": 1
+    },
+    {
+      "key": "안지훈_unknown",
+      "name": "안지훈",
+      "count": 1
+    },
+    {
+      "key": "김기수_unknown",
+      "name": "김기수",
+      "count": 1
+    },
+    {
+      "key": "김진성_unknown",
+      "name": "김진성",
+      "count": 1
+    },
+    {
+      "key": "OCI홀딩스_unknown",
+      "name": "OCI홀딩스",
+      "count": 2
+    },
+    {
+      "key": "이충연_unknown",
+      "name": "이충연",
+      "count": 1
+    },
+    {
+      "key": "홍사환_unknown",
+      "name": "홍사환",
+      "count": 1
+    },
+    {
+      "key": "몬타나 신기술조합 제72호_unknown",
+      "name": "몬타나 신기술조합 제72호",
+      "count": 1
+    },
+    {
+      "key": "에셋밸류인베스터스리미티드_unknown",
+      "name": "에셋밸류인베스터스리미티드",
+      "count": 1
+    },
+    {
+      "key": "한울소재과학_unknown",
+      "name": "한울소재과학",
+      "count": 1
+    },
+    {
+      "key": "신영증권_unknown",
+      "name": "신영증권",
+      "count": 1
+    },
+    {
+      "key": "시너지파트너스_unknown",
+      "name": "시너지파트너스",
+      "count": 1
+    },
+    {
+      "key": "지베이스_unknown",
+      "name": "지베이스",
+      "count": 1
+    },
+    {
+      "key": "삼성자산운용_unknown",
+      "name": "삼성자산운용",
+      "count": 1
+    },
+    {
+      "key": "최승호_unknown",
+      "name": "최승호",
+      "count": 1
+    },
+    {
+      "key": "피에몬테_unknown",
+      "name": "피에몬테",
+      "count": 1
+    },
+    {
+      "key": "코스모앤컴퍼니_unknown",
+      "name": "코스모앤컴퍼니",
+      "count": 1
+    },
+    {
+      "key": "신원석_unknown",
+      "name": "신원석",
+      "count": 1
+    },
+    {
+      "key": "김재욱_unknown",
+      "name": "김재욱",
+      "count": 1
+    },
+    {
+      "key": "박창엽_unknown",
+      "name": "박창엽",
+      "count": 1
+    },
+    {
+      "key": "조명호_unknown",
+      "name": "조명호",
+      "count": 1
+    },
+    {
+      "key": "박경희_unknown",
+      "name": "박경희",
+      "count": 1
+    },
+    {
+      "key": "김진영_unknown",
+      "name": "김진영",
+      "count": 1
+    },
+    {
+      "key": "한국첨단솔루션_unknown",
+      "name": "한국첨단솔루션",
+      "count": 2
+    },
+    {
+      "key": "김세중_unknown",
+      "name": "김세중",
+      "count": 1
+    },
+    {
+      "key": "안재범_unknown",
+      "name": "안재범",
+      "count": 1
+    },
+    {
+      "key": "정철_unknown",
+      "name": "정철",
+      "count": 1
+    },
+    {
+      "key": "장지상_unknown",
+      "name": "장지상",
+      "count": 1
+    },
+    {
+      "key": "안영구_unknown",
+      "name": "안영구",
+      "count": 1
+    },
+    {
+      "key": "김상훈_unknown",
+      "name": "김상훈",
+      "count": 1
+    },
+    {
+      "key": "이운형_unknown",
+      "name": "이운형",
+      "count": 1
+    },
+    {
+      "key": "강대완_unknown",
+      "name": "강대완",
+      "count": 1
+    },
+    {
+      "key": "김동철_unknown",
+      "name": "김동철",
+      "count": 1
+    },
+    {
+      "key": "신동해파트너스_unknown",
+      "name": "신동해파트너스",
+      "count": 1
+    },
+    {
+      "key": "삼영무역_unknown",
+      "name": "삼영무역",
+      "count": 1
+    },
+    {
+      "key": "장철민_unknown",
+      "name": "장철민",
+      "count": 1
+    },
+    {
+      "key": "문양근_unknown",
+      "name": "문양근",
+      "count": 2
+    },
+    {
+      "key": "김종출_unknown",
+      "name": "김종출",
+      "count": 1
+    },
+    {
+      "key": "김진섭_unknown",
+      "name": "김진섭",
+      "count": 1
+    },
+    {
+      "key": "차재영_unknown",
+      "name": "차재영",
+      "count": 1
+    },
+    {
+      "key": "장현경_unknown",
+      "name": "장현경",
+      "count": 1
+    },
+    {
+      "key": "서영주_unknown",
+      "name": "서영주",
+      "count": 1
+    },
+    {
+      "key": "임창순_unknown",
+      "name": "임창순",
+      "count": 1
+    },
+    {
+      "key": "김숙교_unknown",
+      "name": "김숙교",
+      "count": 1
+    },
+    {
+      "key": "삼신정밀_unknown",
+      "name": "삼신정밀",
+      "count": 1
+    },
+    {
+      "key": "박준하_unknown",
+      "name": "박준하",
+      "count": 1
+    },
+    {
+      "key": "강두석_unknown",
+      "name": "강두석",
+      "count": 1
+    },
+    {
+      "key": "이규항_unknown",
+      "name": "이규항",
+      "count": 2
+    },
+    {
+      "key": "조성배_unknown",
+      "name": "조성배",
+      "count": 1
+    },
+    {
+      "key": "엠디엠_unknown",
+      "name": "엠디엠",
+      "count": 1
+    },
+    {
+      "key": "이윤철_unknown",
+      "name": "이윤철",
+      "count": 1
+    },
+    {
+      "key": "허정혜_unknown",
+      "name": "허정혜",
+      "count": 1
+    },
+    {
+      "key": "더블유에프제1차_unknown",
+      "name": "더블유에프제1차",
+      "count": 2
+    },
+    {
+      "key": "문주현_unknown",
+      "name": "문주현",
+      "count": 1
+    },
+    {
+      "key": "하만규_unknown",
+      "name": "하만규",
+      "count": 1
+    },
+    {
+      "key": "정의송_unknown",
+      "name": "정의송",
+      "count": 1
+    },
+    {
+      "key": "한국제강_unknown",
+      "name": "한국제강",
+      "count": 1
+    },
+    {
+      "key": "전상경_unknown",
+      "name": "전상경",
+      "count": 1
+    },
+    {
+      "key": "라이언자산운용_unknown",
+      "name": "라이언자산운용",
+      "count": 1
+    },
+    {
+      "key": "에이텍모빌리티_unknown",
+      "name": "에이텍모빌리티",
+      "count": 1
+    },
+    {
+      "key": "이지윤_unknown",
+      "name": "이지윤",
+      "count": 1
+    },
+    {
+      "key": "마스턴프리미어리츠_unknown",
+      "name": "마스턴프리미어리츠",
+      "count": 1
+    },
+    {
+      "key": "최각규_unknown",
+      "name": "최각규",
+      "count": 1
+    },
+    {
+      "key": "하우자산운용_unknown",
+      "name": "하우자산운용",
+      "count": 2
+    },
+    {
+      "key": "포스코_unknown",
+      "name": "포스코",
+      "count": 1
+    },
+    {
+      "key": "박정엽_unknown",
+      "name": "박정엽",
+      "count": 1
+    },
+    {
+      "key": "오태봉_unknown",
+      "name": "오태봉",
+      "count": 1
+    },
+    {
+      "key": "장윤정_unknown",
+      "name": "장윤정",
+      "count": 1
+    },
+    {
+      "key": "이병욱_unknown",
+      "name": "이병욱",
+      "count": 1
+    },
+    {
+      "key": "에코프로_unknown",
+      "name": "에코프로",
+      "count": 1
+    },
+    {
+      "key": "이종철_unknown",
+      "name": "이종철",
+      "count": 1
+    },
+    {
+      "key": "FirstEagleInvestmentManagement,LLC_unknown",
+      "name": "FirstEagleInvestmentManagement,LLC",
+      "count": 1
+    },
+    {
+      "key": "금강레저산업_unknown",
+      "name": "금강레저산업",
+      "count": 1
+    },
+    {
+      "key": "에프에프이케이_unknown",
+      "name": "에프에프이케이",
+      "count": 1
+    }
+  ]
+}
