@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T16:53:17.368Z",
+  "generatedAt": "2026-12-31T05:52:59.185Z",
   "totalCompanies": 0,
   "totalDisclosures": 0,
   "categories": {
@@ -11,8 +11,8 @@
   },
   "companies": {},
   "dailyReport": {
-    "highRiskCount": 9,
-    "totalSignals": 33,
+    "highRiskCount": 8,
+    "totalSignals": 25,
     "topRisks": [
       {
         "name": "한국자산신탁",
@@ -20,22 +20,6 @@
         "signals": [
           "대주주변경",
           "소송/분쟁"
-        ]
-      },
-      {
-        "name": "버킷스튜디오",
-        "score": 65,
-        "signals": [
-          "대주주변경",
-          "증자/감자",
-          "상장폐지위험"
-        ]
-      },
-      {
-        "name": "오뚜기",
-        "score": 60,
-        "signals": [
-          "대주주변경"
         ]
       },
       {
@@ -47,18 +31,10 @@
         ]
       },
       {
-        "name": "화천기공",
+        "name": "오뚜기",
         "score": 40,
         "signals": [
           "대주주변경"
-        ]
-      },
-      {
-        "name": "엑셀세라퓨틱스",
-        "score": 40,
-        "signals": [
-          "CB발행",
-          "증자/감자"
         ]
       },
       {
@@ -73,6 +49,21 @@
         "score": 35,
         "signals": [
           "상장폐지위험"
+        ]
+      },
+      {
+        "name": "버킷스튜디오",
+        "score": 35,
+        "signals": [
+          "상장폐지위험"
+        ]
+      },
+      {
+        "name": "엑셀세라퓨틱스",
+        "score": 30,
+        "signals": [
+          "CB발행",
+          "증자/감자"
         ]
       },
       {
