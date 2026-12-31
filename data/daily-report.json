@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-31T05:52:59.184Z",
+  "generatedAt": "2026-12-31T17:02:28.668Z",
   "period": {
     "from": "20261224",
     "to": "20261231"
   },
-  "totalCompanies": 69,
-  "totalDisclosures": 122,
+  "totalCompanies": 72,
+  "totalDisclosures": 132,
   "rules": [
     {
       "key": "NAME_CHANGE",
@@ -177,6 +177,71 @@
       ]
     },
     {
+      "stockCode": "373110",
+      "corpCode": "01492217",
+      "name": "엑셀세라퓨틱스",
+      "totalDisclosures": 7,
+      "signals": [
+        {
+          "rule": "CB발행",
+          "weight": 10,
+          "count": 1,
+          "latestDate": "2026-12-30"
+        },
+        {
+          "rule": "증자/감자",
+          "weight": 30,
+          "count": 3,
+          "latestDate": "2026-12-31"
+        }
+      ],
+      "riskScore": 40,
+      "recentDisclosures": [
+        {
+          "date": "20261231",
+          "rceptNo": "20261231000599",
+          "title": "[기재정정]주요사항보고서(유상증자결정)",
+          "type": "B"
+        },
+        {
+          "date": "20261224",
+          "rceptNo": "20261224000480",
+          "title": "[기재정정]주요사항보고서(유상증자결정)",
+          "type": "B"
+        },
+        {
+          "date": "20261231",
+          "rceptNo": "20261231900762",
+          "title": "증권발행결과(자율공시)              (일반공모-소액공모)",
+          "type": "I"
+        },
+        {
+          "date": "20261230",
+          "rceptNo": "20261230901345",
+          "title": "기타시장안내              (코스닥시장 상장규정 개정에 따른 경과조치 안내)",
+          "type": "I"
+        },
+        {
+          "date": "20261230",
+          "rceptNo": "20261230900941",
+          "title": "유상증자또는주식관련사채등의청약결과(자율공시)              ",
+          "type": "I"
+        },
+        {
+          "date": "20261230",
+          "rceptNo": "20261230900540",
+          "title": "단일판매ㆍ공급계약체결              ",
+          "type": "I"
+        },
+        {
+          "date": "20261230",
+          "rceptNo": "20261230900327",
+          "title": "단일판매ㆍ공급계약체결              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
       "stockCode": "048550",
       "corpCode": "00185046",
       "name": "SM C&C",
@@ -259,59 +324,6 @@
           "date": "20261224",
           "rceptNo": "20261224900507",
           "title": "기타시장안내              (개선기간 종료에 따른 상장폐지 여부 결정 안내)",
-          "type": "I"
-        }
-      ]
-    },
-    {
-      "stockCode": "373110",
-      "corpCode": "01492217",
-      "name": "엑셀세라퓨틱스",
-      "totalDisclosures": 5,
-      "signals": [
-        {
-          "rule": "CB발행",
-          "weight": 10,
-          "count": 1,
-          "latestDate": "2026-12-30"
-        },
-        {
-          "rule": "증자/감자",
-          "weight": 20,
-          "count": 2,
-          "latestDate": "2026-12-30"
-        }
-      ],
-      "riskScore": 30,
-      "recentDisclosures": [
-        {
-          "date": "20261224",
-          "rceptNo": "20261224000480",
-          "title": "[기재정정]주요사항보고서(유상증자결정)",
-          "type": "B"
-        },
-        {
-          "date": "20261230",
-          "rceptNo": "20261230901345",
-          "title": "기타시장안내              (코스닥시장 상장규정 개정에 따른 경과조치 안내)",
-          "type": "I"
-        },
-        {
-          "date": "20261230",
-          "rceptNo": "20261230900941",
-          "title": "유상증자또는주식관련사채등의청약결과(자율공시)              ",
-          "type": "I"
-        },
-        {
-          "date": "20261230",
-          "rceptNo": "20261230900540",
-          "title": "단일판매ㆍ공급계약체결              ",
-          "type": "I"
-        },
-        {
-          "date": "20261230",
-          "rceptNo": "20261230900327",
-          "title": "단일판매ㆍ공급계약체결              ",
           "type": "I"
         }
       ]
@@ -477,6 +489,71 @@
       ]
     },
     {
+      "stockCode": "373110",
+      "corpCode": "01492217",
+      "name": "엑셀세라퓨틱스",
+      "totalDisclosures": 7,
+      "signals": [
+        {
+          "rule": "CB발행",
+          "weight": 10,
+          "count": 1,
+          "latestDate": "2026-12-30"
+        },
+        {
+          "rule": "증자/감자",
+          "weight": 30,
+          "count": 3,
+          "latestDate": "2026-12-31"
+        }
+      ],
+      "riskScore": 40,
+      "recentDisclosures": [
+        {
+          "date": "20261231",
+          "rceptNo": "20261231000599",
+          "title": "[기재정정]주요사항보고서(유상증자결정)",
+          "type": "B"
+        },
+        {
+          "date": "20261224",
+          "rceptNo": "20261224000480",
+          "title": "[기재정정]주요사항보고서(유상증자결정)",
+          "type": "B"
+        },
+        {
+          "date": "20261231",
+          "rceptNo": "20261231900762",
+          "title": "증권발행결과(자율공시)              (일반공모-소액공모)",
+          "type": "I"
+        },
+        {
+          "date": "20261230",
+          "rceptNo": "20261230901345",
+          "title": "기타시장안내              (코스닥시장 상장규정 개정에 따른 경과조치 안내)",
+          "type": "I"
+        },
+        {
+          "date": "20261230",
+          "rceptNo": "20261230900941",
+          "title": "유상증자또는주식관련사채등의청약결과(자율공시)              ",
+          "type": "I"
+        },
+        {
+          "date": "20261230",
+          "rceptNo": "20261230900540",
+          "title": "단일판매ㆍ공급계약체결              ",
+          "type": "I"
+        },
+        {
+          "date": "20261230",
+          "rceptNo": "20261230900327",
+          "title": "단일판매ㆍ공급계약체결              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
       "stockCode": "048550",
       "corpCode": "00185046",
       "name": "SM C&C",
@@ -559,59 +636,6 @@
           "date": "20261224",
           "rceptNo": "20261224900507",
           "title": "기타시장안내              (개선기간 종료에 따른 상장폐지 여부 결정 안내)",
-          "type": "I"
-        }
-      ]
-    },
-    {
-      "stockCode": "373110",
-      "corpCode": "01492217",
-      "name": "엑셀세라퓨틱스",
-      "totalDisclosures": 5,
-      "signals": [
-        {
-          "rule": "CB발행",
-          "weight": 10,
-          "count": 1,
-          "latestDate": "2026-12-30"
-        },
-        {
-          "rule": "증자/감자",
-          "weight": 20,
-          "count": 2,
-          "latestDate": "2026-12-30"
-        }
-      ],
-      "riskScore": 30,
-      "recentDisclosures": [
-        {
-          "date": "20261224",
-          "rceptNo": "20261224000480",
-          "title": "[기재정정]주요사항보고서(유상증자결정)",
-          "type": "B"
-        },
-        {
-          "date": "20261230",
-          "rceptNo": "20261230901345",
-          "title": "기타시장안내              (코스닥시장 상장규정 개정에 따른 경과조치 안내)",
-          "type": "I"
-        },
-        {
-          "date": "20261230",
-          "rceptNo": "20261230900941",
-          "title": "유상증자또는주식관련사채등의청약결과(자율공시)              ",
-          "type": "I"
-        },
-        {
-          "date": "20261230",
-          "rceptNo": "20261230900540",
-          "title": "단일판매ㆍ공급계약체결              ",
-          "type": "I"
-        },
-        {
-          "date": "20261230",
-          "rceptNo": "20261230900327",
-          "title": "단일판매ㆍ공급계약체결              ",
           "type": "I"
         }
       ]
@@ -829,7 +853,7 @@
       "stockCode": "028260",
       "corpCode": "00149655",
       "name": "삼성물산",
-      "totalDisclosures": 3,
+      "totalDisclosures": 5,
       "signals": [
         {
           "rule": "대주주변경",
@@ -840,6 +864,18 @@
       ],
       "riskScore": 20,
       "recentDisclosures": [
+        {
+          "date": "20261231",
+          "rceptNo": "20261231800631",
+          "title": "[기재정정]단일판매ㆍ공급계약체결              ",
+          "type": "I"
+        },
+        {
+          "date": "20261231",
+          "rceptNo": "20261231800639",
+          "title": "[기재정정]타법인주식및출자증권취득결정(종속회사의주요경영사항)              ",
+          "type": "I"
+        },
         {
           "date": "20261230",
           "rceptNo": "20261230800003",
@@ -1006,6 +1042,22 @@
       ]
     },
     {
+      "stockCode": "278990",
+      "corpCode": "01117246",
+      "name": "EMB",
+      "totalDisclosures": 1,
+      "signals": [],
+      "riskScore": 0,
+      "recentDisclosures": [
+        {
+          "date": "20261231",
+          "rceptNo": "20261231600682",
+          "title": "[기재정정]타법인주식및출자증권취득결정              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
       "stockCode": "0159M0",
       "corpCode": "00566418",
       "name": "엠디에스코리아",
@@ -1025,10 +1077,16 @@
       "stockCode": "021320",
       "corpCode": "00105466",
       "name": "KCC건설",
-      "totalDisclosures": 5,
+      "totalDisclosures": 6,
       "signals": [],
       "riskScore": 0,
       "recentDisclosures": [
+        {
+          "date": "20261231",
+          "rceptNo": "20261231900527",
+          "title": "[기재정정]단일판매ㆍ공급계약체결              ",
+          "type": "I"
+        },
         {
           "date": "20261229",
           "rceptNo": "20261229900919",
@@ -1195,10 +1253,16 @@
       "stockCode": "015020",
       "corpCode": "00134565",
       "name": "이스타코",
-      "totalDisclosures": 3,
+      "totalDisclosures": 4,
       "signals": [],
       "riskScore": 0,
       "recentDisclosures": [
+        {
+          "date": "20261231",
+          "rceptNo": "20261231800619",
+          "title": "임시주주총회결과              ",
+          "type": "I"
+        },
         {
           "date": "20261229",
           "rceptNo": "20261229800461",
@@ -1437,6 +1501,22 @@
           "date": "20261230",
           "rceptNo": "20261230900220",
           "title": "[기재정정]타법인주식및출자증권취득결정(종속회사의주요경영사항)              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
+      "stockCode": "001940",
+      "corpCode": "00159740",
+      "name": "KISCO홀딩스",
+      "totalDisclosures": 1,
+      "signals": [],
+      "riskScore": 0,
+      "recentDisclosures": [
+        {
+          "date": "20261231",
+          "rceptNo": "20261231800747",
+          "title": "주식소각결정(자회사의 주요경영사항)              ",
           "type": "I"
         }
       ]
@@ -1743,6 +1823,28 @@
           "date": "20261228",
           "rceptNo": "20261228900361",
           "title": "단일판매ㆍ공급계약체결(자율공시)              ",
+          "type": "I"
+        }
+      ]
+    },
+    {
+      "stockCode": "333620",
+      "corpCode": "01310773",
+      "name": "엔시스",
+      "totalDisclosures": 2,
+      "signals": [],
+      "riskScore": 0,
+      "recentDisclosures": [
+        {
+          "date": "20261231",
+          "rceptNo": "20261231900725",
+          "title": "[기재정정]단일판매ㆍ공급계약해지              ",
+          "type": "I"
+        },
+        {
+          "date": "20261231",
+          "rceptNo": "20261231900717",
+          "title": "[기재정정]단일판매ㆍ공급계약체결              ",
           "type": "I"
         }
       ]
