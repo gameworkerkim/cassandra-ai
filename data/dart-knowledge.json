@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T17:02:28.669Z",
+  "generatedAt": "2027-01-01T06:15:31.410Z",
   "totalCompanies": 0,
   "totalDisclosures": 0,
   "categories": {
@@ -11,38 +11,14 @@
   },
   "companies": {},
   "dailyReport": {
-    "highRiskCount": 8,
-    "totalSignals": 25,
+    "highRiskCount": 4,
+    "totalSignals": 18,
     "topRisks": [
-      {
-        "name": "한국자산신탁",
-        "score": 70,
-        "signals": [
-          "대주주변경",
-          "소송/분쟁"
-        ]
-      },
-      {
-        "name": "제일엠앤에스",
-        "score": 55,
-        "signals": [
-          "소송/분쟁",
-          "증자/감자"
-        ]
-      },
       {
         "name": "오뚜기",
         "score": 40,
         "signals": [
           "대주주변경"
-        ]
-      },
-      {
-        "name": "엑셀세라퓨틱스",
-        "score": 40,
-        "signals": [
-          "CB발행",
-          "증자/감자"
         ]
       },
       {
@@ -53,17 +29,11 @@
         ]
       },
       {
-        "name": "SBI인베스트먼트",
-        "score": 35,
+        "name": "엑셀세라퓨틱스",
+        "score": 30,
         "signals": [
-          "상장폐지위험"
-        ]
-      },
-      {
-        "name": "버킷스튜디오",
-        "score": 35,
-        "signals": [
-          "상장폐지위험"
+          "CB발행",
+          "증자/감자"
         ]
       },
       {
